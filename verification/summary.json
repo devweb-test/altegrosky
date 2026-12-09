@@ -1,0 +1,60 @@
+{
+  "source_pages": 31,
+  "html_files_including_catalog": 32,
+  "assets": 469,
+  "robots": "noindex, nofollow",
+  "local_references_checked": 4294,
+  "missing_local_browser_requests": 0,
+  "browser_page_errors": 0,
+  "broken_images": 0,
+  "viewports": [
+    1440,
+    390
+  ],
+  "interactions": {
+    "sliders": [
+      {
+        "slides": 36,
+        "initialized": true
+      },
+      {
+        "slides": 12,
+        "initialized": true
+      },
+      {
+        "slides": 24,
+        "initialized": true
+      }
+    ],
+    "slider_next": {
+      "before": 12,
+      "after": 13,
+      "changed": true
+    },
+    "mobile_menu": {
+      "open": true,
+      "submenus": 6,
+      "localLinks": 17
+    },
+    "faq": {
+      "expanded": "true",
+      "active": true,
+      "answerHeight": 181,
+      "answerOpacity": "1"
+    },
+    "offline_map": [
+      {
+        "mapHeight": 550,
+        "fallbackHeight": 550,
+        "visible": true
+      }
+    ],
+    "forms": {
+      "action": "#",
+      "notice": "Данные не отправлены: это автономная копия страницы. Для обращения используйте оригинальный сайт или указанные контакты."
+    }
+  },
+  "connected_map_rendered": true,
+  "map_reconnection_rendered": true,
+  "windows_runtime_tested": false
+}

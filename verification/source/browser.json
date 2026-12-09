@@ -1,0 +1,585 @@
+{
+  "browser": "Chromium",
+  "viewports": [
+    1440,
+    390
+  ],
+  "pages": [
+    {
+      "path": "/",
+      "file": "index.html",
+      "status": 200,
+      "title": "Оператор спутниковой связи AltegroSky - надежный провайдер VSAT решений в России",
+      "desktop": {
+        "height": 7980,
+        "width": 6743,
+        "h1": [
+          "Надежная связь в любых условиях!"
+        ],
+        "font": "Raleway, sans-serif",
+        "map": []
+      },
+      "page_errors": [
+        "Cannot read properties of null (reading 'style')",
+        "Cannot read properties of null (reading 'style')"
+      ],
+      "mobile": {
+        "height": 11566,
+        "width": 395,
+        "h1": [
+          "Надежная связь в любых условиях!"
+        ],
+        "map": []
+      }
+    },
+    {
+      "path": "/media/",
+      "file": "pages/media.html",
+      "status": 200,
+      "title": "Медиа - группа компаний AltegroSky",
+      "desktop": {
+        "height": 1707,
+        "width": 1440,
+        "h1": [
+          "Медиа"
+        ],
+        "font": "Raleway, sans-serif",
+        "map": []
+      },
+      "page_errors": []
+    },
+    {
+      "path": "/media/satellite-industry-outlook/",
+      "file": "pages/industry-outlook.html",
+      "status": 200,
+      "title": "Перспективные направления развития спутниковой связи в России и мире",
+      "desktop": {
+        "height": 2909,
+        "width": 1440,
+        "h1": [
+          "Перспективы отрасли"
+        ],
+        "font": "Raleway, sans-serif",
+        "map": []
+      },
+      "page_errors": [],
+      "mobile": {
+        "height": 5855,
+        "width": 390,
+        "h1": [
+          "Перспективы отрасли"
+        ],
+        "map": []
+      }
+    },
+    {
+      "path": "/media/satellite-myths/",
+      "file": "pages/satellite-myths.html",
+      "status": 200,
+      "title": "Мифы о спутниковой связи: технологии, решения, представления",
+      "desktop": {
+        "height": 2448,
+        "width": 1440,
+        "h1": [
+          "Мифы о спутниковой связи"
+        ],
+        "font": "Raleway, sans-serif",
+        "map": []
+      },
+      "page_errors": []
+    },
+    {
+      "path": "/media/satellite-industry-outlook/kak-vybrat-provaydera-sputnikovogo-interneta-dlya-biznesa/",
+      "file": "pages/article-provider.html",
+      "status": 200,
+      "title": "Как выбрать провайдера спутникового интернета для бизнеса - чек-лист из 10 пунктов",
+      "desktop": {
+        "height": 8859,
+        "width": 1440,
+        "h1": [
+          "Как выбрать провайдера спутникового интернета для бизнеса: чек-лист из 10 пунктов"
+        ],
+        "font": "Raleway, sans-serif",
+        "map": []
+      },
+      "page_errors": [
+        "Cannot read properties of null (reading 'style')"
+      ],
+      "mobile": {
+        "height": 15761,
+        "width": 390,
+        "h1": [
+          "Как выбрать провайдера спутникового интернета для бизнеса: чек-лист из 10 пунктов"
+        ],
+        "map": []
+      }
+    },
+    {
+      "path": "/media/satellite-industry-outlook/sputnikovaya-svyaz-na-morskikh-sudakh-i-v-aviatsii/",
+      "file": "pages/article-sea-aviation.html",
+      "status": 200,
+      "title": "Спутниковая связь на морских судах и в авиации - что выбрать L-band, Ku/Ka VSAT или LEO",
+      "desktop": {
+        "height": 6418,
+        "width": 1440,
+        "h1": [
+          "Спутниковая связь на морских судах и в авиации: чем отличаются L-band, Ku/Ka VSAT и LEO"
+        ],
+        "font": "Raleway, sans-serif",
+        "map": []
+      },
+      "page_errors": []
+    },
+    {
+      "path": "/media/satellite-industry-outlook/rezervnyy-sputnikovyy-kanal-dlya-biznesa/",
+      "file": "pages/article-backup.html",
+      "status": 200,
+      "title": "Резервный спутниковый канал VSAT для бизнеса при отказе ВОЛС и LTE",
+      "desktop": {
+        "height": 8886,
+        "width": 1440,
+        "h1": [
+          "Резервный спутниковый канал для бизнеса: как VSAT сохраняет связь при отказе ВОЛС, LTE и радиоканала"
+        ],
+        "font": "Raleway, sans-serif",
+        "map": []
+      },
+      "page_errors": []
+    },
+    {
+      "path": "/media/satellite-industry-outlook/diapazony-sputnikovoy-svyazi-dlya-biznesa/",
+      "file": "pages/article-frequency-bands.html",
+      "status": 200,
+      "title": "Диапазоны спутниковой связи для бизнеса - как выбрать L, C, Ku или Ka",
+      "desktop": {
+        "height": 19417,
+        "width": 1440,
+        "h1": [
+          "Диапазоны спутниковой связи для бизнеса: как выбрать L, C, Ku или Ka и не ошибиться"
+        ],
+        "font": "Raleway, sans-serif",
+        "map": []
+      },
+      "page_errors": []
+    },
+    {
+      "path": "/media/satellite-industry-outlook/internet-dlya-udalennykh-obektov/",
+      "file": "pages/article-remote-sites.html",
+      "status": 200,
+      "title": "Интернет для удаленных объектов - выбор решения для месторождения, вахты, стройки и склада",
+      "desktop": {
+        "height": 9822,
+        "width": 1440,
+        "h1": [
+          "Интернет для удаленных объектов: как выбрать решение, которое выдержит нагрузку месторождения, вахты, стройки и склада"
+        ],
+        "font": "Raleway, sans-serif",
+        "map": []
+      },
+      "page_errors": []
+    },
+    {
+      "path": "/media/satellite-industry-outlook/internet-dlya-rybolovnogo-flota/",
+      "file": "pages/article-fishing-fleet.html",
+      "status": 200,
+      "title": "Интернет для рыболовного флота - VSAT на рыболовном судне",
+      "desktop": {
+        "height": 6029,
+        "width": 1440,
+        "h1": [
+          "Интернет для рыболовного флота: как спутниковая связь помогает повышать эффективность промысла"
+        ],
+        "font": "Raleway, sans-serif",
+        "map": []
+      },
+      "page_errors": []
+    },
+    {
+      "path": "/services/sputnikovyi-internet/",
+      "file": "pages/service-satellite-internet.html",
+      "status": 200,
+      "title": "Купить спутниковый интернет в Москве — Заказать подключение скоростного интернета через спутниковую тарелку",
+      "desktop": {
+        "height": 9245,
+        "width": 1440,
+        "h1": [
+          "Спутниковый интернет"
+        ],
+        "font": "Raleway, sans-serif",
+        "map": []
+      },
+      "page_errors": [
+        "Unexpected end of input"
+      ]
+    },
+    {
+      "path": "/services/maritime-vsat/",
+      "file": "pages/service-maritime.html",
+      "status": 200,
+      "title": "Морской VSAT - AltegroSky | Связь на корабле и интернет в море 100 Мбит/с",
+      "desktop": {
+        "height": 9620,
+        "width": 1440,
+        "h1": [
+          "Морской интернет"
+        ],
+        "font": "Raleway, sans-serif",
+        "map": []
+      },
+      "page_errors": [
+        "Unexpected end of input"
+      ]
+    },
+    {
+      "path": "/solutions/",
+      "file": "pages/solutions.html",
+      "status": 200,
+      "title": "Спутниковые решения для различных отраслей",
+      "desktop": {
+        "height": 4035,
+        "width": 10709,
+        "h1": [
+          "Решения"
+        ],
+        "font": "Raleway, sans-serif",
+        "map": []
+      },
+      "page_errors": []
+    },
+    {
+      "path": "/svyaz-na-mestorozhdenii/",
+      "file": "pages/solution-oilfield.html",
+      "status": 200,
+      "title": "Спутниковая связь на месторождении, в вахтовых поселках, на буровых - решения для нефтегазовой отрасли",
+      "desktop": {
+        "height": 7152,
+        "width": 10720,
+        "h1": [
+          "Связь на месторождении"
+        ],
+        "font": "Raleway, sans-serif",
+        "map": []
+      },
+      "page_errors": []
+    },
+    {
+      "path": "/svyaz-na-vakhte/",
+      "file": "pages/solution-shift-camp.html",
+      "status": 200,
+      "title": "Связь на вахте и интернет в вахтовом поселке - AltegroSky",
+      "desktop": {
+        "height": 4104,
+        "width": 10720,
+        "h1": [
+          "Связь на вахте"
+        ],
+        "font": "Raleway, sans-serif",
+        "map": []
+      },
+      "page_errors": []
+    },
+    {
+      "path": "/stroitelstvo/",
+      "file": "pages/solution-construction.html",
+      "status": 200,
+      "title": "Связь на объектах строительства",
+      "desktop": {
+        "height": 5286,
+        "width": 10720,
+        "h1": [
+          "Строительство"
+        ],
+        "font": "Raleway, sans-serif",
+        "map": []
+      },
+      "page_errors": []
+    },
+    {
+      "path": "/elektroenergetika/",
+      "file": "pages/solution-energy.html",
+      "status": 200,
+      "title": "Спутниковая связь для электроэнергетической отрасли",
+      "desktop": {
+        "height": 4962,
+        "width": 10720,
+        "h1": [
+          "Электроэнергетика"
+        ],
+        "font": "Raleway, sans-serif",
+        "map": []
+      },
+      "page_errors": []
+    },
+    {
+      "path": "/clients/",
+      "file": "pages/clients.html",
+      "status": 200,
+      "title": "Клиенты компании AltegroSky",
+      "desktop": {
+        "height": 3614,
+        "width": 1440,
+        "h1": [
+          "Клиенты"
+        ],
+        "font": "Raleway, sans-serif",
+        "map": []
+      },
+      "page_errors": []
+    },
+    {
+      "path": "/clients/1076/",
+      "file": "pages/client-investgeoservice.html",
+      "status": 200,
+      "title": "Проект Altegrosky по созданию инфраструктуры спутниковой связи для АО \"Инвестгеосервис\"",
+      "desktop": {
+        "height": 4029,
+        "width": 1440,
+        "h1": [
+          "АО “Инвестгеосервис”"
+        ],
+        "font": "Raleway, sans-serif",
+        "map": []
+      },
+      "page_errors": []
+    },
+    {
+      "path": "/vsat/",
+      "file": "pages/technology-vsat.html",
+      "status": 200,
+      "title": "Что такое VSAT: подробно о фиксированных спутниковых системах связи — AltegroSky",
+      "desktop": {
+        "height": 7517,
+        "width": 10720,
+        "h1": [
+          "Фиксированные спутниковые системы связи VSAT"
+        ],
+        "font": "Raleway, sans-serif",
+        "map": []
+      },
+      "page_errors": [
+        "Unexpected end of input"
+      ]
+    },
+    {
+      "path": "/tehnologiya-fap/",
+      "file": "pages/technology-fap.html",
+      "status": 200,
+      "title": "Технология FAP - политика справедливого доступа с ограниченным дневным лимитом трафика,",
+      "desktop": {
+        "height": 4524,
+        "width": 10720,
+        "h1": [
+          "Технология FAP"
+        ],
+        "font": "Raleway, sans-serif",
+        "map": []
+      },
+      "page_errors": []
+    },
+    {
+      "path": "/service-support/",
+      "file": "pages/support.html",
+      "status": 200,
+      "title": "Техническая поддержка абонентов и партнеров ГК AltegroSky",
+      "desktop": {
+        "height": 4707,
+        "width": 10693,
+        "h1": [
+          "Поддержка"
+        ],
+        "font": "Raleway, sans-serif",
+        "map": []
+      },
+      "page_errors": []
+    },
+    {
+      "path": "/tekhnicheskaya-podderzhka/",
+      "file": "pages/technical-support.html",
+      "status": 200,
+      "title": "Служба технической поддержки ГК AltegroSky",
+      "desktop": {
+        "height": 4022,
+        "width": 10720,
+        "h1": [
+          "Техническая поддержка"
+        ],
+        "font": "Raleway, sans-serif",
+        "map": []
+      },
+      "page_errors": [
+        "Cannot read properties of null (reading 'parentElement')"
+      ]
+    },
+    {
+      "path": "/sputnikovyi-internet-ustanovka/",
+      "file": "pages/installation.html",
+      "status": 200,
+      "title": "Установка и подключение спутникового интернета — AltegroSky",
+      "desktop": {
+        "height": 10614,
+        "width": 10720,
+        "h1": [
+          "Установка и подключение спутникового интернета"
+        ],
+        "font": "Raleway, sans-serif",
+        "map": []
+      },
+      "page_errors": [
+        "Unexpected end of input",
+        "Cannot read properties of null (reading 'parentElement')"
+      ]
+    },
+    {
+      "path": "/tekhnicheskaya-dokumentatsiya/",
+      "file": "pages/documentation.html",
+      "status": 200,
+      "title": "Руководства по эксплуатации и инструкции по установке спутникового оборудования",
+      "desktop": {
+        "height": 4245,
+        "width": 10720,
+        "h1": [
+          "Техническая документация"
+        ],
+        "font": "Raleway, sans-serif",
+        "map": []
+      },
+      "page_errors": [
+        "Cannot read properties of null (reading 'parentElement')"
+      ]
+    },
+    {
+      "path": "/faq/",
+      "file": "pages/faq.html",
+      "status": 200,
+      "title": "FAQ - группа компаний AltegroSky",
+      "desktop": {
+        "height": 4394,
+        "width": 10720,
+        "h1": [
+          "FAQ"
+        ],
+        "font": "Raleway, sans-serif",
+        "map": []
+      },
+      "page_errors": [
+        "Cannot read properties of null (reading 'parentElement')"
+      ],
+      "mobile": {
+        "height": 5926,
+        "width": 390,
+        "h1": [
+          "FAQ"
+        ],
+        "map": []
+      }
+    },
+    {
+      "path": "/garantii/",
+      "file": "pages/warranties.html",
+      "status": 200,
+      "title": "Гарантии AltegroSky",
+      "desktop": {
+        "height": 2879,
+        "width": 10720,
+        "h1": [
+          "Гарантии"
+        ],
+        "font": "Raleway, sans-serif",
+        "map": []
+      },
+      "page_errors": [
+        "Cannot read properties of null (reading 'parentElement')"
+      ]
+    },
+    {
+      "path": "/company/",
+      "file": "pages/company.html",
+      "status": 200,
+      "title": "Спутниковый провайдер AltegroSky - весь спектр спутниковых сервисов в любой точке России",
+      "desktop": {
+        "height": 9339,
+        "width": 10709,
+        "h1": [
+          "О компании"
+        ],
+        "font": "Raleway, sans-serif",
+        "map": []
+      },
+      "page_errors": []
+    },
+    {
+      "path": "/contacts/",
+      "file": "pages/contacts.html",
+      "status": 200,
+      "title": "Контакты ГК AltegroSky, региональные представительства и партнеры",
+      "desktop": {
+        "height": 7025,
+        "width": 10720,
+        "h1": [
+          "Контакты"
+        ],
+        "font": "Raleway, sans-serif",
+        "map": [
+          {
+            "width": 1440,
+            "height": 550,
+            "rendered": true
+          }
+        ]
+      },
+      "page_errors": [
+        "Cannot read properties of null (reading 'parentElement')",
+        "$.cookie is not a function",
+        "google is not defined",
+        "Cannot read properties of null (reading 'style')"
+      ],
+      "mobile": {
+        "height": 10004,
+        "width": 390,
+        "h1": [
+          "Контакты"
+        ],
+        "map": [
+          {
+            "width": 390,
+            "height": 550
+          }
+        ]
+      }
+    },
+    {
+      "path": "/kp-request/",
+      "file": "pages/request-proposal.html",
+      "status": 200,
+      "title": "Запрос расчета КП - компания AltegroSky",
+      "desktop": {
+        "height": 2025,
+        "width": 1440,
+        "h1": [
+          "Получите коммерческое предложение и техническое решение"
+        ],
+        "font": "Raleway, sans-serif",
+        "map": []
+      },
+      "page_errors": [
+        "Unexpected end of input"
+      ]
+    },
+    {
+      "path": "/support-form/",
+      "file": "pages/support-request.html",
+      "status": 200,
+      "title": "Письмо в техническую поддержку - компания AltegroSky",
+      "desktop": {
+        "height": 2003,
+        "width": 1440,
+        "h1": [
+          "Обращение в поддержку"
+        ],
+        "font": "Raleway, sans-serif",
+        "map": []
+      },
+      "page_errors": []
+    }
+  ]
+}

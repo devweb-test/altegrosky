@@ -1,0 +1,24 @@
+{
+  "platform": "Linux; Windows filename/path checks are static only",
+  "extraction_path_contains_spaces_and_cyrillic": true,
+  "pages": [
+    {
+      "page": "index.html",
+      "title": "Оператор спутниковой связи AltegroSky - надежный провайдер VSAT решений в России",
+      "missing_local_requests": [],
+      "broken_images": 0
+    },
+    {
+      "page": "pages/article-provider.html",
+      "title": "Как выбрать провайдера спутникового интернета для бизнеса - чек-лист из 10 пунктов",
+      "missing_local_requests": [],
+      "broken_images": 0
+    },
+    {
+      "page": "catalog.html",
+      "title": "AltegroSky — каталог исходных страниц",
+      "missing_local_requests": [],
+      "broken_images": 0
+    }
+  ]
+}

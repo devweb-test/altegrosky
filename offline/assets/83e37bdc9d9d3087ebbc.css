@@ -1,0 +1,21 @@
+.h1 {
+	font-size: 5.23077rem;
+    line-height: 5.76923rem;
+    font-weight: 300;
+    margin-bottom: 35px;
+    letter-spacing: -0.15385rem;
+}
+
+@media(max-width:960px) {
+	.h1 {
+		font-size:3.84615rem;
+		line-height:4.61538rem;
+	}
+}
+
+@media(max-width:767px) {
+	.h1 {
+		font-size:3.07692rem;
+		line-height:3.84615rem;
+	}
+}

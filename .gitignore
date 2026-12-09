@@ -1,0 +1,7 @@
+.seo-cache/
+.clone-work/
+.venv/
+__pycache__/
+node_modules/
+*.pyc
+verification/**/*.png

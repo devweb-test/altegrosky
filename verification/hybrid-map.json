@@ -1,0 +1,40 @@
+{
+  "online_desktop": {
+    "ready": true,
+    "mapHeight": 550,
+    "mapWidth": 1440,
+    "fallbackVisible": false,
+    "fallbackHeight": 0,
+    "controls": 18,
+    "providerError": false
+  },
+  "zoom_control_clicked": false,
+  "zoom_control_note": "The provider did not expose a visible zoom button in this state.",
+  "offline_desktop": {
+    "ready": false,
+    "mapHeight": 550,
+    "mapWidth": 1440,
+    "fallbackVisible": true,
+    "fallbackHeight": 550,
+    "controls": 0,
+    "providerError": false
+  },
+  "offline_mobile": {
+    "ready": false,
+    "mapHeight": 550,
+    "mapWidth": 390,
+    "fallbackVisible": true,
+    "fallbackHeight": 550,
+    "controls": 0,
+    "providerError": false
+  },
+  "reconnected_mobile": {
+    "ready": true,
+    "mapHeight": 550,
+    "mapWidth": 390,
+    "fallbackVisible": false,
+    "fallbackHeight": 0,
+    "controls": 0,
+    "providerError": false
+  }
+}

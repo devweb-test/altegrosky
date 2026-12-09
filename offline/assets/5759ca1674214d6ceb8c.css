@@ -1,0 +1,4 @@
+.inputtext.err{border-bottom: solid 1px #ff0000!important;}
+.form-group input.err[type=text]{border-bottom: solid 1px #ff0000!important;}
+.resp{width: 100%;font-weight: 700;color:#008000;font-size: 24px;text-align: center;}
+.form-group.flex_bott{display: flex;flex-direction: row;justify-content: space-between;align-items: center;}

@@ -1,0 +1,1903 @@
+{
+  "mode": "file://; all HTTP(S) requests aborted",
+  "pages": [
+    {
+      "path": "/",
+      "file": "index.html",
+      "desktop": {
+        "height": 7980,
+        "width": 6743,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Надежная связь в любых условиях!"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "map": [],
+        "forms": 3,
+        "source_height": 7980,
+        "height_delta": 0,
+        "h1_matches_source": true
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "mobile": {
+        "height": 11566,
+        "width": 395,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Надежная связь в любых условиях!"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "map": [],
+        "forms": 3,
+        "source_height": 11566,
+        "height_delta": 0
+      }
+    },
+    {
+      "path": "/media/",
+      "file": "pages/media.html",
+      "desktop": {
+        "height": 1707,
+        "width": 1440,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Медиа"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "map": [],
+        "forms": 3,
+        "source_height": 1707,
+        "height_delta": 0,
+        "h1_matches_source": true
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": []
+    },
+    {
+      "path": "/media/satellite-industry-outlook/",
+      "file": "pages/industry-outlook.html",
+      "desktop": {
+        "height": 2909,
+        "width": 1440,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Перспективы отрасли"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "map": [],
+        "forms": 3,
+        "source_height": 2909,
+        "height_delta": 0,
+        "h1_matches_source": true
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "mobile": {
+        "height": 5855,
+        "width": 390,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Перспективы отрасли"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "map": [],
+        "forms": 3,
+        "source_height": 5855,
+        "height_delta": 0
+      }
+    },
+    {
+      "path": "/media/satellite-myths/",
+      "file": "pages/satellite-myths.html",
+      "desktop": {
+        "height": 2448,
+        "width": 1440,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Мифы о спутниковой связи"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "map": [],
+        "forms": 3,
+        "source_height": 2448,
+        "height_delta": 0,
+        "h1_matches_source": true
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": []
+    },
+    {
+      "path": "/media/satellite-industry-outlook/kak-vybrat-provaydera-sputnikovogo-interneta-dlya-biznesa/",
+      "file": "pages/article-provider.html",
+      "desktop": {
+        "height": 8859,
+        "width": 1440,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Как выбрать провайдера спутникового интернета для бизнеса: чек-лист из 10 пунктов"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "unloaded"
+          }
+        ],
+        "map": [],
+        "forms": 3,
+        "source_height": 8859,
+        "height_delta": 0,
+        "h1_matches_source": true
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": [
+        "https://api.pinterest.com/v1/urls/count.json?url=file%3A%2F%2F%2Fhome%2Fv_chernyshov%2Faltegrosky%2Foffline%2Fpages%2Farticle-provider.html&callback=__likelyCallbacks.random_fun_2",
+        "https://graph.facebook.com/?id=file%3A%2F%2F%2Fhome%2Fv_chernyshov%2Faltegrosky%2Foffline%2Fpages%2Farticle-provider.html&callback=__likelyCallbacks.random_fun_1",
+        "https://vk.com/share.php?act=count&url=file%3A%2F%2F%2Fhome%2Fv_chernyshov%2Faltegrosky%2Foffline%2Fpages%2Farticle-provider.html&index=0"
+      ],
+      "mobile": {
+        "height": 15761,
+        "width": 390,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Как выбрать провайдера спутникового интернета для бизнеса: чек-лист из 10 пунктов"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "unloaded"
+          }
+        ],
+        "map": [],
+        "forms": 3,
+        "source_height": 15761,
+        "height_delta": 0
+      }
+    },
+    {
+      "path": "/media/satellite-industry-outlook/sputnikovaya-svyaz-na-morskikh-sudakh-i-v-aviatsii/",
+      "file": "pages/article-sea-aviation.html",
+      "desktop": {
+        "height": 6418,
+        "width": 1440,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Спутниковая связь на морских судах и в авиации: чем отличаются L-band, Ku/Ka VSAT и LEO"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "unloaded"
+          }
+        ],
+        "map": [],
+        "forms": 3,
+        "source_height": 6418,
+        "height_delta": 0,
+        "h1_matches_source": true
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": [
+        "https://api.pinterest.com/v1/urls/count.json?url=file%3A%2F%2F%2Fhome%2Fv_chernyshov%2Faltegrosky%2Foffline%2Fpages%2Farticle-sea-aviation.html&callback=__likelyCallbacks.random_fun_2",
+        "https://graph.facebook.com/?id=file%3A%2F%2F%2Fhome%2Fv_chernyshov%2Faltegrosky%2Foffline%2Fpages%2Farticle-sea-aviation.html&callback=__likelyCallbacks.random_fun_1",
+        "https://vk.com/share.php?act=count&url=file%3A%2F%2F%2Fhome%2Fv_chernyshov%2Faltegrosky%2Foffline%2Fpages%2Farticle-sea-aviation.html&index=0"
+      ]
+    },
+    {
+      "path": "/media/satellite-industry-outlook/rezervnyy-sputnikovyy-kanal-dlya-biznesa/",
+      "file": "pages/article-backup.html",
+      "desktop": {
+        "height": 8886,
+        "width": 1440,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Резервный спутниковый канал для бизнеса: как VSAT сохраняет связь при отказе ВОЛС, LTE и радиоканала"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "unloaded"
+          }
+        ],
+        "map": [],
+        "forms": 3,
+        "source_height": 8886,
+        "height_delta": 0,
+        "h1_matches_source": true
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": [
+        "https://api.pinterest.com/v1/urls/count.json?url=file%3A%2F%2F%2Fhome%2Fv_chernyshov%2Faltegrosky%2Foffline%2Fpages%2Farticle-backup.html&callback=__likelyCallbacks.random_fun_2",
+        "https://graph.facebook.com/?id=file%3A%2F%2F%2Fhome%2Fv_chernyshov%2Faltegrosky%2Foffline%2Fpages%2Farticle-backup.html&callback=__likelyCallbacks.random_fun_1",
+        "https://vk.com/share.php?act=count&url=file%3A%2F%2F%2Fhome%2Fv_chernyshov%2Faltegrosky%2Foffline%2Fpages%2Farticle-backup.html&index=0"
+      ]
+    },
+    {
+      "path": "/media/satellite-industry-outlook/diapazony-sputnikovoy-svyazi-dlya-biznesa/",
+      "file": "pages/article-frequency-bands.html",
+      "desktop": {
+        "height": 19417,
+        "width": 1440,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Диапазоны спутниковой связи для бизнеса: как выбрать L, C, Ku или Ka и не ошибиться"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "unloaded"
+          }
+        ],
+        "map": [],
+        "forms": 3,
+        "source_height": 19417,
+        "height_delta": 0,
+        "h1_matches_source": true
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": [
+        "https://api.pinterest.com/v1/urls/count.json?url=file%3A%2F%2F%2Fhome%2Fv_chernyshov%2Faltegrosky%2Foffline%2Fpages%2Farticle-frequency-bands.html&callback=__likelyCallbacks.random_fun_2",
+        "https://graph.facebook.com/?id=file%3A%2F%2F%2Fhome%2Fv_chernyshov%2Faltegrosky%2Foffline%2Fpages%2Farticle-frequency-bands.html&callback=__likelyCallbacks.random_fun_1",
+        "https://vk.com/share.php?act=count&url=file%3A%2F%2F%2Fhome%2Fv_chernyshov%2Faltegrosky%2Foffline%2Fpages%2Farticle-frequency-bands.html&index=0"
+      ]
+    },
+    {
+      "path": "/media/satellite-industry-outlook/internet-dlya-udalennykh-obektov/",
+      "file": "pages/article-remote-sites.html",
+      "desktop": {
+        "height": 9822,
+        "width": 1440,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Интернет для удаленных объектов: как выбрать решение, которое выдержит нагрузку месторождения, вахты, стройки и склада"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "unloaded"
+          }
+        ],
+        "map": [],
+        "forms": 3,
+        "source_height": 9822,
+        "height_delta": 0,
+        "h1_matches_source": true
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": [
+        "https://api.pinterest.com/v1/urls/count.json?url=file%3A%2F%2F%2Fhome%2Fv_chernyshov%2Faltegrosky%2Foffline%2Fpages%2Farticle-remote-sites.html&callback=__likelyCallbacks.random_fun_2",
+        "https://graph.facebook.com/?id=file%3A%2F%2F%2Fhome%2Fv_chernyshov%2Faltegrosky%2Foffline%2Fpages%2Farticle-remote-sites.html&callback=__likelyCallbacks.random_fun_1",
+        "https://vk.com/share.php?act=count&url=file%3A%2F%2F%2Fhome%2Fv_chernyshov%2Faltegrosky%2Foffline%2Fpages%2Farticle-remote-sites.html&index=0"
+      ]
+    },
+    {
+      "path": "/media/satellite-industry-outlook/internet-dlya-rybolovnogo-flota/",
+      "file": "pages/article-fishing-fleet.html",
+      "desktop": {
+        "height": 6029,
+        "width": 1440,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Интернет для рыболовного флота: как спутниковая связь помогает повышать эффективность промысла"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "unloaded"
+          }
+        ],
+        "map": [],
+        "forms": 3,
+        "source_height": 6029,
+        "height_delta": 0,
+        "h1_matches_source": true
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": [
+        "https://api.pinterest.com/v1/urls/count.json?url=file%3A%2F%2F%2Fhome%2Fv_chernyshov%2Faltegrosky%2Foffline%2Fpages%2Farticle-fishing-fleet.html&callback=__likelyCallbacks.random_fun_2",
+        "https://graph.facebook.com/?id=file%3A%2F%2F%2Fhome%2Fv_chernyshov%2Faltegrosky%2Foffline%2Fpages%2Farticle-fishing-fleet.html&callback=__likelyCallbacks.random_fun_1",
+        "https://vk.com/share.php?act=count&url=file%3A%2F%2F%2Fhome%2Fv_chernyshov%2Faltegrosky%2Foffline%2Fpages%2Farticle-fishing-fleet.html&index=0"
+      ]
+    },
+    {
+      "path": "/services/sputnikovyi-internet/",
+      "file": "pages/service-satellite-internet.html",
+      "desktop": {
+        "height": 9226,
+        "width": 1440,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Спутниковый интернет"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "map": [],
+        "forms": 4,
+        "source_height": 9245,
+        "height_delta": -19,
+        "h1_matches_source": true
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": []
+    },
+    {
+      "path": "/services/maritime-vsat/",
+      "file": "pages/service-maritime.html",
+      "desktop": {
+        "height": 9601,
+        "width": 1440,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Морской интернет"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "map": [],
+        "forms": 4,
+        "source_height": 9620,
+        "height_delta": -19,
+        "h1_matches_source": true
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": []
+    },
+    {
+      "path": "/solutions/",
+      "file": "pages/solutions.html",
+      "desktop": {
+        "height": 4035,
+        "width": 10709,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Решения"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "map": [],
+        "forms": 3,
+        "source_height": 4035,
+        "height_delta": 0,
+        "h1_matches_source": true
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": []
+    },
+    {
+      "path": "/svyaz-na-mestorozhdenii/",
+      "file": "pages/solution-oilfield.html",
+      "desktop": {
+        "height": 7152,
+        "width": 10720,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Связь на месторождении"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "map": [],
+        "forms": 3,
+        "source_height": 7152,
+        "height_delta": 0,
+        "h1_matches_source": true
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": []
+    },
+    {
+      "path": "/svyaz-na-vakhte/",
+      "file": "pages/solution-shift-camp.html",
+      "desktop": {
+        "height": 4104,
+        "width": 10720,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Связь на вахте"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "map": [],
+        "forms": 3,
+        "source_height": 4104,
+        "height_delta": 0,
+        "h1_matches_source": true
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": []
+    },
+    {
+      "path": "/stroitelstvo/",
+      "file": "pages/solution-construction.html",
+      "desktop": {
+        "height": 5286,
+        "width": 10720,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Строительство"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "map": [],
+        "forms": 3,
+        "source_height": 5286,
+        "height_delta": 0,
+        "h1_matches_source": true
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": []
+    },
+    {
+      "path": "/elektroenergetika/",
+      "file": "pages/solution-energy.html",
+      "desktop": {
+        "height": 4962,
+        "width": 10720,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Электроэнергетика"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "map": [],
+        "forms": 3,
+        "source_height": 4962,
+        "height_delta": 0,
+        "h1_matches_source": true
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": []
+    },
+    {
+      "path": "/clients/",
+      "file": "pages/clients.html",
+      "desktop": {
+        "height": 3614,
+        "width": 1440,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Клиенты"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "map": [],
+        "forms": 3,
+        "source_height": 3614,
+        "height_delta": 0,
+        "h1_matches_source": true
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": []
+    },
+    {
+      "path": "/clients/1076/",
+      "file": "pages/client-investgeoservice.html",
+      "desktop": {
+        "height": 4029,
+        "width": 1440,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "АО “Инвестгеосервис”"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "map": [],
+        "forms": 3,
+        "source_height": 4029,
+        "height_delta": 0,
+        "h1_matches_source": true
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": []
+    },
+    {
+      "path": "/vsat/",
+      "file": "pages/technology-vsat.html",
+      "desktop": {
+        "height": 7498,
+        "width": 10720,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Фиксированные спутниковые системы связи VSAT"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "map": [],
+        "forms": 4,
+        "source_height": 7517,
+        "height_delta": -19,
+        "h1_matches_source": true
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": []
+    },
+    {
+      "path": "/tehnologiya-fap/",
+      "file": "pages/technology-fap.html",
+      "desktop": {
+        "height": 4524,
+        "width": 10720,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Технология FAP"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "map": [],
+        "forms": 3,
+        "source_height": 4524,
+        "height_delta": 0,
+        "h1_matches_source": true
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": []
+    },
+    {
+      "path": "/service-support/",
+      "file": "pages/support.html",
+      "desktop": {
+        "height": 4707,
+        "width": 10693,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Поддержка"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "map": [],
+        "forms": 3,
+        "source_height": 4707,
+        "height_delta": 0,
+        "h1_matches_source": true
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": []
+    },
+    {
+      "path": "/tekhnicheskaya-podderzhka/",
+      "file": "pages/technical-support.html",
+      "desktop": {
+        "height": 4022,
+        "width": 10720,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Техническая поддержка"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "map": [],
+        "forms": 3,
+        "source_height": 4022,
+        "height_delta": 0,
+        "h1_matches_source": true
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": []
+    },
+    {
+      "path": "/sputnikovyi-internet-ustanovka/",
+      "file": "pages/installation.html",
+      "desktop": {
+        "height": 10595,
+        "width": 10720,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Установка и подключение спутникового интернета"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "map": [],
+        "forms": 4,
+        "source_height": 10614,
+        "height_delta": -19,
+        "h1_matches_source": true
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": []
+    },
+    {
+      "path": "/tekhnicheskaya-dokumentatsiya/",
+      "file": "pages/documentation.html",
+      "desktop": {
+        "height": 3966,
+        "width": 10720,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Техническая документация"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "map": [],
+        "forms": 3,
+        "source_height": 4245,
+        "height_delta": -279,
+        "h1_matches_source": true
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": []
+    },
+    {
+      "path": "/faq/",
+      "file": "pages/faq.html",
+      "desktop": {
+        "height": 3850,
+        "width": 10720,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "FAQ"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "map": [],
+        "forms": 3,
+        "source_height": 4394,
+        "height_delta": -544,
+        "h1_matches_source": true
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": [],
+      "mobile": {
+        "height": 5408,
+        "width": 390,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "FAQ"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "map": [],
+        "forms": 3,
+        "source_height": 5926,
+        "height_delta": -518
+      }
+    },
+    {
+      "path": "/garantii/",
+      "file": "pages/warranties.html",
+      "desktop": {
+        "height": 2879,
+        "width": 10720,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Гарантии"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "map": [],
+        "forms": 3,
+        "source_height": 2879,
+        "height_delta": 0,
+        "h1_matches_source": true
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": []
+    },
+    {
+      "path": "/company/",
+      "file": "pages/company.html",
+      "desktop": {
+        "height": 8901,
+        "width": 10709,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "О компании"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "map": [],
+        "forms": 3,
+        "source_height": 9339,
+        "height_delta": -438,
+        "h1_matches_source": true
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": []
+    },
+    {
+      "path": "/contacts/",
+      "file": "pages/contacts.html",
+      "desktop": {
+        "height": 7096,
+        "width": 10720,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Контакты"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "map": [
+          {
+            "width": 1440,
+            "height": 550
+          }
+        ],
+        "forms": 4,
+        "source_height": 7025,
+        "height_delta": 71,
+        "h1_matches_source": true
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": [
+        "https://maps.googleapis.com/maps/api/js?key=AIzaSyC10wWPZaA7CAIIRwbYaLTptPYoDWnwosE&callback=initMap"
+      ],
+      "mobile": {
+        "height": 10137,
+        "width": 390,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Контакты"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "map": [
+          {
+            "width": 390,
+            "height": 550
+          }
+        ],
+        "forms": 4,
+        "source_height": 10004,
+        "height_delta": 133
+      }
+    },
+    {
+      "path": "/kp-request/",
+      "file": "pages/request-proposal.html",
+      "desktop": {
+        "height": 1809,
+        "width": 1440,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Получите коммерческое предложение и техническое решение"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "unloaded"
+          }
+        ],
+        "map": [],
+        "forms": 5,
+        "source_height": 2025,
+        "height_delta": -216,
+        "h1_matches_source": true
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": []
+    },
+    {
+      "path": "/support-form/",
+      "file": "pages/support-request.html",
+      "desktop": {
+        "height": 2093,
+        "width": 1440,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Обращение в поддержку"
+        ],
+        "font": "Raleway, sans-serif",
+        "brokenImages": [],
+        "fonts": [
+          {
+            "family": "Raleway",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "100",
+            "status": "unloaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Raleway",
+            "weight": "600",
+            "status": "unloaded"
+          }
+        ],
+        "map": [],
+        "forms": 4,
+        "source_height": 2003,
+        "height_delta": 90,
+        "h1_matches_source": true
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": []
+    },
+    {
+      "path": "catalog",
+      "file": "catalog.html",
+      "desktop": {
+        "height": 3541,
+        "width": 1440,
+        "robots": [
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Исходные страницы для «Экспертной среды»"
+        ],
+        "font": "system-ui, sans-serif",
+        "brokenImages": [],
+        "fonts": [],
+        "map": [],
+        "forms": 0
+      },
+      "missing_local_requests": [],
+      "page_errors": [],
+      "blocked_remote_requests": []
+    }
+  ],
+  "interactions": {
+    "sliders": [
+      {
+        "slides": 36,
+        "initialized": true
+      },
+      {
+        "slides": 12,
+        "initialized": true
+      },
+      {
+        "slides": 24,
+        "initialized": true
+      }
+    ],
+    "slider_next": {
+      "before": 12,
+      "after": 13,
+      "changed": true
+    },
+    "mobile_menu": {
+      "open": true,
+      "submenus": 6,
+      "localLinks": 17
+    },
+    "faq": {
+      "expanded": "true",
+      "active": true,
+      "answerHeight": 181,
+      "answerOpacity": "1"
+    },
+    "offline_map": [
+      {
+        "mapHeight": 550,
+        "fallbackHeight": 550,
+        "visible": true
+      }
+    ],
+    "forms": {
+      "action": "#",
+      "notice": "Данные не отправлены: это автономная копия страницы. Для обращения используйте оригинальный сайт или указанные контакты."
+    }
+  },
+  "browser": "156.0.8078.4"
+}
