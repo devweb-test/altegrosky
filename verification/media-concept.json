@@ -1,0 +1,1980 @@
+{
+  "pages": [
+    {
+      "path": "/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Надежная связь в любых условиях!"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/elektroenergetika/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Электроэнергетика"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/faq/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "FAQ"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Экспертная среда"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/biblioteka/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Библиотека материалов"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/biblioteka/arkhitektura-vsat/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Из чего состоит система спутниковой связи VSAT"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/biblioteka/diapazony/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "L, C, Ku и Ka: что сравнивать при выборе"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/biblioteka/geo-meo-leo/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "GEO, MEO и LEO: вопросы для сравнения систем"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/biblioteka/pered-podklyucheniem/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Что уточнить перед подключением спутникового интернета"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/biblioteka/podgotovka-obekta/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Как подготовить удалённый объект к подключению"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/biblioteka/praktika-altegrosky/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Практика AltegroSky: удалённые объекты и связь в особых условиях"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/biblioteka/proverka-provaydera/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "10 вопросов провайдеру спутниковой связи"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/biblioteka/raschet-nagruzki/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Как описать потребность объекта в интернет-трафике"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/biblioteka/rezervnyy-kanal/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Как проверить резервный канал связи"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/biblioteka/shablon-tz/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Исходные требования к спутниковому каналу"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/biblioteka/slovar-terminov/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Термины спутниковой связи для руководителя ИТ"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/biblioteka/svyaz-na-sudne/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Связь на судне: данные для выбора решения"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/mobilnaya-sputnikovaya-svyaz-v-rossii/inmarsat-fleetbroadband-sistema-svyazi-v-more/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Inmarsat Fleetbroadband - система связи в море"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/mobilnaya-sputnikovaya-svyaz-v-rossii/iridium-openport-sputnikovaya-svyaz-v-more/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Iridium OpenPort - спутниковая связь в море"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/mobilnaya-sputnikovaya-svyaz-v-rossii/podvizhnaya-sputnikovaya-svyaz-provaideri/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Провайдеры подвижной спутниковой связи"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/mobilnaya-sputnikovaya-svyaz-v-rossii/sputnikovaya-svyaz-tarify/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Мобильная спутниковая связь тарифы, терминалы, услуги"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/novosti/championship-vsat-2019/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "XI Чемпионат VSAT'2019"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/novosti/interview-telesputnik-2019/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Интервью для журнала «Телеcпутник»"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/novosti/likvidatsii-pozharov-sputnikovaya-svyaz/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Спутниковая связь AltegroSky в зоне ликвидации лесных пожаров"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/novosti/proekt-altegrosky-na-konferentsii-svyaz-na-russkom-severe/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Проект AltegroSky на конференции \"Связь на Русском Севере\""
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/novosti/rasshiryaem-granitsy-morskogo-interneta/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Расширяем границы Морского интернета!"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/novosti/sputnikovyy-kanal-100-mbit-s-v-arktike-v-bukhte-sever/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Как обеспечить спутниковый канал 100 Мбит/с в Арктике: проект AltegroSky в Бухте Север."
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/otrasli/construction/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Строительство"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/otrasli/energy/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Энергетика"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/otrasli/office/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Офисы и филиалы"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/otrasli/remote/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Удалённые объекты"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/otrasli/sea/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Морской и речной флот"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/podobrat-reshenie/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Какое решение подойдёт вашему объекту?"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/resheniya/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Практика и решения"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/rubriki/choice/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Как выбрать решение"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/rubriki/client/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Клиенту на заметку"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/rubriki/expert/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Мнение эксперта"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/rubriki/industry/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Индустрия и технологии"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/rubriki/practice/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Практика AltegroSky"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/rubriki/sectors/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Связь для вашей отрасли"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/rubriki/simple/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Технологии простым языком"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Экспертный журнал"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/bezlimit-v-more/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "«Безлимит» в море: как не утонуть в расходах на трафик"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/chastnye-kompanii-v-kosmicheskoy-infrastrukture-rossii/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Частные компании в космической инфраструктуре России"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/chto-takoe-internet-veshchey/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Что такое интернет вещей и как он работает"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/communication-on-the-move/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Спутниковая связь в движении"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/diapazony-sputnikovoy-svyazi-dlya-biznesa/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Диапазоны спутниковой связи для бизнеса: как выбрать L, C, Ku или Ka и не ошибиться"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/dvuhstoronnij-sputnikovyj-internet/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Как работает двухсторонний спутниковый интернет"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/evolyutsiya-i-razvitie-sputnikovoy-svyazi/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Эволюция и развитие спутниковой связи"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/evolyutsiya-nizkoorbitalnykh-apparatov-dlya-sistem-shpd/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Эволюция низкоорбитальных аппаратов для систем ШПД"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/ground-station-as-a-service/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Ground-station-as-a-service"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/ifec/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Развлечения и связь в полете"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/internet-dlya-rybolovnogo-flota/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Интернет для рыболовного флота: как спутниковая связь помогает повышать эффективность промысла"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/internet-dlya-udalennykh-obektov/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Интернет для удаленных объектов: как выбрать решение, которое выдержит нагрузку месторождения, вахты, стройки и склада"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/kak-provesti-sputnikovyj-internet/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Как провести и подключить спутниковый интернет"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/kak-vybrat-provaydera-sputnikovogo-interneta-dlya-biznesa/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Как выбрать провайдера спутникового интернета для бизнеса: чек-лист из 10 пунктов"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/kakoy-sputnikovyy-internet-vybrat/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Какой спутниковый интернет выбрать"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/kosmicheskie-tekhnologii-v-povsednevnoy-zhizni/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Космические технологии в повседневной жизни"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/ku-i-ka-diapazon/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Ku- или Ka-диапазон?"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/leo-meo-constellations/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Обзор проектов LEO/MEO"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/maritime-vsat-nsr-2020/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Морской VSAT – вызовы 2020"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/nizkoorbitalnye-sputniki-leo-protiv-geostatsionarnykh-geo/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Низкоорбитальные спутники (LEO) против геостационарных (GEO): технологическая революция"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/ot-izolyatsii-k-integratsii-sputnikovaya-svyaz-kak-reshenie/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "От изоляции к интеграции: спутниковая связь как решение"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/perspektivy-sputnikovogo-interneta/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Инновации и перспективы спутникового интернета"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/phased-array-trends/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "ФАР – новые перспективы"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/podklyuchenie-smartfona-k-sputnikam/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Подключение смартфона к спутникам"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/rezervnyy-sputnikovyy-kanal-dlya-biznesa/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Резервный спутниковый канал для бизнеса: как VSAT сохраняет связь при отказе ВОЛС, LTE и радиоканала"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/satellite-iot/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Спутниковый интернет вещей"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/sputnik-vs-5g/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Спутник vs 5G: в чем разница и какая технология перспективнее?"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/sputnikovaya-antenna-kak-rabotaet/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Спутниковая антенна: виды, как работает, особенности"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/sputnikovaya-svyaz-na-morskikh-sudakh-i-v-aviatsii/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Спутниковая связь на морских судах и в авиации: чем отличаются L-band, Ku/Ka VSAT и LEO"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/sputnikovoe-oborudovanie-vidy-kak-vybrat/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Спутниковое оборудование: основные виды, как выбрать"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/sputnikovye-sistemy-svyazi/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Спутниковые системы связи"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/sputnikovyj-internet-ili-provodnoj/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Спутниковый интернет или проводной: что лучше выбрать?"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/virtualizatsiya-setey-v-sputnikovoy-otrasli/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Виртуализация сетей в спутниковой отрасли"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-industry-outlook/za-kulisami-seti/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "За кулисами сети: как спутники «общаются» между собой и с землей?"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-myths/mif-3-sputnikovaya-svyaz-vsat-eto-slozhno/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "МИФ #3: Спутниковая связь VSAT – это сложно"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-myths/mif-4-sputnikovaya-svyaz-vsat-eto-nenadezhno/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "МИФ #4: Спутниковая связь VSAT – это ненадежно"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-myths/mif-5-nezashchishchennost-informatsii-v-vsat-setyakh/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "МИФ #5: Незащищенность информации в VSAT-сетях"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-myths/mif-6-nizkoe-kachestvo-golosovoy-svyazi-v-vsat-setyakh/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Миф #6: Низкое качество голосовой связи в VSAT – сетях"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-myths/mif-7-izluchenie-ot-vsat-antenn-nebezopasno/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Миф #7: Излучение от VSAT-антенн небезопасно"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-myths/myth-dorogo/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "МИФ #1"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-myths/myth-medlenno/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "МИФ #2"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/satellite-myths/skorost-sputnikovogo-interneta/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Какая скорость у спутникового интернета?"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/shkola-svyazi/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Школа связи"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/video/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Видеотека"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/media/vopros-ekspertu/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Вопрос эксперту"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/service-support/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Клиентский навигатор"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/services/maritime-vsat/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Морской интернет"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/services/sputnikovyi-internet/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Спутниковый интернет"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/solutions/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Решения"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/sputnikovyi-internet-ustanovka/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Установка и подключение спутникового интернета"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/stroitelstvo/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Строительство"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/svyaz-na-mestorozhdenii/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Связь на месторождении"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/svyaz-na-vakhte/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Связь на вахте"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/tehnologiya-fap/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Технология FAP"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/tekhnicheskaya-dokumentatsiya/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Техническая документация"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/tekhnicheskaya-podderzhka/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Техническая поддержка"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    },
+    {
+      "path": "/vsat/",
+      "errors": [],
+      "missing": [],
+      "h1": [
+        "Фиксированные спутниковые системы связи VSAT"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "broken": [],
+      "video": 0
+    }
+  ],
+  "responsive": [
+    {
+      "width": 320,
+      "file": "media/index.html",
+      "scroll": 320,
+      "viewport": 320,
+      "overflow": []
+    },
+    {
+      "width": 320,
+      "file": "media/satellite-industry-outlook/index.html",
+      "scroll": 320,
+      "viewport": 320,
+      "overflow": []
+    },
+    {
+      "width": 320,
+      "file": "media/shkola-svyazi/index.html",
+      "scroll": 320,
+      "viewport": 320,
+      "overflow": []
+    },
+    {
+      "width": 320,
+      "file": "media/biblioteka/index.html",
+      "scroll": 320,
+      "viewport": 320,
+      "overflow": []
+    },
+    {
+      "width": 320,
+      "file": "media/podobrat-reshenie/index.html",
+      "scroll": 320,
+      "viewport": 320,
+      "overflow": []
+    },
+    {
+      "width": 320,
+      "file": "media/vopros-ekspertu/index.html",
+      "scroll": 320,
+      "viewport": 320,
+      "overflow": []
+    },
+    {
+      "width": 320,
+      "file": "service-support/index.html",
+      "scroll": 320,
+      "viewport": 320,
+      "overflow": []
+    },
+    {
+      "width": 320,
+      "file": "media/satellite-industry-outlook/kak-vybrat-provaydera-sputnikovogo-interneta-dlya-biznesa/index.html",
+      "scroll": 320,
+      "viewport": 320,
+      "overflow": []
+    },
+    {
+      "width": 390,
+      "file": "media/index.html",
+      "scroll": 390,
+      "viewport": 390,
+      "overflow": []
+    },
+    {
+      "width": 390,
+      "file": "media/satellite-industry-outlook/index.html",
+      "scroll": 390,
+      "viewport": 390,
+      "overflow": []
+    },
+    {
+      "width": 390,
+      "file": "media/shkola-svyazi/index.html",
+      "scroll": 390,
+      "viewport": 390,
+      "overflow": []
+    },
+    {
+      "width": 390,
+      "file": "media/biblioteka/index.html",
+      "scroll": 390,
+      "viewport": 390,
+      "overflow": []
+    },
+    {
+      "width": 390,
+      "file": "media/podobrat-reshenie/index.html",
+      "scroll": 390,
+      "viewport": 390,
+      "overflow": []
+    },
+    {
+      "width": 390,
+      "file": "media/vopros-ekspertu/index.html",
+      "scroll": 390,
+      "viewport": 390,
+      "overflow": []
+    },
+    {
+      "width": 390,
+      "file": "service-support/index.html",
+      "scroll": 390,
+      "viewport": 390,
+      "overflow": []
+    },
+    {
+      "width": 390,
+      "file": "media/satellite-industry-outlook/kak-vybrat-provaydera-sputnikovogo-interneta-dlya-biznesa/index.html",
+      "scroll": 390,
+      "viewport": 390,
+      "overflow": []
+    },
+    {
+      "width": 768,
+      "file": "media/index.html",
+      "scroll": 768,
+      "viewport": 768,
+      "overflow": []
+    },
+    {
+      "width": 768,
+      "file": "media/satellite-industry-outlook/index.html",
+      "scroll": 768,
+      "viewport": 768,
+      "overflow": []
+    },
+    {
+      "width": 768,
+      "file": "media/shkola-svyazi/index.html",
+      "scroll": 768,
+      "viewport": 768,
+      "overflow": []
+    },
+    {
+      "width": 768,
+      "file": "media/biblioteka/index.html",
+      "scroll": 768,
+      "viewport": 768,
+      "overflow": []
+    },
+    {
+      "width": 768,
+      "file": "media/podobrat-reshenie/index.html",
+      "scroll": 768,
+      "viewport": 768,
+      "overflow": []
+    },
+    {
+      "width": 768,
+      "file": "media/vopros-ekspertu/index.html",
+      "scroll": 768,
+      "viewport": 768,
+      "overflow": []
+    },
+    {
+      "width": 768,
+      "file": "service-support/index.html",
+      "scroll": 768,
+      "viewport": 768,
+      "overflow": []
+    },
+    {
+      "width": 768,
+      "file": "media/satellite-industry-outlook/kak-vybrat-provaydera-sputnikovogo-interneta-dlya-biznesa/index.html",
+      "scroll": 768,
+      "viewport": 768,
+      "overflow": []
+    },
+    {
+      "width": 960,
+      "file": "media/index.html",
+      "scroll": 960,
+      "viewport": 960,
+      "overflow": []
+    },
+    {
+      "width": 960,
+      "file": "media/satellite-industry-outlook/index.html",
+      "scroll": 960,
+      "viewport": 960,
+      "overflow": []
+    },
+    {
+      "width": 960,
+      "file": "media/shkola-svyazi/index.html",
+      "scroll": 960,
+      "viewport": 960,
+      "overflow": []
+    },
+    {
+      "width": 960,
+      "file": "media/biblioteka/index.html",
+      "scroll": 960,
+      "viewport": 960,
+      "overflow": []
+    },
+    {
+      "width": 960,
+      "file": "media/podobrat-reshenie/index.html",
+      "scroll": 960,
+      "viewport": 960,
+      "overflow": []
+    },
+    {
+      "width": 960,
+      "file": "media/vopros-ekspertu/index.html",
+      "scroll": 960,
+      "viewport": 960,
+      "overflow": []
+    },
+    {
+      "width": 960,
+      "file": "service-support/index.html",
+      "scroll": 960,
+      "viewport": 960,
+      "overflow": []
+    },
+    {
+      "width": 960,
+      "file": "media/satellite-industry-outlook/kak-vybrat-provaydera-sputnikovogo-interneta-dlya-biznesa/index.html",
+      "scroll": 960,
+      "viewport": 960,
+      "overflow": []
+    },
+    {
+      "width": 1024,
+      "file": "media/index.html",
+      "scroll": 1024,
+      "viewport": 1024,
+      "overflow": []
+    },
+    {
+      "width": 1024,
+      "file": "media/satellite-industry-outlook/index.html",
+      "scroll": 1024,
+      "viewport": 1024,
+      "overflow": []
+    },
+    {
+      "width": 1024,
+      "file": "media/shkola-svyazi/index.html",
+      "scroll": 1024,
+      "viewport": 1024,
+      "overflow": []
+    },
+    {
+      "width": 1024,
+      "file": "media/biblioteka/index.html",
+      "scroll": 1024,
+      "viewport": 1024,
+      "overflow": []
+    },
+    {
+      "width": 1024,
+      "file": "media/podobrat-reshenie/index.html",
+      "scroll": 1024,
+      "viewport": 1024,
+      "overflow": []
+    },
+    {
+      "width": 1024,
+      "file": "media/vopros-ekspertu/index.html",
+      "scroll": 1024,
+      "viewport": 1024,
+      "overflow": []
+    },
+    {
+      "width": 1024,
+      "file": "service-support/index.html",
+      "scroll": 1024,
+      "viewport": 1024,
+      "overflow": []
+    },
+    {
+      "width": 1024,
+      "file": "media/satellite-industry-outlook/kak-vybrat-provaydera-sputnikovogo-interneta-dlya-biznesa/index.html",
+      "scroll": 1024,
+      "viewport": 1024,
+      "overflow": []
+    },
+    {
+      "width": 1440,
+      "file": "media/index.html",
+      "scroll": 1440,
+      "viewport": 1440,
+      "overflow": []
+    },
+    {
+      "width": 1440,
+      "file": "media/satellite-industry-outlook/index.html",
+      "scroll": 1440,
+      "viewport": 1440,
+      "overflow": []
+    },
+    {
+      "width": 1440,
+      "file": "media/shkola-svyazi/index.html",
+      "scroll": 1440,
+      "viewport": 1440,
+      "overflow": []
+    },
+    {
+      "width": 1440,
+      "file": "media/biblioteka/index.html",
+      "scroll": 1440,
+      "viewport": 1440,
+      "overflow": []
+    },
+    {
+      "width": 1440,
+      "file": "media/podobrat-reshenie/index.html",
+      "scroll": 1440,
+      "viewport": 1440,
+      "overflow": []
+    },
+    {
+      "width": 1440,
+      "file": "media/vopros-ekspertu/index.html",
+      "scroll": 1440,
+      "viewport": 1440,
+      "overflow": []
+    },
+    {
+      "width": 1440,
+      "file": "service-support/index.html",
+      "scroll": 1440,
+      "viewport": 1440,
+      "overflow": []
+    },
+    {
+      "width": 1440,
+      "file": "media/satellite-industry-outlook/kak-vybrat-provaydera-sputnikovogo-interneta-dlya-biznesa/index.html",
+      "scroll": 1440,
+      "viewport": 1440,
+      "overflow": []
+    }
+  ],
+  "style_parity": [
+    {
+      "source": ".news-grid-element__name",
+      "target": ".news-grid-element__name",
+      "source_styles": {
+        "fontFamily": "Raleway, sans-serif",
+        "fontSize": "36px",
+        "fontWeight": "300",
+        "lineHeight": "45px",
+        "letterSpacing": "normal",
+        "color": "rgb(30, 34, 190)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "borderTopWidth": "0px",
+        "borderTopColor": "rgb(30, 34, 190)",
+        "textTransform": "none"
+      },
+      "target_styles": {
+        "fontFamily": "Raleway, sans-serif",
+        "fontSize": "36px",
+        "fontWeight": "300",
+        "lineHeight": "45px",
+        "letterSpacing": "normal",
+        "color": "rgb(30, 34, 190)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "borderTopWidth": "0px",
+        "borderTopColor": "rgb(30, 34, 190)",
+        "textTransform": "none"
+      },
+      "differences": {}
+    },
+    {
+      "source": ".main-whats-el__name",
+      "target": ".main-whats-el__name",
+      "source_styles": {
+        "fontFamily": "Raleway, sans-serif",
+        "fontSize": "24px",
+        "fontWeight": "300",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "color": "rgb(40, 40, 40)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "borderTopWidth": "0px",
+        "borderTopColor": "rgb(40, 40, 40)",
+        "textTransform": "none"
+      },
+      "target_styles": {
+        "fontFamily": "Raleway, sans-serif",
+        "fontSize": "24px",
+        "fontWeight": "300",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "color": "rgb(40, 40, 40)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "borderTopWidth": "0px",
+        "borderTopColor": "rgb(40, 40, 40)",
+        "textTransform": "none"
+      },
+      "differences": {}
+    },
+    {
+      "source": ".main-whats-el__info",
+      "target": ".main-whats-el__info",
+      "source_styles": {
+        "fontFamily": "Raleway, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "lineHeight": "13px",
+        "letterSpacing": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "padding": "42px",
+        "borderTopWidth": "0px",
+        "borderTopColor": "rgb(0, 0, 0)",
+        "textTransform": "none"
+      },
+      "target_styles": {
+        "fontFamily": "Raleway, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "lineHeight": "13px",
+        "letterSpacing": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "padding": "42px",
+        "borderTopWidth": "0px",
+        "borderTopColor": "rgb(0, 0, 0)",
+        "textTransform": "none"
+      },
+      "differences": {}
+    },
+    {
+      "source": ".main-whats-el__category",
+      "target": ".main-whats-el__category",
+      "source_styles": {
+        "fontFamily": "Raleway, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "600",
+        "lineHeight": "13px",
+        "letterSpacing": "normal",
+        "color": "rgb(30, 34, 190)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "borderTopWidth": "0px",
+        "borderTopColor": "rgb(30, 34, 190)",
+        "textTransform": "uppercase"
+      },
+      "target_styles": {
+        "fontFamily": "Raleway, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "600",
+        "lineHeight": "13px",
+        "letterSpacing": "normal",
+        "color": "rgb(30, 34, 190)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "borderTopWidth": "0px",
+        "borderTopColor": "rgb(30, 34, 190)",
+        "textTransform": "uppercase"
+      },
+      "differences": {}
+    },
+    {
+      "source": ".main-whats-el__text",
+      "target": ".main-whats-el__text",
+      "source_styles": {
+        "fontFamily": "Raleway, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "lineHeight": "22px",
+        "letterSpacing": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "borderTopWidth": "0px",
+        "borderTopColor": "rgb(0, 0, 0)",
+        "textTransform": "none"
+      },
+      "target_styles": {
+        "fontFamily": "Raleway, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "lineHeight": "22px",
+        "letterSpacing": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "borderTopWidth": "0px",
+        "borderTopColor": "rgb(0, 0, 0)",
+        "textTransform": "none"
+      },
+      "differences": {}
+    },
+    {
+      "source": "h1",
+      "target": "h1",
+      "source_styles": {
+        "fontFamily": "Raleway, sans-serif",
+        "fontSize": "68px",
+        "fontWeight": "300",
+        "lineHeight": "75px",
+        "letterSpacing": "-2.00005px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "borderTopWidth": "0px",
+        "borderTopColor": "rgb(0, 0, 0)",
+        "textTransform": "none"
+      },
+      "target_styles": {
+        "fontFamily": "Raleway, sans-serif",
+        "fontSize": "68px",
+        "fontWeight": "300",
+        "lineHeight": "75px",
+        "letterSpacing": "-2.00005px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "borderTopWidth": "0px",
+        "borderTopColor": "rgb(0, 0, 0)",
+        "textTransform": "none"
+      },
+      "differences": {}
+    },
+    {
+      "source": ".news-detail__buttons .btn",
+      "target": ".media-hero .btn",
+      "source_styles": {
+        "fontFamily": "Raleway, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "500",
+        "lineHeight": "48px",
+        "letterSpacing": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(30, 34, 190)",
+        "borderRadius": "24px",
+        "padding": "0px 31px",
+        "borderTopWidth": "0px",
+        "borderTopColor": "rgb(255, 255, 255)",
+        "textTransform": "uppercase"
+      },
+      "target_styles": {
+        "fontFamily": "Raleway, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "500",
+        "lineHeight": "48px",
+        "letterSpacing": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(30, 34, 190)",
+        "borderRadius": "24px",
+        "padding": "0px 31px",
+        "borderTopWidth": "0px",
+        "borderTopColor": "rgb(255, 255, 255)",
+        "textTransform": "uppercase"
+      },
+      "differences": {}
+    }
+  ],
+  "interactions": {
+    "mobile_menu": true,
+    "search_filter_pagination": {
+      "initial": 12,
+      "after_more": 24,
+      "sector_results": 6,
+      "url_state": true,
+      "empty_state": true
+    },
+    "download": "altegrosky-shablon-tz.pdf",
+    "chooser_and_request": {
+      "validation": true,
+      "context_passed": true,
+      "mailto_prepared": true,
+      "text_download": true,
+      "automatic_submission": false
+    },
+    "old_archive_route": "http://127.0.0.1:35677/altegrosky/media/satellite-industry-outlook/?FILTER_YEAR=2024",
+    "file_archive": "index--6282a8884d27.html?FILTER_YEAR=2024",
+    "file_navigation": true,
+    "mobile_article_contents": {
+      "collapsed_initially": true,
+      "opens_on_click": true
+    }
+  },
+  "files": {
+    "html_count": 678,
+    "robots_failures": [],
+    "pdfs": [
+      {
+        "file": "arkhitektura-vsat.pdf",
+        "bytes": 34055,
+        "pages": 1,
+        "text_characters": 1137,
+        "cyrillic": true
+      },
+      {
+        "file": "diapazony.pdf",
+        "bytes": 32229,
+        "pages": 2,
+        "text_characters": 1172,
+        "cyrillic": true
+      },
+      {
+        "file": "geo-meo-leo.pdf",
+        "bytes": 32520,
+        "pages": 2,
+        "text_characters": 1245,
+        "cyrillic": true
+      },
+      {
+        "file": "pered-podklyucheniem.pdf",
+        "bytes": 29512,
+        "pages": 1,
+        "text_characters": 1003,
+        "cyrillic": true
+      },
+      {
+        "file": "podgotovka-obekta.pdf",
+        "bytes": 31425,
+        "pages": 2,
+        "text_characters": 1195,
+        "cyrillic": true
+      },
+      {
+        "file": "praktika-altegrosky.pdf",
+        "bytes": 35409,
+        "pages": 2,
+        "text_characters": 1681,
+        "cyrillic": true
+      },
+      {
+        "file": "proverka-provaydera.pdf",
+        "bytes": 33446,
+        "pages": 2,
+        "text_characters": 1664,
+        "cyrillic": true
+      },
+      {
+        "file": "raschet-nagruzki.pdf",
+        "bytes": 31490,
+        "pages": 2,
+        "text_characters": 1132,
+        "cyrillic": true
+      },
+      {
+        "file": "rezervnyy-kanal.pdf",
+        "bytes": 31879,
+        "pages": 2,
+        "text_characters": 1103,
+        "cyrillic": true
+      },
+      {
+        "file": "shablon-tz.pdf",
+        "bytes": 32422,
+        "pages": 2,
+        "text_characters": 1472,
+        "cyrillic": true
+      },
+      {
+        "file": "slovar-terminov.pdf",
+        "bytes": 32301,
+        "pages": 2,
+        "text_characters": 1237,
+        "cyrillic": true
+      },
+      {
+        "file": "svyaz-na-sudne.pdf",
+        "bytes": 31718,
+        "pages": 2,
+        "text_characters": 1123,
+        "cyrillic": true
+      }
+    ],
+    "editable_docx": true,
+    "rss_items": 52
+  },
+  "failures": []
+}

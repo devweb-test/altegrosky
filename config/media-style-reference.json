@@ -1,0 +1,145 @@
+{
+  "basis": "Original AltegroSky offline snapshot before concept; Chromium 156, viewport 1440 × 1000",
+  "components": [
+    {
+      "source_file": "media/index.html",
+      "source_selector": ".news-grid-element__name",
+      "target_file": "media/index.html",
+      "target_selector": ".news-grid-element__name",
+      "styles": {
+        "fontFamily": "Raleway, sans-serif",
+        "fontSize": "36px",
+        "fontWeight": "300",
+        "lineHeight": "45px",
+        "letterSpacing": "normal",
+        "color": "rgb(30, 34, 190)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "borderTopWidth": "0px",
+        "borderTopColor": "rgb(30, 34, 190)",
+        "textTransform": "none"
+      }
+    },
+    {
+      "source_file": "media/satellite-industry-outlook/index.html",
+      "source_selector": ".main-whats-el__name",
+      "target_file": "media/satellite-industry-outlook/index.html",
+      "target_selector": ".main-whats-el__name",
+      "styles": {
+        "fontFamily": "Raleway, sans-serif",
+        "fontSize": "24px",
+        "fontWeight": "300",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "color": "rgb(40, 40, 40)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "borderTopWidth": "0px",
+        "borderTopColor": "rgb(40, 40, 40)",
+        "textTransform": "none"
+      }
+    },
+    {
+      "source_file": "media/satellite-industry-outlook/index.html",
+      "source_selector": ".main-whats-el__info",
+      "target_file": "media/satellite-industry-outlook/index.html",
+      "target_selector": ".main-whats-el__info",
+      "styles": {
+        "fontFamily": "Raleway, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "lineHeight": "13px",
+        "letterSpacing": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "padding": "42px",
+        "borderTopWidth": "0px",
+        "borderTopColor": "rgb(0, 0, 0)",
+        "textTransform": "none"
+      }
+    },
+    {
+      "source_file": "media/satellite-industry-outlook/index.html",
+      "source_selector": ".main-whats-el__category",
+      "target_file": "media/satellite-industry-outlook/index.html",
+      "target_selector": ".main-whats-el__category",
+      "styles": {
+        "fontFamily": "Raleway, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "600",
+        "lineHeight": "13px",
+        "letterSpacing": "normal",
+        "color": "rgb(30, 34, 190)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "borderTopWidth": "0px",
+        "borderTopColor": "rgb(30, 34, 190)",
+        "textTransform": "uppercase"
+      }
+    },
+    {
+      "source_file": "media/satellite-industry-outlook/index.html",
+      "source_selector": ".main-whats-el__text",
+      "target_file": "media/satellite-industry-outlook/index.html",
+      "target_selector": ".main-whats-el__text",
+      "styles": {
+        "fontFamily": "Raleway, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "lineHeight": "22px",
+        "letterSpacing": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "borderTopWidth": "0px",
+        "borderTopColor": "rgb(0, 0, 0)",
+        "textTransform": "none"
+      }
+    },
+    {
+      "source_file": "media/satellite-industry-outlook/index.html",
+      "source_selector": "h1",
+      "target_file": "media/satellite-industry-outlook/index.html",
+      "target_selector": "h1",
+      "styles": {
+        "fontFamily": "Raleway, sans-serif",
+        "fontSize": "68px",
+        "fontWeight": "300",
+        "lineHeight": "75px",
+        "letterSpacing": "-2.00005px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "borderTopWidth": "0px",
+        "borderTopColor": "rgb(0, 0, 0)",
+        "textTransform": "none"
+      }
+    },
+    {
+      "source_file": "media/satellite-industry-outlook/kak-vybrat-provaydera-sputnikovogo-interneta-dlya-biznesa/index.html",
+      "source_selector": ".news-detail__buttons .btn",
+      "target_file": "media/index.html",
+      "target_selector": ".media-hero .btn",
+      "styles": {
+        "fontFamily": "Raleway, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "500",
+        "lineHeight": "48px",
+        "letterSpacing": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(30, 34, 190)",
+        "borderRadius": "24px",
+        "padding": "0px 31px",
+        "borderTopWidth": "0px",
+        "borderTopColor": "rgb(255, 255, 255)",
+        "textTransform": "uppercase"
+      }
+    }
+  ]
+}

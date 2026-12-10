@@ -6811,6 +6811,186 @@
       "status": 200,
       "source_sha256": "f9f310fe1903e286386bf8da51611214f3f429364d1be7a0a68e1b35ac289bed",
       "source_bytes": 130761
+    },
+    {
+      "path": "/media/rubriki/industry/",
+      "file": "media/rubriki/industry/index.html",
+      "title": "Индустрия и технологии",
+      "concept": true
+    },
+    {
+      "path": "/media/rubriki/simple/",
+      "file": "media/rubriki/simple/index.html",
+      "title": "Технологии простым языком",
+      "concept": true
+    },
+    {
+      "path": "/media/rubriki/sectors/",
+      "file": "media/rubriki/sectors/index.html",
+      "title": "Связь для вашей отрасли",
+      "concept": true
+    },
+    {
+      "path": "/media/rubriki/choice/",
+      "file": "media/rubriki/choice/index.html",
+      "title": "Как выбрать решение",
+      "concept": true
+    },
+    {
+      "path": "/media/rubriki/practice/",
+      "file": "media/rubriki/practice/index.html",
+      "title": "Практика AltegroSky",
+      "concept": true
+    },
+    {
+      "path": "/media/rubriki/client/",
+      "file": "media/rubriki/client/index.html",
+      "title": "Клиенту на заметку",
+      "concept": true
+    },
+    {
+      "path": "/media/rubriki/expert/",
+      "file": "media/rubriki/expert/index.html",
+      "title": "Мнение эксперта",
+      "concept": true
+    },
+    {
+      "path": "/media/shkola-svyazi/",
+      "file": "media/shkola-svyazi/index.html",
+      "title": "Школа связи",
+      "concept": true
+    },
+    {
+      "path": "/media/resheniya/",
+      "file": "media/resheniya/index.html",
+      "title": "Практика и решения",
+      "concept": true
+    },
+    {
+      "path": "/media/biblioteka/",
+      "file": "media/biblioteka/index.html",
+      "title": "Библиотека материалов",
+      "concept": true
+    },
+    {
+      "path": "/media/video/",
+      "file": "media/video/index.html",
+      "title": "Видеотека",
+      "concept": true
+    },
+    {
+      "path": "/media/otrasli/remote/",
+      "file": "media/otrasli/remote/index.html",
+      "title": "Удалённые объекты",
+      "concept": true
+    },
+    {
+      "path": "/media/otrasli/sea/",
+      "file": "media/otrasli/sea/index.html",
+      "title": "Морской и речной флот",
+      "concept": true
+    },
+    {
+      "path": "/media/otrasli/construction/",
+      "file": "media/otrasli/construction/index.html",
+      "title": "Строительство",
+      "concept": true
+    },
+    {
+      "path": "/media/otrasli/energy/",
+      "file": "media/otrasli/energy/index.html",
+      "title": "Энергетика",
+      "concept": true
+    },
+    {
+      "path": "/media/otrasli/office/",
+      "file": "media/otrasli/office/index.html",
+      "title": "Офисы и филиалы",
+      "concept": true
+    },
+    {
+      "path": "/media/vopros-ekspertu/",
+      "file": "media/vopros-ekspertu/index.html",
+      "title": "Вопрос эксперту",
+      "concept": true
+    },
+    {
+      "path": "/media/podobrat-reshenie/",
+      "file": "media/podobrat-reshenie/index.html",
+      "title": "Подбор решения по задаче",
+      "concept": true
+    },
+    {
+      "path": "/media/biblioteka/proverka-provaydera/",
+      "file": "media/biblioteka/proverka-provaydera/index.html",
+      "title": "10 вопросов провайдеру спутниковой связи",
+      "concept": true
+    },
+    {
+      "path": "/media/biblioteka/podgotovka-obekta/",
+      "file": "media/biblioteka/podgotovka-obekta/index.html",
+      "title": "Как подготовить удалённый объект к подключению",
+      "concept": true
+    },
+    {
+      "path": "/media/biblioteka/shablon-tz/",
+      "file": "media/biblioteka/shablon-tz/index.html",
+      "title": "Исходные требования к спутниковому каналу",
+      "concept": true
+    },
+    {
+      "path": "/media/biblioteka/diapazony/",
+      "file": "media/biblioteka/diapazony/index.html",
+      "title": "L, C, Ku и Ka: что сравнивать при выборе",
+      "concept": true
+    },
+    {
+      "path": "/media/biblioteka/arkhitektura-vsat/",
+      "file": "media/biblioteka/arkhitektura-vsat/index.html",
+      "title": "Из чего состоит система спутниковой связи VSAT",
+      "concept": true
+    },
+    {
+      "path": "/media/biblioteka/pered-podklyucheniem/",
+      "file": "media/biblioteka/pered-podklyucheniem/index.html",
+      "title": "Что уточнить перед подключением спутникового интернета",
+      "concept": true
+    },
+    {
+      "path": "/media/biblioteka/rezervnyy-kanal/",
+      "file": "media/biblioteka/rezervnyy-kanal/index.html",
+      "title": "Как проверить резервный канал связи",
+      "concept": true
+    },
+    {
+      "path": "/media/biblioteka/raschet-nagruzki/",
+      "file": "media/biblioteka/raschet-nagruzki/index.html",
+      "title": "Как описать потребность объекта в интернет-трафике",
+      "concept": true
+    },
+    {
+      "path": "/media/biblioteka/slovar-terminov/",
+      "file": "media/biblioteka/slovar-terminov/index.html",
+      "title": "Термины спутниковой связи для руководителя ИТ",
+      "concept": true
+    },
+    {
+      "path": "/media/biblioteka/svyaz-na-sudne/",
+      "file": "media/biblioteka/svyaz-na-sudne/index.html",
+      "title": "Связь на судне: данные для выбора решения",
+      "concept": true
+    },
+    {
+      "path": "/media/biblioteka/geo-meo-leo/",
+      "file": "media/biblioteka/geo-meo-leo/index.html",
+      "title": "GEO, MEO и LEO: вопросы для сравнения систем",
+      "concept": true
+    },
+    {
+      "path": "/media/biblioteka/praktika-altegrosky/",
+      "file": "media/biblioteka/praktika-altegrosky/index.html",
+      "title": "Практика AltegroSky: удалённые объекты и связь в особых условиях",
+      "concept": true
     }
   ],
   "assets": [
@@ -19960,5 +20140,523 @@
     "https://altegrosky.ru/Комплект Jupiter Hughes.pdf",
     "https://altegrosky.ru/Комплект Newtec Dialog.pdf",
     "https://altegrosky.ru/Комплект iDirect iQ Series.pdf"
-  ]
+  ],
+  "media_concept": {
+    "source_document": "Блог_AS.docx",
+    "articles": 52,
+    "resources": 12,
+    "routes": [
+      {
+        "path": "/media/",
+        "file": "media/index.html",
+        "title": "Экспертная среда"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/",
+        "file": "media/satellite-industry-outlook/index.html",
+        "title": "Экспертный журнал"
+      },
+      {
+        "path": "/media/rubriki/industry/",
+        "file": "media/rubriki/industry/index.html",
+        "title": "Индустрия и технологии"
+      },
+      {
+        "path": "/media/rubriki/simple/",
+        "file": "media/rubriki/simple/index.html",
+        "title": "Технологии простым языком"
+      },
+      {
+        "path": "/media/rubriki/sectors/",
+        "file": "media/rubriki/sectors/index.html",
+        "title": "Связь для вашей отрасли"
+      },
+      {
+        "path": "/media/rubriki/choice/",
+        "file": "media/rubriki/choice/index.html",
+        "title": "Как выбрать решение"
+      },
+      {
+        "path": "/media/rubriki/practice/",
+        "file": "media/rubriki/practice/index.html",
+        "title": "Практика AltegroSky"
+      },
+      {
+        "path": "/media/rubriki/client/",
+        "file": "media/rubriki/client/index.html",
+        "title": "Клиенту на заметку"
+      },
+      {
+        "path": "/media/rubriki/expert/",
+        "file": "media/rubriki/expert/index.html",
+        "title": "Мнение эксперта"
+      },
+      {
+        "path": "/media/shkola-svyazi/",
+        "file": "media/shkola-svyazi/index.html",
+        "title": "Школа связи"
+      },
+      {
+        "path": "/media/resheniya/",
+        "file": "media/resheniya/index.html",
+        "title": "Практика и решения"
+      },
+      {
+        "path": "/media/biblioteka/",
+        "file": "media/biblioteka/index.html",
+        "title": "Библиотека материалов"
+      },
+      {
+        "path": "/media/video/",
+        "file": "media/video/index.html",
+        "title": "Видеотека"
+      },
+      {
+        "path": "/media/otrasli/remote/",
+        "file": "media/otrasli/remote/index.html",
+        "title": "Удалённые объекты"
+      },
+      {
+        "path": "/media/otrasli/sea/",
+        "file": "media/otrasli/sea/index.html",
+        "title": "Морской и речной флот"
+      },
+      {
+        "path": "/media/otrasli/construction/",
+        "file": "media/otrasli/construction/index.html",
+        "title": "Строительство"
+      },
+      {
+        "path": "/media/otrasli/energy/",
+        "file": "media/otrasli/energy/index.html",
+        "title": "Энергетика"
+      },
+      {
+        "path": "/media/otrasli/office/",
+        "file": "media/otrasli/office/index.html",
+        "title": "Офисы и филиалы"
+      },
+      {
+        "path": "/service-support/",
+        "file": "service-support/index.html",
+        "title": "Клиентский навигатор"
+      },
+      {
+        "path": "/media/vopros-ekspertu/",
+        "file": "media/vopros-ekspertu/index.html",
+        "title": "Вопрос эксперту"
+      },
+      {
+        "path": "/media/podobrat-reshenie/",
+        "file": "media/podobrat-reshenie/index.html",
+        "title": "Подбор решения по задаче"
+      },
+      {
+        "path": "/media/biblioteka/proverka-provaydera/",
+        "file": "media/biblioteka/proverka-provaydera/index.html",
+        "title": "10 вопросов провайдеру спутниковой связи"
+      },
+      {
+        "path": "/media/biblioteka/podgotovka-obekta/",
+        "file": "media/biblioteka/podgotovka-obekta/index.html",
+        "title": "Как подготовить удалённый объект к подключению"
+      },
+      {
+        "path": "/media/biblioteka/shablon-tz/",
+        "file": "media/biblioteka/shablon-tz/index.html",
+        "title": "Исходные требования к спутниковому каналу"
+      },
+      {
+        "path": "/media/biblioteka/diapazony/",
+        "file": "media/biblioteka/diapazony/index.html",
+        "title": "L, C, Ku и Ka: что сравнивать при выборе"
+      },
+      {
+        "path": "/media/biblioteka/arkhitektura-vsat/",
+        "file": "media/biblioteka/arkhitektura-vsat/index.html",
+        "title": "Из чего состоит система спутниковой связи VSAT"
+      },
+      {
+        "path": "/media/biblioteka/pered-podklyucheniem/",
+        "file": "media/biblioteka/pered-podklyucheniem/index.html",
+        "title": "Что уточнить перед подключением спутникового интернета"
+      },
+      {
+        "path": "/media/biblioteka/rezervnyy-kanal/",
+        "file": "media/biblioteka/rezervnyy-kanal/index.html",
+        "title": "Как проверить резервный канал связи"
+      },
+      {
+        "path": "/media/biblioteka/raschet-nagruzki/",
+        "file": "media/biblioteka/raschet-nagruzki/index.html",
+        "title": "Как описать потребность объекта в интернет-трафике"
+      },
+      {
+        "path": "/media/biblioteka/slovar-terminov/",
+        "file": "media/biblioteka/slovar-terminov/index.html",
+        "title": "Термины спутниковой связи для руководителя ИТ"
+      },
+      {
+        "path": "/media/biblioteka/svyaz-na-sudne/",
+        "file": "media/biblioteka/svyaz-na-sudne/index.html",
+        "title": "Связь на судне: данные для выбора решения"
+      },
+      {
+        "path": "/media/biblioteka/geo-meo-leo/",
+        "file": "media/biblioteka/geo-meo-leo/index.html",
+        "title": "GEO, MEO и LEO: вопросы для сравнения систем"
+      },
+      {
+        "path": "/media/biblioteka/praktika-altegrosky/",
+        "file": "media/biblioteka/praktika-altegrosky/index.html",
+        "title": "Практика AltegroSky: удалённые объекты и связь в особых условиях"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/kak-vybrat-provaydera-sputnikovogo-interneta-dlya-biznesa/",
+        "file": "media/satellite-industry-outlook/kak-vybrat-provaydera-sputnikovogo-interneta-dlya-biznesa/index.html",
+        "title": "Как выбрать провайдера спутникового интернета для бизнеса: чек-лист из 10 пунктов"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/internet-dlya-udalennykh-obektov/",
+        "file": "media/satellite-industry-outlook/internet-dlya-udalennykh-obektov/index.html",
+        "title": "Интернет для удаленных объектов: как выбрать решение, которое выдержит нагрузку месторождения, вахты, стройки и склада"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/rezervnyy-sputnikovyy-kanal-dlya-biznesa/",
+        "file": "media/satellite-industry-outlook/rezervnyy-sputnikovyy-kanal-dlya-biznesa/index.html",
+        "title": "Резервный спутниковый канал для бизнеса: как VSAT сохраняет связь при отказе ВОЛС, LTE и радиоканала"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/diapazony-sputnikovoy-svyazi-dlya-biznesa/",
+        "file": "media/satellite-industry-outlook/diapazony-sputnikovoy-svyazi-dlya-biznesa/index.html",
+        "title": "Диапазоны спутниковой связи для бизнеса: как выбрать L, C, Ku или Ka и не ошибиться"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/sputnikovaya-svyaz-na-morskikh-sudakh-i-v-aviatsii/",
+        "file": "media/satellite-industry-outlook/sputnikovaya-svyaz-na-morskikh-sudakh-i-v-aviatsii/index.html",
+        "title": "Спутниковая связь на морских судах и в авиации: чем отличаются L-band, Ku/Ka VSAT и LEO"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/internet-dlya-rybolovnogo-flota/",
+        "file": "media/satellite-industry-outlook/internet-dlya-rybolovnogo-flota/index.html",
+        "title": "Интернет для рыболовного флота: как спутниковая связь помогает повышать эффективность промысла"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/ground-station-as-a-service/",
+        "file": "media/satellite-industry-outlook/ground-station-as-a-service/index.html",
+        "title": "Ground-station-as-a-service"
+      },
+      {
+        "path": "/media/mobilnaya-sputnikovaya-svyaz-v-rossii/inmarsat-fleetbroadband-sistema-svyazi-v-more/",
+        "file": "media/mobilnaya-sputnikovaya-svyaz-v-rossii/inmarsat-fleetbroadband-sistema-svyazi-v-more/index.html",
+        "title": "Inmarsat Fleetbroadband - система связи в море"
+      },
+      {
+        "path": "/media/mobilnaya-sputnikovaya-svyaz-v-rossii/iridium-openport-sputnikovaya-svyaz-v-more/",
+        "file": "media/mobilnaya-sputnikovaya-svyaz-v-rossii/iridium-openport-sputnikovaya-svyaz-v-more/index.html",
+        "title": "Iridium OpenPort - спутниковая связь в море"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/ku-i-ka-diapazon/",
+        "file": "media/satellite-industry-outlook/ku-i-ka-diapazon/index.html",
+        "title": "Ku- или Ka-диапазон?"
+      },
+      {
+        "path": "/media/novosti/championship-vsat-2019/",
+        "file": "media/novosti/championship-vsat-2019/index.html",
+        "title": "XI Чемпионат VSAT'2019"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/bezlimit-v-more/",
+        "file": "media/satellite-industry-outlook/bezlimit-v-more/index.html",
+        "title": "«Безлимит» в море: как не утонуть в расходах на трафик"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/virtualizatsiya-setey-v-sputnikovoy-otrasli/",
+        "file": "media/satellite-industry-outlook/virtualizatsiya-setey-v-sputnikovoy-otrasli/index.html",
+        "title": "Виртуализация сетей в спутниковой отрасли"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/za-kulisami-seti/",
+        "file": "media/satellite-industry-outlook/za-kulisami-seti/index.html",
+        "title": "За кулисами сети: как спутники «общаются» между собой и с землей?"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/perspektivy-sputnikovogo-interneta/",
+        "file": "media/satellite-industry-outlook/perspektivy-sputnikovogo-interneta/index.html",
+        "title": "Инновации и перспективы спутникового интернета"
+      },
+      {
+        "path": "/media/novosti/interview-telesputnik-2019/",
+        "file": "media/novosti/interview-telesputnik-2019/index.html",
+        "title": "Интервью для журнала «Телеcпутник»"
+      },
+      {
+        "path": "/media/novosti/sputnikovyy-kanal-100-mbit-s-v-arktike-v-bukhte-sever/",
+        "file": "media/novosti/sputnikovyy-kanal-100-mbit-s-v-arktike-v-bukhte-sever/index.html",
+        "title": "Как обеспечить спутниковый канал 100 Мбит/с в Арктике: проект AltegroSky в Бухте Север."
+      },
+      {
+        "path": "/media/satellite-industry-outlook/kak-provesti-sputnikovyj-internet/",
+        "file": "media/satellite-industry-outlook/kak-provesti-sputnikovyj-internet/index.html",
+        "title": "Как провести и подключить спутниковый интернет"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/dvuhstoronnij-sputnikovyj-internet/",
+        "file": "media/satellite-industry-outlook/dvuhstoronnij-sputnikovyj-internet/index.html",
+        "title": "Как работает двухсторонний спутниковый интернет"
+      },
+      {
+        "path": "/media/satellite-myths/skorost-sputnikovogo-interneta/",
+        "file": "media/satellite-myths/skorost-sputnikovogo-interneta/index.html",
+        "title": "Какая скорость у спутникового интернета?"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/kakoy-sputnikovyy-internet-vybrat/",
+        "file": "media/satellite-industry-outlook/kakoy-sputnikovyy-internet-vybrat/index.html",
+        "title": "Какой спутниковый интернет выбрать"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/kosmicheskie-tekhnologii-v-povsednevnoy-zhizni/",
+        "file": "media/satellite-industry-outlook/kosmicheskie-tekhnologii-v-povsednevnoy-zhizni/index.html",
+        "title": "Космические технологии в повседневной жизни"
+      },
+      {
+        "path": "/media/satellite-myths/myth-dorogo/",
+        "file": "media/satellite-myths/myth-dorogo/index.html",
+        "title": "МИФ #1"
+      },
+      {
+        "path": "/media/satellite-myths/myth-medlenno/",
+        "file": "media/satellite-myths/myth-medlenno/index.html",
+        "title": "МИФ #2"
+      },
+      {
+        "path": "/media/satellite-myths/mif-3-sputnikovaya-svyaz-vsat-eto-slozhno/",
+        "file": "media/satellite-myths/mif-3-sputnikovaya-svyaz-vsat-eto-slozhno/index.html",
+        "title": "МИФ #3: Спутниковая связь VSAT – это сложно"
+      },
+      {
+        "path": "/media/satellite-myths/mif-4-sputnikovaya-svyaz-vsat-eto-nenadezhno/",
+        "file": "media/satellite-myths/mif-4-sputnikovaya-svyaz-vsat-eto-nenadezhno/index.html",
+        "title": "МИФ #4: Спутниковая связь VSAT – это ненадежно"
+      },
+      {
+        "path": "/media/satellite-myths/mif-5-nezashchishchennost-informatsii-v-vsat-setyakh/",
+        "file": "media/satellite-myths/mif-5-nezashchishchennost-informatsii-v-vsat-setyakh/index.html",
+        "title": "МИФ #5: Незащищенность информации в VSAT-сетях"
+      },
+      {
+        "path": "/media/satellite-myths/mif-6-nizkoe-kachestvo-golosovoy-svyazi-v-vsat-setyakh/",
+        "file": "media/satellite-myths/mif-6-nizkoe-kachestvo-golosovoy-svyazi-v-vsat-setyakh/index.html",
+        "title": "Миф #6: Низкое качество голосовой связи в VSAT – сетях"
+      },
+      {
+        "path": "/media/satellite-myths/mif-7-izluchenie-ot-vsat-antenn-nebezopasno/",
+        "file": "media/satellite-myths/mif-7-izluchenie-ot-vsat-antenn-nebezopasno/index.html",
+        "title": "Миф #7: Излучение от VSAT-антенн небезопасно"
+      },
+      {
+        "path": "/media/mobilnaya-sputnikovaya-svyaz-v-rossii/sputnikovaya-svyaz-tarify/",
+        "file": "media/mobilnaya-sputnikovaya-svyaz-v-rossii/sputnikovaya-svyaz-tarify/index.html",
+        "title": "Мобильная спутниковая связь тарифы, терминалы, услуги"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/maritime-vsat-nsr-2020/",
+        "file": "media/satellite-industry-outlook/maritime-vsat-nsr-2020/index.html",
+        "title": "Морской VSAT – вызовы 2020"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/nizkoorbitalnye-sputniki-leo-protiv-geostatsionarnykh-geo/",
+        "file": "media/satellite-industry-outlook/nizkoorbitalnye-sputniki-leo-protiv-geostatsionarnykh-geo/index.html",
+        "title": "Низкоорбитальные спутники (LEO) против геостационарных (GEO): технологическая революция"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/leo-meo-constellations/",
+        "file": "media/satellite-industry-outlook/leo-meo-constellations/index.html",
+        "title": "Обзор проектов LEO/MEO"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/ot-izolyatsii-k-integratsii-sputnikovaya-svyaz-kak-reshenie/",
+        "file": "media/satellite-industry-outlook/ot-izolyatsii-k-integratsii-sputnikovaya-svyaz-kak-reshenie/index.html",
+        "title": "От изоляции к интеграции: спутниковая связь как решение"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/podklyuchenie-smartfona-k-sputnikam/",
+        "file": "media/satellite-industry-outlook/podklyuchenie-smartfona-k-sputnikam/index.html",
+        "title": "Подключение смартфона к спутникам"
+      },
+      {
+        "path": "/media/mobilnaya-sputnikovaya-svyaz-v-rossii/podvizhnaya-sputnikovaya-svyaz-provaideri/",
+        "file": "media/mobilnaya-sputnikovaya-svyaz-v-rossii/podvizhnaya-sputnikovaya-svyaz-provaideri/index.html",
+        "title": "Провайдеры подвижной спутниковой связи"
+      },
+      {
+        "path": "/media/novosti/proekt-altegrosky-na-konferentsii-svyaz-na-russkom-severe/",
+        "file": "media/novosti/proekt-altegrosky-na-konferentsii-svyaz-na-russkom-severe/index.html",
+        "title": "Проект AltegroSky на конференции \"Связь на Русском Севере\""
+      },
+      {
+        "path": "/media/satellite-industry-outlook/ifec/",
+        "file": "media/satellite-industry-outlook/ifec/index.html",
+        "title": "Развлечения и связь в полете"
+      },
+      {
+        "path": "/media/novosti/rasshiryaem-granitsy-morskogo-interneta/",
+        "file": "media/novosti/rasshiryaem-granitsy-morskogo-interneta/index.html",
+        "title": "Расширяем границы Морского интернета!"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/sputnik-vs-5g/",
+        "file": "media/satellite-industry-outlook/sputnik-vs-5g/index.html",
+        "title": "Спутник vs 5G: в чем разница и какая технология перспективнее?"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/sputnikovaya-antenna-kak-rabotaet/",
+        "file": "media/satellite-industry-outlook/sputnikovaya-antenna-kak-rabotaet/index.html",
+        "title": "Спутниковая антенна: виды, как работает, особенности"
+      },
+      {
+        "path": "/media/novosti/likvidatsii-pozharov-sputnikovaya-svyaz/",
+        "file": "media/novosti/likvidatsii-pozharov-sputnikovaya-svyaz/index.html",
+        "title": "Спутниковая связь AltegroSky в зоне ликвидации лесных пожаров"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/communication-on-the-move/",
+        "file": "media/satellite-industry-outlook/communication-on-the-move/index.html",
+        "title": "Спутниковая связь в движении"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/sputnikovoe-oborudovanie-vidy-kak-vybrat/",
+        "file": "media/satellite-industry-outlook/sputnikovoe-oborudovanie-vidy-kak-vybrat/index.html",
+        "title": "Спутниковое оборудование: основные виды, как выбрать"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/sputnikovye-sistemy-svyazi/",
+        "file": "media/satellite-industry-outlook/sputnikovye-sistemy-svyazi/index.html",
+        "title": "Спутниковые системы связи"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/satellite-iot/",
+        "file": "media/satellite-industry-outlook/satellite-iot/index.html",
+        "title": "Спутниковый интернет вещей"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/sputnikovyj-internet-ili-provodnoj/",
+        "file": "media/satellite-industry-outlook/sputnikovyj-internet-ili-provodnoj/index.html",
+        "title": "Спутниковый интернет или проводной: что лучше выбрать?"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/phased-array-trends/",
+        "file": "media/satellite-industry-outlook/phased-array-trends/index.html",
+        "title": "ФАР – новые перспективы"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/chastnye-kompanii-v-kosmicheskoy-infrastrukture-rossii/",
+        "file": "media/satellite-industry-outlook/chastnye-kompanii-v-kosmicheskoy-infrastrukture-rossii/index.html",
+        "title": "Частные компании в космической инфраструктуре России"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/chto-takoe-internet-veshchey/",
+        "file": "media/satellite-industry-outlook/chto-takoe-internet-veshchey/index.html",
+        "title": "Что такое интернет вещей и как он работает"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/evolyutsiya-i-razvitie-sputnikovoy-svyazi/",
+        "file": "media/satellite-industry-outlook/evolyutsiya-i-razvitie-sputnikovoy-svyazi/index.html",
+        "title": "Эволюция и развитие спутниковой связи"
+      },
+      {
+        "path": "/media/satellite-industry-outlook/evolyutsiya-nizkoorbitalnykh-apparatov-dlya-sistem-shpd/",
+        "file": "media/satellite-industry-outlook/evolyutsiya-nizkoorbitalnykh-apparatov-dlya-sistem-shpd/index.html",
+        "title": "Эволюция низкоорбитальных аппаратов для систем ШПД"
+      },
+      {
+        "path": "/",
+        "file": "index.html",
+        "title": "Надежная связь в любых условиях!",
+        "enhancement": true
+      },
+      {
+        "path": "/services/sputnikovyi-internet/",
+        "file": "services/sputnikovyi-internet/index.html",
+        "title": "Спутниковый интернет",
+        "enhancement": true
+      },
+      {
+        "path": "/services/maritime-vsat/",
+        "file": "services/maritime-vsat/index.html",
+        "title": "Морской интернет",
+        "enhancement": true
+      },
+      {
+        "path": "/solutions/",
+        "file": "solutions/index.html",
+        "title": "Решения",
+        "enhancement": true
+      },
+      {
+        "path": "/svyaz-na-mestorozhdenii/",
+        "file": "svyaz-na-mestorozhdenii/index.html",
+        "title": "Связь на месторождении",
+        "enhancement": true
+      },
+      {
+        "path": "/svyaz-na-vakhte/",
+        "file": "svyaz-na-vakhte/index.html",
+        "title": "Связь на вахте",
+        "enhancement": true
+      },
+      {
+        "path": "/stroitelstvo/",
+        "file": "stroitelstvo/index.html",
+        "title": "Строительство",
+        "enhancement": true
+      },
+      {
+        "path": "/elektroenergetika/",
+        "file": "elektroenergetika/index.html",
+        "title": "Электроэнергетика",
+        "enhancement": true
+      },
+      {
+        "path": "/vsat/",
+        "file": "vsat/index.html",
+        "title": "Фиксированные спутниковые системы связи VSAT",
+        "enhancement": true
+      },
+      {
+        "path": "/tehnologiya-fap/",
+        "file": "tehnologiya-fap/index.html",
+        "title": "Технология FAP",
+        "enhancement": true
+      },
+      {
+        "path": "/tekhnicheskaya-dokumentatsiya/",
+        "file": "tekhnicheskaya-dokumentatsiya/index.html",
+        "title": "Техническая документация",
+        "enhancement": true
+      },
+      {
+        "path": "/sputnikovyi-internet-ustanovka/",
+        "file": "sputnikovyi-internet-ustanovka/index.html",
+        "title": "Установка и подключение спутникового интернета",
+        "enhancement": true
+      },
+      {
+        "path": "/tekhnicheskaya-podderzhka/",
+        "file": "tekhnicheskaya-podderzhka/index.html",
+        "title": "Техническая поддержка",
+        "enhancement": true
+      },
+      {
+        "path": "/faq/",
+        "file": "faq/index.html",
+        "title": "FAQ",
+        "enhancement": true
+      }
+    ],
+    "forms": "prepare locally; user sends with mail client",
+    "videos": "archival image placeholders; no video files"
+  }
 }

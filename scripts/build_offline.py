@@ -621,6 +621,9 @@ def main():
     recovery = '<!doctype html><html lang="ru"><head><meta charset="utf-8"/><meta content="noindex, nofollow" name="robots"/><title>AltegroSky — страница не найдена</title></head><body><h1>Страница не найдена</h1><p><a href="./">На главную</a></p><script>var redirects=' + json.dumps(redirects, ensure_ascii=False) + ';var prefix=location.pathname.indexOf("/altegrosky/")===0?"/altegrosky/":"/";var path="/"+decodeURI(location.pathname.slice(prefix.length));if(redirects[path])location.replace(prefix+redirects[path]);</script></body></html>'
     (OUT / "404.html").write_text(recovery, encoding="utf-8")
     write_catalog(inventory)
+    # Apply the approved media concept after preserving the complete source site.
+    from implement_media import build as implement_media
+    implement_media(OUT)
     print(f"BUILT {len(inventory)} pages, {len(assets.data)} assets, {len(assets.failed)} unavailable source resources", flush=True)
 
 

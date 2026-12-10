@@ -3,3 +3,4 @@ requests==2.34.2
 tinycss2==1.5.1
 playwright==1.65.3
 Pillow==12.2.0
+pypdf==7.3.1
