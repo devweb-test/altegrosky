@@ -1,1 +1,0 @@
-BX.Runtime.registerExtension({"name":"main.core","namespace":"BX","loaded":true});

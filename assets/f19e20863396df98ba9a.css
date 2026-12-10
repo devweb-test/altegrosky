@@ -1,0 +1,27 @@
+
+
+
+div.news-detail
+{
+	word-wrap: break-word;
+}
+div.news-detail img.detail_picture
+{
+	float:left;
+	margin:0 8px 6px 1px;
+}
+.news-date-time
+{
+	color:#486DAA;
+}
+
+p.new_h2.client{
+	font-size: 2.46154rem;
+    line-height: 3.53846rem;
+    font-weight: 300;
+    letter-spacing: 0rem;
+    margin-bottom: 13px;
+	margin: 0px 0px;
+}
+
+

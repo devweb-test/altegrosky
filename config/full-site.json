@@ -1,0 +1,4335 @@
+[
+  {
+    "path": "/",
+    "file": "index.html",
+    "group": "Главная",
+    "purpose": "Копия публичной страницы",
+    "title": "Оператор спутниковой связи AltegroSky - надежный провайдер VSAT решений в России"
+  },
+  {
+    "path": "/about-altegrosky/",
+    "file": "about-altegrosky/index.html",
+    "group": "about-altegrosky",
+    "purpose": "Копия публичной страницы",
+    "title": "Group of companies AltegroSky"
+  },
+  {
+    "path": "/administratsii/",
+    "file": "administratsii/index.html",
+    "group": "administratsii",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковые решения для сельских и городских администраций"
+  },
+  {
+    "path": "/avtozapravochnye-stantsii/",
+    "file": "avtozapravochnye-stantsii/index.html",
+    "group": "avtozapravochnye-stantsii",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковый интернет и телефонная связь на АЗС"
+  },
+  {
+    "path": "/bankovskaya-deyatelnost/",
+    "file": "bankovskaya-deyatelnost/index.html",
+    "group": "bankovskaya-deyatelnost",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковая связь с удаленными филиалами"
+  },
+  {
+    "path": "/careers/",
+    "file": "careers/index.html",
+    "group": "careers",
+    "purpose": "Копия публичной страницы",
+    "title": "Работа в AltegroSky"
+  },
+  {
+    "path": "/clients/",
+    "file": "clients/index.html",
+    "group": "clients",
+    "purpose": "Копия публичной страницы",
+    "title": "Клиенты компании AltegroSky"
+  },
+  {
+    "path": "/clients/1076/",
+    "file": "clients/1076/index.html",
+    "group": "clients",
+    "purpose": "Копия публичной страницы",
+    "title": "Проект Altegrosky по созданию инфраструктуры спутниковой связи для АО \"Инвестгеосервис\""
+  },
+  {
+    "path": "/clients/1077/",
+    "file": "clients/1077/index.html",
+    "group": "clients",
+    "purpose": "Копия публичной страницы",
+    "title": "Проект Altegrosky для Halliburton по предоставлению услуг спутниковой передачи данных"
+  },
+  {
+    "path": "/clients/1078/",
+    "file": "clients/1078/index.html",
+    "group": "clients",
+    "purpose": "Копия публичной страницы",
+    "title": "Устранение цифрового неравенства: спутниковый интернет и сотовая связь для населения в Республике Коми"
+  },
+  {
+    "path": "/clients/1272/",
+    "file": "clients/1272/index.html",
+    "group": "clients",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковый комплекс связи AltegroSky для клиента - ПАО \"Московская Биржа\""
+  },
+  {
+    "path": "/clients/1557/",
+    "file": "clients/1557/index.html",
+    "group": "clients",
+    "purpose": "Копия публичной страницы",
+    "title": "Модернизации корпоративной сети ООО «Шелл Нефть» с применением технологии SD-WAN"
+  },
+  {
+    "path": "/clients/1611/",
+    "file": "clients/1611/index.html",
+    "group": "clients",
+    "purpose": "Копия публичной страницы",
+    "title": "ООО \"ТСГК\"-клиенты компании Altegrosky"
+  },
+  {
+    "path": "/clients/1612/",
+    "file": "clients/1612/index.html",
+    "group": "clients",
+    "purpose": "Копия публичной страницы",
+    "title": "ООО «РН-Бурение»-клиенты компании Altegrosky"
+  },
+  {
+    "path": "/clients/1613/",
+    "file": "clients/1613/index.html",
+    "group": "clients",
+    "purpose": "Копия публичной страницы",
+    "title": "ООО «РН-Информ»-клиенты компании Altegrosky"
+  },
+  {
+    "path": "/clients/1614/",
+    "file": "clients/1614/index.html",
+    "group": "clients",
+    "purpose": "Копия публичной страницы",
+    "title": "«Магаданморнефтегаз»-клиенты компании Altegrosky"
+  },
+  {
+    "path": "/clients/1615/",
+    "file": "clients/1615/index.html",
+    "group": "clients",
+    "purpose": "Копия публичной страницы",
+    "title": "ООО «КАТойл-Дриллинг» -клиенты компании Altegrosky"
+  },
+  {
+    "path": "/clients/1616/",
+    "file": "clients/1616/index.html",
+    "group": "clients",
+    "purpose": "Копия публичной страницы",
+    "title": "АНК Башнефть-клиенты компании Altegrosky"
+  },
+  {
+    "path": "/clients/969/",
+    "file": "clients/969/index.html",
+    "group": "clients",
+    "purpose": "Копия публичной страницы",
+    "title": "Altegrosky - модернизация спутниковой инфраструктуры для ПАО «Сбербанка России»"
+  },
+  {
+    "path": "/company/",
+    "file": "company/index.html",
+    "group": "company",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковый провайдер AltegroSky - весь спектр спутниковых сервисов в любой точке России"
+  },
+  {
+    "path": "/company/altegrosky-v-regionah/",
+    "file": "company/altegrosky-v-regionah/index.html",
+    "group": "company",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковый интернет в России"
+  },
+  {
+    "path": "/company/managers/",
+    "file": "company/managers/index.html",
+    "group": "company",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковый провайдер AltegroSky - весь спектр спутниковых сервисов в любой точке России"
+  },
+  {
+    "path": "/company_eng/",
+    "file": "company_eng/index.html",
+    "group": "company_eng",
+    "purpose": "Копия публичной страницы",
+    "title": "Сompany AltegroSky - leading satellite operator in Russia"
+  },
+  {
+    "path": "/consent/",
+    "file": "consent/index.html",
+    "group": "consent",
+    "purpose": "Копия публичной страницы",
+    "title": "Согласие на обработку персональных данных - AltegroSky"
+  },
+  {
+    "path": "/contacts-eng/",
+    "file": "contacts-eng/index.html",
+    "group": "contacts-eng",
+    "purpose": "Копия публичной страницы",
+    "title": "Contacts — AltegroSky"
+  },
+  {
+    "path": "/contacts/",
+    "file": "contacts/index.html",
+    "group": "contacts",
+    "purpose": "Копия публичной страницы",
+    "title": "Контакты ГК AltegroSky, региональные представительства и партнеры"
+  },
+  {
+    "path": "/dobyvayushchaya-promyshlennost-i-geologorazvedka/",
+    "file": "dobyvayushchaya-promyshlennost-i-geologorazvedka/index.html",
+    "group": "dobyvayushchaya-promyshlennost-i-geologorazvedka",
+    "purpose": "Копия публичной страницы",
+    "title": "Обеспечение объектов разработки и добычи"
+  },
+  {
+    "path": "/dostavka-v-regiony/",
+    "file": "dostavka-v-regiony/index.html",
+    "group": "dostavka-v-regiony",
+    "purpose": "Копия публичной страницы",
+    "title": "Доставка в регионы России - AltegroSky"
+  },
+  {
+    "path": "/elektroenergetika/",
+    "file": "elektroenergetika/index.html",
+    "group": "elektroenergetika",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковая связь для электроэнергетической отрасли"
+  },
+  {
+    "path": "/eng-eng/",
+    "file": "eng-eng/index.html",
+    "group": "eng-eng",
+    "purpose": "Копия публичной страницы",
+    "title": "Group of companies AltegroSky"
+  },
+  {
+    "path": "/eng-eng/additional-information/",
+    "file": "eng-eng/additional-information/index.html",
+    "group": "eng-eng",
+    "purpose": "Копия публичной страницы",
+    "title": "AltegroSky - leading satellite communication operator in Russia"
+  },
+  {
+    "path": "/eng-eng/contact/",
+    "file": "eng-eng/contact/index.html",
+    "group": "eng-eng",
+    "purpose": "Копия публичной страницы",
+    "title": "Contacts — AltegroSky"
+  },
+  {
+    "path": "/eng-eng/infrastructure/",
+    "file": "eng-eng/infrastructure/index.html",
+    "group": "eng-eng",
+    "purpose": "Копия публичной страницы",
+    "title": "Infrastructure — AltegroSky"
+  },
+  {
+    "path": "/eng-eng/partners-eng/",
+    "file": "eng-eng/partners-eng/index.html",
+    "group": "eng-eng",
+    "purpose": "Копия публичной страницы",
+    "title": "Partners — AltegroSky"
+  },
+  {
+    "path": "/eng-eng/personal/",
+    "file": "eng-eng/personal/index.html",
+    "group": "eng-eng",
+    "purpose": "Копия публичной страницы",
+    "title": "Personal section"
+  },
+  {
+    "path": "/eng-eng/personal/account/",
+    "file": "eng-eng/personal/account/index.html",
+    "group": "eng-eng",
+    "purpose": "Копия публичной страницы",
+    "title": "Авторизация"
+  },
+  {
+    "path": "/eng-eng/personal/cart/",
+    "file": "eng-eng/personal/cart/index.html",
+    "group": "eng-eng",
+    "purpose": "Копия публичной страницы",
+    "title": "Моя корзина"
+  },
+  {
+    "path": "/eng-eng/personal/customer-profiles/",
+    "file": "eng-eng/personal/customer-profiles/index.html",
+    "group": "eng-eng",
+    "purpose": "Копия публичной страницы",
+    "title": "Профили"
+  },
+  {
+    "path": "/eng-eng/personal/order/",
+    "file": "eng-eng/personal/order/index.html",
+    "group": "eng-eng",
+    "purpose": "Копия публичной страницы",
+    "title": "Авторизация"
+  },
+  {
+    "path": "/eng-eng/personal/regular-payment/",
+    "file": "eng-eng/personal/regular-payment/index.html",
+    "group": "eng-eng",
+    "purpose": "Копия публичной страницы",
+    "title": "Авторизация"
+  },
+  {
+    "path": "/eng-eng/projects-eng/",
+    "file": "eng-eng/projects-eng/index.html",
+    "group": "eng-eng",
+    "purpose": "Копия публичной страницы",
+    "title": "Projects — AltegroSky"
+  },
+  {
+    "path": "/eng-eng/services/",
+    "file": "eng-eng/services/index.html",
+    "group": "eng-eng",
+    "purpose": "Копия публичной страницы",
+    "title": "Satellite services and Solutions — AltegroSky"
+  },
+  {
+    "path": "/eng-eng/vsat-maritime/",
+    "file": "eng-eng/vsat-maritime/index.html",
+    "group": "eng-eng",
+    "purpose": "Копия публичной страницы",
+    "title": "VSAT for maritime connectivity"
+  },
+  {
+    "path": "/equipment/",
+    "file": "equipment/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Оборудование для спутниковой связи от AltegroSky"
+  },
+  {
+    "path": "/equipment/antenna-feed-reflector-1-2-m/",
+    "file": "equipment/antenna-feed-reflector-1-2-m/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Комплект облучателя антенны 1,2м  Ku-band 0800-3369"
+  },
+  {
+    "path": "/equipment/bgan-hughes-9201/",
+    "file": "equipment/bgan-hughes-9201/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Терминал BGAN Hughes 9201 - оборудование компании Altegrosky"
+  },
+  {
+    "path": "/equipment/bgan-hughes-9202/",
+    "file": "equipment/bgan-hughes-9202/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Терминал BGAN Hughes 9202 - оборудование компании Altegrosky"
+  },
+  {
+    "path": "/equipment/bgan-hughes-9502/",
+    "file": "equipment/bgan-hughes-9502/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Терминал BGAN Hughes 9502 - оборудование компании Altegrosky"
+  },
+  {
+    "path": "/equipment/buc-njt8302-8302u-njrc/",
+    "file": "equipment/buc-njt8302-8302u-njrc/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "NJRC NJT8302 (NJT8302U) - Universal Ku-band 3W BUC от AltegoSky"
+  },
+  {
+    "path": "/equipment/buc-njt8306-8306u-njrc/",
+    "file": "equipment/buc-njt8306-8306u-njrc/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "NJRC NJT8306 (NJT8306U) - Universal Ku-band 6W BUC от AltegoSky"
+  },
+  {
+    "path": "/equipment/distantsiya-02-kompleks-svyazi-3g-4g/",
+    "file": "equipment/distantsiya-02-kompleks-svyazi-3g-4g/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "«Дистанция-02» - 3G/4G интернет и связь до 35 км от базовой станции"
+  },
+  {
+    "path": "/equipment/inetvu-1200/",
+    "file": "equipment/inetvu-1200/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "iNetVu 1200-оборудование компании Altegrosky"
+  },
+  {
+    "path": "/equipment/inetvu-1202/",
+    "file": "equipment/inetvu-1202/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковая антенна iNetVu-1202 для автомобиля, купить автомобильную антенну C-Com в Москве по выгодной цене"
+  },
+  {
+    "path": "/equipment/inetvu-1500/",
+    "file": "equipment/inetvu-1500/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "iNetVu 1500-оборудование компании Altegrosky"
+  },
+  {
+    "path": "/equipment/inetvu-1800/",
+    "file": "equipment/inetvu-1800/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "iNetVu 1800+-оборудование компании Altegrosky"
+  },
+  {
+    "path": "/equipment/inetvu-750/",
+    "file": "equipment/inetvu-750/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "iNetVu 750-оборудование компании Altegrosky"
+  },
+  {
+    "path": "/equipment/inetvu-75v/",
+    "file": "equipment/inetvu-75v/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "iNetVu Ка-75V-оборудование компании Altegrosky"
+  },
+  {
+    "path": "/equipment/inetvu-980/",
+    "file": "equipment/inetvu-980/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "iNetVu 980-оборудование компании Altegrosky"
+  },
+  {
+    "path": "/equipment/inetvu-981/",
+    "file": "equipment/inetvu-981/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "iNetVu 981-оборудование компании Altegrosky"
+  },
+  {
+    "path": "/equipment/inetvu-ka-98g/",
+    "file": "equipment/inetvu-ka-98g/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "iNetVu Ка-98G-оборудование компании Altegrosky"
+  },
+  {
+    "path": "/equipment/inetvu-ka-98h-i-h-jup/",
+    "file": "equipment/inetvu-ka-98h-i-h-jup/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "iNetVu Ka-98H и H/Jup-оборудование компании Altegrosky"
+  },
+  {
+    "path": "/equipment/inetvu-ka-98v/",
+    "file": "equipment/inetvu-ka-98v/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "iNetVu Ка-98V-оборудование компании Altegrosky"
+  },
+  {
+    "path": "/equipment/inetvu/",
+    "file": "equipment/inetvu/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Мобильные антенны C-Com iNetVu – купить со склада по низкой цене у официального VSAT-провайдера AltegroSky"
+  },
+  {
+    "path": "/equipment/inmarsat-explorer-510/",
+    "file": "equipment/inmarsat-explorer-510/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Терминал Inmarsat Explorer 510 - оборудование компании Altegrosky"
+  },
+  {
+    "path": "/equipment/inmarsat-explorer-710/",
+    "file": "equipment/inmarsat-explorer-710/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Терминал Inmarsat Explorer 710 - оборудование компании Altegrosky"
+  },
+  {
+    "path": "/equipment/intellian-v100/",
+    "file": "equipment/intellian-v100/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Купить спутниковую VSAT антенну Intellian v100 (Интеллиан) со склада: цена, наличие, доставка и подключение к VSAT сети AltegroSky"
+  },
+  {
+    "path": "/equipment/intellian-v130/",
+    "file": "equipment/intellian-v130/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Купить морскую VSAT антенну Intellian v130 (Интеллиан) со склада: цена, наличие, доставка и подключение к VSAT сети AltegroSky"
+  },
+  {
+    "path": "/equipment/iridium-9555/",
+    "file": "equipment/iridium-9555/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковый телефон Iridium 9555 - купить телефон Иридиум по доступной цене в AltegroSky"
+  },
+  {
+    "path": "/equipment/iridium-9575-extreme/",
+    "file": "equipment/iridium-9575-extreme/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковый телефон iridium 9575 extreme - купить по выгодной цене в Москве"
+  },
+  {
+    "path": "/equipment/iridium-go/",
+    "file": "equipment/iridium-go/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковый HotSpot Iridium GO - оборудование компании Altegrosky"
+  },
+  {
+    "path": "/equipment/iridium-pilot/",
+    "file": "equipment/iridium-pilot/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Купить судовой терминал Iridium Pilot: цена, доставка, наличие на складе у интернет-провайдера AltegroSky"
+  },
+  {
+    "path": "/equipment/iridium-rockstar/",
+    "file": "equipment/iridium-rockstar/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковый трекер Iridium RockStar - оборудование компании Altegrosky"
+  },
+  {
+    "path": "/equipment/komplekt-hughes-hn-hx/",
+    "file": "equipment/komplekt-hughes-hn-hx/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковый VSAT терминал Hughes HN/HX для интернета, передачи данных и связи на вахте, месторождении."
+  },
+  {
+    "path": "/equipment/komplekt-idirect-iq-desktop/",
+    "file": "equipment/komplekt-idirect-iq-desktop/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Комплект спутникового оборудования iDirect iQ Desktop+ купить по выгодной цене в AltegroSky"
+  },
+  {
+    "path": "/equipment/komplekt-jupiter-hughes/",
+    "file": "equipment/komplekt-jupiter-hughes/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Комплект спутникового интернета Jupiter - антенна и терминал Hughes по выгодной цене в AltegroSky"
+  },
+  {
+    "path": "/equipment/komplekt-sputnikovogo-interneta-gemini-i/",
+    "file": "equipment/komplekt-sputnikovogo-interneta-gemini-i/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Комплект спутникового интернета Gemini-i S2X – купить по цене от 35740 рублей у интернет-провайдера AltegroSky"
+  },
+  {
+    "path": "/equipment/komplekt-sputnikovogo-interneta-yamal-601/",
+    "file": "equipment/komplekt-sputnikovogo-interneta-yamal-601/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковый интернет Ямал 601 - купить комплект оборудования"
+  },
+  {
+    "path": "/equipment/komplekt-sputnikovoy-svyazi-newtec-dialog-s-antennoy-1-8-m/",
+    "file": "equipment/komplekt-sputnikovoy-svyazi-newtec-dialog-s-antennoy-1-8-m/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Комплект спутниковой связи Newtec Dialog с антенной 1,8 м - оборудование компании Altegrosky"
+  },
+  {
+    "path": "/equipment/komplekty-sputnikovogo-interneta/",
+    "file": "equipment/komplekty-sputnikovogo-interneta/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Купить комплект оборудования для спутникового интернета — цена от 35 740 рублей у интернет-провайдера AltegroSky"
+  },
+  {
+    "path": "/equipment/lnb-njr284-2a1/",
+    "file": "equipment/lnb-njr284-2a1/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "NJRC NJR2842A1 Universal Ku-band PLL LNB"
+  },
+  {
+    "path": "/equipment/modem-gemini-i/",
+    "file": "equipment/modem-gemini-i/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковый модем Gilat Gemini-i (SkyEdge II-c) от AltegroSky"
+  },
+  {
+    "path": "/equipment/modem-hn9260/",
+    "file": "equipment/modem-hn9260/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Модем HN9260 - оборудование компании Altegrosky"
+  },
+  {
+    "path": "/equipment/modem-hn9460/",
+    "file": "equipment/modem-hn9460/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Модем HN9460 - оборудование компании Altegrosky"
+  },
+  {
+    "path": "/equipment/modem-ht1100/",
+    "file": "equipment/modem-ht1100/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Модем HT1100 - оборудование компании Altegrosky"
+  },
+  {
+    "path": "/equipment/modem-ht2000/",
+    "file": "equipment/modem-ht2000/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Модем HT2000 - для спутникового терминала Jupiter Hughes от оператора Altegrosky"
+  },
+  {
+    "path": "/equipment/modem-hx200/",
+    "file": "equipment/modem-hx200/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Модем HX200 - оборудование компании Altegrosky"
+  },
+  {
+    "path": "/equipment/modem-hx260/",
+    "file": "equipment/modem-hx260/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Модем HX260 - оборудование компании Altegrosky"
+  },
+  {
+    "path": "/equipment/modem-hx90/",
+    "file": "equipment/modem-hx90/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Модем HX90 - оборудование компании Altegrosky"
+  },
+  {
+    "path": "/equipment/modem-idirect-iq-desktop/",
+    "file": "equipment/modem-idirect-iq-desktop/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Модем iDirect iQ Desktop Plus - выгодная цена, доставка по РФ"
+  },
+  {
+    "path": "/equipment/modem-mdm2510-newtec-st-engineering/",
+    "file": "equipment/modem-mdm2510-newtec-st-engineering/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Модем MDM2510 Newtec"
+  },
+  {
+    "path": "/equipment/modem-newtec-mdm6000/",
+    "file": "equipment/modem-newtec-mdm6000/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Модем Newtec MDM 6000 от Altegrosky"
+  },
+  {
+    "path": "/equipment/morskoy-vsat-kingsat/",
+    "file": "equipment/morskoy-vsat-kingsat/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Kingsat - морской VSAT по доступной цене! Купить судовой терминал Kingsat (Кингсат) со склада у официального дилера: стоимость, наличие, доставка."
+  },
+  {
+    "path": "/equipment/morskoy-vsat/",
+    "file": "equipment/morskoy-vsat/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Судовые терминалы VSAT и морские спутниковые антенны - купить по выгодной цене у интернет-провайдера AltegroSky."
+  },
+  {
+    "path": "/equipment/mss-land/",
+    "file": "equipment/mss-land/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Мобильный спутниковый интернет — Заказать беспроводной спутниковый интернет от AltegroSky"
+  },
+  {
+    "path": "/equipment/mss-land/bgan-hughes/",
+    "file": "equipment/mss-land/bgan-hughes/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Переносные терминалы BGAN Hughes — AltegroSky"
+  },
+  {
+    "path": "/equipment/mss-land/inmarsat-explorer/",
+    "file": "equipment/mss-land/inmarsat-explorer/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковые терминалы Inmarsat для суши, спутниковые телефоны Inmarsat от AltegroSky."
+  },
+  {
+    "path": "/equipment/njrc-njr2841e-njr2842e-njr2843e/",
+    "file": "equipment/njrc-njr2841e-njr2842e-njr2843e/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "NJRC NJR2842E  Universal Ku-band PLL LNB от AltegroSky"
+  },
+  {
+    "path": "/equipment/njrc-njr2841s-njr2842s-njr2843s/",
+    "file": "equipment/njrc-njr2841s-njr2842s-njr2843s/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "NJRC NJR2842S Universal Ku-band PLL LNB"
+  },
+  {
+    "path": "/equipment/oborudovanie-3g-4g/",
+    "file": "equipment/oborudovanie-3g-4g/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Оборудование 3G/4G (LTE) - оборудование компании Altegrosky"
+  },
+  {
+    "path": "/equipment/oborudovanie-vsat/",
+    "file": "equipment/oborudovanie-vsat/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Оборудование VSAT: антенны, модемы, станции - купить по выгодной цене у VSAT-оператора AltegroSky"
+  },
+  {
+    "path": "/equipment/oborudovanie-vsat/radiochastotnoe-oborudovanie/",
+    "file": "equipment/oborudovanie-vsat/radiochastotnoe-oborudovanie/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковые радиочастотные приемо-передающее устройства LNB, BUC: цена, доставка, наличие у интернет-провайдера AltegroSky"
+  },
+  {
+    "path": "/equipment/oborudovanie-vsat/sputnikovye-modemy/",
+    "file": "equipment/oborudovanie-vsat/sputnikovye-modemy/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Купить спутниковые модемы VSAT - цена от 22000 рублей, доставка по России, наличие на складе у интернет-провайдера AltegroSky"
+  },
+  {
+    "path": "/equipment/sailor-800-vsat/",
+    "file": "equipment/sailor-800-vsat/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковый VSAT терминал Sailor 800 (Кобхэм) – купить со склада по низкой цене у официального VSAT-провайдера AltegroSky"
+  },
+  {
+    "path": "/equipment/sailor-900-vsat/",
+    "file": "equipment/sailor-900-vsat/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Судовая спутниковая антенна Sailor 900 (Кобхэм) – купить со склада по низкой цене у официального VSAT-провайдера AltegroSky"
+  },
+  {
+    "path": "/equipment/signal-3g-4g-repiter/",
+    "file": "equipment/signal-3g-4g-repiter/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "3G/4G комплект \"Сигнал\" - мощный роутер промышленного назначения"
+  },
+  {
+    "path": "/equipment/sputnikovaya-antenna-1-8-metra-ku/",
+    "file": "equipment/sputnikovaya-antenna-1-8-metra-ku/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковая антенна 1,8 м Ku-диапазона - купить, цена, доставка, подключение к AltegroSky"
+  },
+  {
+    "path": "/equipment/sputnikovaya-antenna-ku-diapazona-1-2-m/",
+    "file": "equipment/sputnikovaya-antenna-ku-diapazona-1-2-m/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковая антенна 1,2 м – купить по низкой цене антенну Ku-диапазона у официального провайдера AltegroSky"
+  },
+  {
+    "path": "/equipment/sputnikovaya-antenna-ku-diapazona-2-4-m/",
+    "file": "equipment/sputnikovaya-antenna-ku-diapazona-2-4-m/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковая антенна 2,4 м – купить антенну российского производства у официального VSAT-провайдера AltegroSky"
+  },
+  {
+    "path": "/equipment/sputnikovye-antenny/",
+    "file": "equipment/sputnikovye-antenny/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Купить спутниковую антенну/тарелку: цена, размер от 0,7м до 2,4м, доставка по России, наличие на складе у интернет-оператора AltegroSky"
+  },
+  {
+    "path": "/equipment/telefonnyy-shlyuz-addpac-ap100b/",
+    "file": "equipment/telefonnyy-shlyuz-addpac-ap100b/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Телефонный шлюз AddPac AP100B - для организации IP-телефонии"
+  },
+  {
+    "path": "/equipment/telefonnyy-shlyuz-cisco-linksys-spa122-xu/",
+    "file": "equipment/telefonnyy-shlyuz-cisco-linksys-spa122-xu/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Телефонный шлюз Cisco (Linksys) SPA122-XU - для организации IP-телефонии"
+  },
+  {
+    "path": "/equipment/thuraya-ip/",
+    "file": "equipment/thuraya-ip/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Компактный терминал Thuraya IP - оборудование компании Altegrosky"
+  },
+  {
+    "path": "/equipment/thuraya-xt-lite/",
+    "file": "equipment/thuraya-xt-lite/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковый телефон Thuraya XT-LITE - купить по выгодной цене в Москве"
+  },
+  {
+    "path": "/equipment/thuraya-xt-pro/",
+    "file": "equipment/thuraya-xt-pro/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковый телефон Thuraya XT-PRO - купить телефон Турайя по доступной цене в AltegroSky"
+  },
+  {
+    "path": "/equipment/vsat-antenna-0-74-m-ka-diapazona-hughes/",
+    "file": "equipment/vsat-antenna-0-74-m-ka-diapazona-hughes/index.html",
+    "group": "equipment",
+    "purpose": "Копия публичной страницы",
+    "title": "Купить VSAT антенну Ка-диапазона 0,74 м Hughes (Хьюз) - цена, поключение к VSAT сети AltegroSky"
+  },
+  {
+    "path": "/faq/",
+    "file": "faq/index.html",
+    "group": "faq",
+    "purpose": "Копия публичной страницы",
+    "title": "FAQ - группа компаний AltegroSky"
+  },
+  {
+    "path": "/garantii/",
+    "file": "garantii/index.html",
+    "group": "garantii",
+    "purpose": "Копия публичной страницы",
+    "title": "Гарантии AltegroSky"
+  },
+  {
+    "path": "/gilat/",
+    "file": "gilat/index.html",
+    "group": "gilat",
+    "purpose": "Копия публичной страницы",
+    "title": "VSAT платформа Gilat SkyEdge"
+  },
+  {
+    "path": "/industriya-turizma/",
+    "file": "industriya-turizma/index.html",
+    "group": "industriya-turizma",
+    "purpose": "Копия публичной страницы",
+    "title": "Доступ в глобальную сеть Интернет и связь на отдыхе"
+  },
+  {
+    "path": "/infrastr-eng/",
+    "file": "infrastr-eng/index.html",
+    "group": "infrastr-eng",
+    "purpose": "Копия публичной страницы",
+    "title": "AltegroSky’s infrastructure is one of the three largest in the Russian Federation"
+  },
+  {
+    "path": "/infrastruktura/",
+    "file": "infrastruktura/index.html",
+    "group": "infrastruktura",
+    "purpose": "Копия публичной страницы",
+    "title": "Инфраструктура сети AltegroSky"
+  },
+  {
+    "path": "/internet-sankt-peterburg/",
+    "file": "internet-sankt-peterburg/index.html",
+    "group": "internet-sankt-peterburg",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковый интернет в Ленинградской области, цена на спутниковый интернет в Санкт-Петербурге | СПб"
+  },
+  {
+    "path": "/istoriya-vsat/",
+    "file": "istoriya-vsat/index.html",
+    "group": "istoriya-vsat",
+    "purpose": "Копия публичной страницы",
+    "title": "История VSAT"
+  },
+  {
+    "path": "/karta-partnerov/",
+    "file": "karta-partnerov/index.html",
+    "group": "karta-partnerov",
+    "purpose": "Копия публичной страницы",
+    "title": "Официальные партнеры ГК AltegroSky"
+  },
+  {
+    "path": "/kp-request/",
+    "file": "kp-request/index.html",
+    "group": "kp-request",
+    "purpose": "Копия публичной страницы",
+    "title": "Запрос расчета КП - компания AltegroSky"
+  },
+  {
+    "path": "/litsenzii-i-sertifikaty/",
+    "file": "litsenzii-i-sertifikaty/index.html",
+    "group": "litsenzii-i-sertifikaty",
+    "purpose": "Копия публичной страницы",
+    "title": "Лицензии и сертификаты компании AltegroSky"
+  },
+  {
+    "path": "/managers/",
+    "file": "managers/index.html",
+    "group": "managers",
+    "purpose": "Копия публичной страницы",
+    "title": "Руководство компании AltegroSky"
+  },
+  {
+    "path": "/managers/elena-gavrilchuk/",
+    "file": "managers/elena-gavrilchuk/index.html",
+    "group": "managers",
+    "purpose": "Копия публичной страницы",
+    "title": "Елена Гаврильчук - директор по договорной работе и поддержке продаж в компании AltegroSky"
+  },
+  {
+    "path": "/managers/ilya-bosenko/",
+    "file": "managers/ilya-bosenko/index.html",
+    "group": "managers",
+    "purpose": "Копия публичной страницы",
+    "title": "Илья Босенко - генеральный директор ГК AltegroSky"
+  },
+  {
+    "path": "/managers/oleg-ozhogin/",
+    "file": "managers/oleg-ozhogin/index.html",
+    "group": "managers",
+    "purpose": "Копия публичной страницы",
+    "title": "Олег Ожогин - директор по развитию в компании AltegroSky"
+  },
+  {
+    "path": "/managers/ruslan-akchulpanov/",
+    "file": "managers/ruslan-akchulpanov/index.html",
+    "group": "managers",
+    "purpose": "Копия публичной страницы",
+    "title": "Руслан Акчулпанов - коммерческий директор в компании AltegroSky"
+  },
+  {
+    "path": "/managers/sergey-stepanenko/",
+    "file": "managers/sergey-stepanenko/index.html",
+    "group": "managers",
+    "purpose": "Копия публичной страницы",
+    "title": "Сергей Степаненко - технический директор компании AltegroSky"
+  },
+  {
+    "path": "/managers/tarasov-evgeniy/",
+    "file": "managers/tarasov-evgeniy/index.html",
+    "group": "managers",
+    "purpose": "Копия публичной страницы",
+    "title": "Евгений Тарасов - директор по IT в компании AltegroSky"
+  },
+  {
+    "path": "/managers/tatyana-shumaeva/",
+    "file": "managers/tatyana-shumaeva/index.html",
+    "group": "managers",
+    "purpose": "Копия публичной страницы",
+    "title": "Татьяна Шумаева - директор по маркетингу в компании AltegroSky"
+  },
+  {
+    "path": "/managers/yanna-sinichyeva/",
+    "file": "managers/yanna-sinichyeva/index.html",
+    "group": "managers",
+    "purpose": "Копия публичной страницы",
+    "title": "Янна Синичёва - операционный директор ГК AltegroSky"
+  },
+  {
+    "path": "/map/",
+    "file": "map/index.html",
+    "group": "map",
+    "purpose": "Копия публичной страницы",
+    "title": "Карта покрытия спутникового интернета в России, онлайн проверка попадания в зону покрытия спутника"
+  },
+  {
+    "path": "/maritime-vsat/",
+    "file": "maritime-vsat/index.html",
+    "group": "maritime-vsat",
+    "purpose": "Копия публичной страницы",
+    "title": "Морской VSAT - интернет 100 Мбит/сек в акваториях РФ и Европы"
+  },
+  {
+    "path": "/media/",
+    "file": "media/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Медиа - группа компаний AltegroSky"
+  },
+  {
+    "path": "/media/mobilnaya-sputnikovaya-svyaz-v-rossii/",
+    "file": "media/mobilnaya-sputnikovaya-svyaz-v-rossii/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Системы спутниковой связи MSS"
+  },
+  {
+    "path": "/media/mobilnaya-sputnikovaya-svyaz-v-rossii/inmarsat-fleetbroadband-sistema-svyazi-v-more/",
+    "file": "media/mobilnaya-sputnikovaya-svyaz-v-rossii/inmarsat-fleetbroadband-sistema-svyazi-v-more/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Fleetbroadband - глобальная широкополосная сеть от Inmarsat: Fleetbroadband 150, 250, 500"
+  },
+  {
+    "path": "/media/mobilnaya-sputnikovaya-svyaz-v-rossii/iridium-openport-sputnikovaya-svyaz-v-more/",
+    "file": "media/mobilnaya-sputnikovaya-svyaz-v-rossii/iridium-openport-sputnikovaya-svyaz-v-more/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Iridium OpenPort - глобальная широкополосная сеть от Iridium"
+  },
+  {
+    "path": "/media/mobilnaya-sputnikovaya-svyaz-v-rossii/podvizhnaya-sputnikovaya-svyaz-provaideri/",
+    "file": "media/mobilnaya-sputnikovaya-svyaz-v-rossii/podvizhnaya-sputnikovaya-svyaz-provaideri/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Подвижная спутниковая связь в России - провайдеры, терминалы, обзор от провайдера AltegroSky"
+  },
+  {
+    "path": "/media/mobilnaya-sputnikovaya-svyaz-v-rossii/sputnikovaya-svyaz-tarify/",
+    "file": "media/mobilnaya-sputnikovaya-svyaz-v-rossii/sputnikovaya-svyaz-tarify/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковая связь: тарифы, терминалы, услуги мобильной спутниковой связи от AltegroSky"
+  },
+  {
+    "path": "/media/novosti/",
+    "file": "media/novosti/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky"
+  },
+  {
+    "path": "/media/novosti/19-seminar-hughes/",
+    "file": "media/novosti/19-seminar-hughes/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "19-й технологический семинар Hughes"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2016",
+    "file": "media/novosti/index--d1848255fae6.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости 2016 - компания AltegroSky"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2016&PAGEN_1=10",
+    "file": "media/novosti/index--eefb3831cff3.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 10"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2016&PAGEN_1=11",
+    "file": "media/novosti/index--8d916a7b9652.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 11"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2016&PAGEN_1=12",
+    "file": "media/novosti/index--8c1521b46add.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 12"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2016&PAGEN_1=13",
+    "file": "media/novosti/index--ad3d00ceb860.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 13"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2016&PAGEN_1=14",
+    "file": "media/novosti/index--1256e1b1cbec.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 14"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2016&PAGEN_1=15",
+    "file": "media/novosti/index--c8b870f9c097.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 15"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2016&PAGEN_1=16",
+    "file": "media/novosti/index--57458dfeaa3b.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 16"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2016&PAGEN_1=2",
+    "file": "media/novosti/index--594480a81322.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 2"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2016&PAGEN_1=3",
+    "file": "media/novosti/index--3b0a14188337.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 3"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2016&PAGEN_1=4",
+    "file": "media/novosti/index--fff2162ca201.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 4"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2016&PAGEN_1=5",
+    "file": "media/novosti/index--22ec5ee93d28.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 5"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2016&PAGEN_1=6",
+    "file": "media/novosti/index--36558a54954f.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 6"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2016&PAGEN_1=7",
+    "file": "media/novosti/index--9ab1a408a35e.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 7"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2016&PAGEN_1=8",
+    "file": "media/novosti/index--27f6d6aaacca.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 8"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2016&PAGEN_1=9",
+    "file": "media/novosti/index--cb5143fb89d1.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 9"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2017",
+    "file": "media/novosti/index--9ee4e578f6ec.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости 2017 - компания AltegroSky"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2017&PAGEN_1=10",
+    "file": "media/novosti/index--a2dc7eaa728a.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 10"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2017&PAGEN_1=11",
+    "file": "media/novosti/index--20e2ac6efc16.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 11"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2017&PAGEN_1=12",
+    "file": "media/novosti/index--77b7445b6f6c.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 12"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2017&PAGEN_1=13",
+    "file": "media/novosti/index--6d0b2e93eb11.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 13"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2017&PAGEN_1=14",
+    "file": "media/novosti/index--040d655b70de.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 14"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2017&PAGEN_1=15",
+    "file": "media/novosti/index--5674d20bc296.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 15"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2017&PAGEN_1=16",
+    "file": "media/novosti/index--9ce91f352070.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 16"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2017&PAGEN_1=2",
+    "file": "media/novosti/index--a939a857a7bf.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 2"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2017&PAGEN_1=3",
+    "file": "media/novosti/index--debdb7d526e5.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 3"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2017&PAGEN_1=4",
+    "file": "media/novosti/index--4b6e76fc9db6.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 4"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2017&PAGEN_1=5",
+    "file": "media/novosti/index--2e595fd599f8.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 5"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2017&PAGEN_1=6",
+    "file": "media/novosti/index--109daf01c467.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 6"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2017&PAGEN_1=7",
+    "file": "media/novosti/index--1025c8985cf5.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 7"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2017&PAGEN_1=8",
+    "file": "media/novosti/index--e710651c7737.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 8"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2017&PAGEN_1=9",
+    "file": "media/novosti/index--2c59d4cac91a.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 9"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2018",
+    "file": "media/novosti/index--26ca1e1400c7.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости 2018 - компания AltegroSky"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2018&PAGEN_1=10",
+    "file": "media/novosti/index--a072695f36da.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 10"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2018&PAGEN_1=11",
+    "file": "media/novosti/index--515f6476af32.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 11"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2018&PAGEN_1=12",
+    "file": "media/novosti/index--204a4ed76396.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 12"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2018&PAGEN_1=13",
+    "file": "media/novosti/index--fd74b082cf3d.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 13"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2018&PAGEN_1=14",
+    "file": "media/novosti/index--e5a44ccb0371.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 14"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2018&PAGEN_1=15",
+    "file": "media/novosti/index--f3e2767bc60b.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 15"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2018&PAGEN_1=16",
+    "file": "media/novosti/index--db70d0eed8ea.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 16"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2018&PAGEN_1=2",
+    "file": "media/novosti/index--b87425cbcfe9.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 2"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2018&PAGEN_1=3",
+    "file": "media/novosti/index--eaebdf302d28.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 3"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2018&PAGEN_1=4",
+    "file": "media/novosti/index--65671e621c56.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 4"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2018&PAGEN_1=5",
+    "file": "media/novosti/index--c4f54e48dfcf.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 5"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2018&PAGEN_1=6",
+    "file": "media/novosti/index--a8474088cbda.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 6"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2018&PAGEN_1=7",
+    "file": "media/novosti/index--9799273e662c.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 7"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2018&PAGEN_1=8",
+    "file": "media/novosti/index--76bd597df3f8.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 8"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2018&PAGEN_1=9",
+    "file": "media/novosti/index--90c764a7c1d8.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 9"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2019",
+    "file": "media/novosti/index--62771c7188fe.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости 2019 - компания AltegroSky"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2019&PAGEN_1=10",
+    "file": "media/novosti/index--5d887823ead4.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 10"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2019&PAGEN_1=11",
+    "file": "media/novosti/index--69d2693ca882.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 11"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2019&PAGEN_1=12",
+    "file": "media/novosti/index--00c2303ae83b.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 12"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2019&PAGEN_1=13",
+    "file": "media/novosti/index--39acbf43d720.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 13"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2019&PAGEN_1=14",
+    "file": "media/novosti/index--7ff0df4be703.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 14"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2019&PAGEN_1=15",
+    "file": "media/novosti/index--0f2d116bd64d.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 15"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2019&PAGEN_1=16",
+    "file": "media/novosti/index--8896e4d380b7.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 16"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2019&PAGEN_1=2",
+    "file": "media/novosti/index--2bcb6fc8c975.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 2"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2019&PAGEN_1=3",
+    "file": "media/novosti/index--14599f6ab7bd.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 3"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2019&PAGEN_1=4",
+    "file": "media/novosti/index--f5dbd49e557a.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 4"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2019&PAGEN_1=5",
+    "file": "media/novosti/index--2fb868e90b5c.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 5"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2019&PAGEN_1=6",
+    "file": "media/novosti/index--2d0f2b49c02a.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 6"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2019&PAGEN_1=7",
+    "file": "media/novosti/index--3ac7975711ba.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 7"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2019&PAGEN_1=8",
+    "file": "media/novosti/index--0a8934ccff8f.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 8"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2019&PAGEN_1=9",
+    "file": "media/novosti/index--0df20d6d94a2.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 9"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2020",
+    "file": "media/novosti/index--9c49e22a2f00.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости 2020 - компания AltegroSky"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2020&PAGEN_1=10",
+    "file": "media/novosti/index--0d73b1608c29.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 10"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2020&PAGEN_1=11",
+    "file": "media/novosti/index--22f397b000c1.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 11"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2020&PAGEN_1=12",
+    "file": "media/novosti/index--88190fe6af28.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 12"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2020&PAGEN_1=13",
+    "file": "media/novosti/index--811df759a2da.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 13"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2020&PAGEN_1=14",
+    "file": "media/novosti/index--02e29bb1d4ab.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 14"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2020&PAGEN_1=15",
+    "file": "media/novosti/index--011338656df7.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 15"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2020&PAGEN_1=16",
+    "file": "media/novosti/index--d3673569a56f.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 16"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2020&PAGEN_1=2",
+    "file": "media/novosti/index--f3b9d7541d1c.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 2"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2020&PAGEN_1=3",
+    "file": "media/novosti/index--e43b185cac15.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 3"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2020&PAGEN_1=4",
+    "file": "media/novosti/index--621028a98870.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 4"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2020&PAGEN_1=5",
+    "file": "media/novosti/index--a7d8d1b77175.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 5"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2020&PAGEN_1=6",
+    "file": "media/novosti/index--f88bd3bdd39d.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 6"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2020&PAGEN_1=7",
+    "file": "media/novosti/index--75983457315e.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 7"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2020&PAGEN_1=8",
+    "file": "media/novosti/index--119793f1ff86.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 8"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2020&PAGEN_1=9",
+    "file": "media/novosti/index--4b8918f48f22.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 9"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2021",
+    "file": "media/novosti/index--9601c0fdeeea.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2021&PAGEN_1=10",
+    "file": "media/novosti/index--3ecbe428af9c.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 10"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2021&PAGEN_1=11",
+    "file": "media/novosti/index--0eb38852b036.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 11"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2021&PAGEN_1=12",
+    "file": "media/novosti/index--772b795f2fdd.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 12"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2021&PAGEN_1=13",
+    "file": "media/novosti/index--844c39b7a6b9.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 13"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2021&PAGEN_1=14",
+    "file": "media/novosti/index--e3f05e612972.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 14"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2021&PAGEN_1=15",
+    "file": "media/novosti/index--841029fa3e1a.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 15"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2021&PAGEN_1=16",
+    "file": "media/novosti/index--58b4d75bc560.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 16"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2021&PAGEN_1=2",
+    "file": "media/novosti/index--dc5021327a74.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 2"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2021&PAGEN_1=3",
+    "file": "media/novosti/index--42defc670233.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 3"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2021&PAGEN_1=4",
+    "file": "media/novosti/index--b38c80f9a9ca.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 4"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2021&PAGEN_1=5",
+    "file": "media/novosti/index--03cc6b5140ad.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 5"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2021&PAGEN_1=6",
+    "file": "media/novosti/index--7405ce331fcd.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 6"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2021&PAGEN_1=7",
+    "file": "media/novosti/index--2fba46874ae2.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 7"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2021&PAGEN_1=8",
+    "file": "media/novosti/index--565154385297.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 8"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2021&PAGEN_1=9",
+    "file": "media/novosti/index--c38afba8de1e.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 9"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2022",
+    "file": "media/novosti/index--4dc68dae8cbc.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2022&PAGEN_1=10",
+    "file": "media/novosti/index--86921238bd61.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 10"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2022&PAGEN_1=11",
+    "file": "media/novosti/index--4e34c802695b.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 11"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2022&PAGEN_1=12",
+    "file": "media/novosti/index--a6d3f5c8fc43.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 12"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2022&PAGEN_1=13",
+    "file": "media/novosti/index--8caaf2413aee.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 13"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2022&PAGEN_1=14",
+    "file": "media/novosti/index--d31dd3c71560.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 14"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2022&PAGEN_1=15",
+    "file": "media/novosti/index--1bc73ab6f39a.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 15"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2022&PAGEN_1=16",
+    "file": "media/novosti/index--dcd4c1e6206d.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 16"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2022&PAGEN_1=2",
+    "file": "media/novosti/index--2556ba192ff9.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 2"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2022&PAGEN_1=3",
+    "file": "media/novosti/index--0764d0a3fb44.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 3"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2022&PAGEN_1=4",
+    "file": "media/novosti/index--6d5da4472357.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 4"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2022&PAGEN_1=5",
+    "file": "media/novosti/index--c6c93c445e79.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 5"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2022&PAGEN_1=6",
+    "file": "media/novosti/index--65bab5485ab4.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 6"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2022&PAGEN_1=7",
+    "file": "media/novosti/index--3ed267a0540a.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 7"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2022&PAGEN_1=8",
+    "file": "media/novosti/index--1a778d236a03.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 8"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2022&PAGEN_1=9",
+    "file": "media/novosti/index--71ef26a8d31e.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 9"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2023",
+    "file": "media/novosti/index--9f3a177f9653.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2023&PAGEN_1=10",
+    "file": "media/novosti/index--c6c4ea21c164.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 10"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2023&PAGEN_1=11",
+    "file": "media/novosti/index--b83de91c09a1.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 11"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2023&PAGEN_1=12",
+    "file": "media/novosti/index--f9bae99e0288.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 12"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2023&PAGEN_1=13",
+    "file": "media/novosti/index--a11cec521fc8.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 13"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2023&PAGEN_1=14",
+    "file": "media/novosti/index--e6ee96291260.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 14"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2023&PAGEN_1=15",
+    "file": "media/novosti/index--b4e39125dd56.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 15"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2023&PAGEN_1=16",
+    "file": "media/novosti/index--8978873cbf92.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 16"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2023&PAGEN_1=2",
+    "file": "media/novosti/index--4c292ee5bf90.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 2"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2023&PAGEN_1=3",
+    "file": "media/novosti/index--ff13982ba6a3.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 3"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2023&PAGEN_1=4",
+    "file": "media/novosti/index--e078a6c2cdb6.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 4"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2023&PAGEN_1=5",
+    "file": "media/novosti/index--92ea42d82429.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 5"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2023&PAGEN_1=6",
+    "file": "media/novosti/index--398f976db5ad.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 6"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2023&PAGEN_1=7",
+    "file": "media/novosti/index--13ff4fac9164.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 7"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2023&PAGEN_1=8",
+    "file": "media/novosti/index--e5cc6746061d.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 8"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2023&PAGEN_1=9",
+    "file": "media/novosti/index--7eeee458a957.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 9"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2024",
+    "file": "media/novosti/index--6282a8884d27.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2024&PAGEN_1=10",
+    "file": "media/novosti/index--82b5d66ebc29.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 10"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2024&PAGEN_1=11",
+    "file": "media/novosti/index--ce5e9d52ca7e.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 11"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2024&PAGEN_1=12",
+    "file": "media/novosti/index--33538b55c10a.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 12"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2024&PAGEN_1=13",
+    "file": "media/novosti/index--e23ec8eb9019.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 13"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2024&PAGEN_1=14",
+    "file": "media/novosti/index--6ec65d056387.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 14"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2024&PAGEN_1=15",
+    "file": "media/novosti/index--00b586fc0c47.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 15"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2024&PAGEN_1=16",
+    "file": "media/novosti/index--408d0efe607b.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 16"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2024&PAGEN_1=2",
+    "file": "media/novosti/index--c5b33e20c2bd.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 2"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2024&PAGEN_1=3",
+    "file": "media/novosti/index--f420c249eced.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 3"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2024&PAGEN_1=4",
+    "file": "media/novosti/index--906d719753b7.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 4"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2024&PAGEN_1=5",
+    "file": "media/novosti/index--71163bc9e802.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 5"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2024&PAGEN_1=6",
+    "file": "media/novosti/index--c311f7545741.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 6"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2024&PAGEN_1=7",
+    "file": "media/novosti/index--66c598b77cb3.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 7"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2024&PAGEN_1=8",
+    "file": "media/novosti/index--9b2e98dd7267.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 8"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2024&PAGEN_1=9",
+    "file": "media/novosti/index--89cf38708ac6.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 9"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2025",
+    "file": "media/novosti/index--521572e90fd0.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2025&PAGEN_1=10",
+    "file": "media/novosti/index--51372816a477.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 10"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2025&PAGEN_1=11",
+    "file": "media/novosti/index--57a422c3d756.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 11"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2025&PAGEN_1=12",
+    "file": "media/novosti/index--f56e2a839eff.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 12"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2025&PAGEN_1=13",
+    "file": "media/novosti/index--1ef990b0272e.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 13"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2025&PAGEN_1=14",
+    "file": "media/novosti/index--05145197e2ed.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 14"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2025&PAGEN_1=15",
+    "file": "media/novosti/index--6ec42af5a74e.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 15"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2025&PAGEN_1=16",
+    "file": "media/novosti/index--a2c4b75ad5dc.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 16"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2025&PAGEN_1=2",
+    "file": "media/novosti/index--2f4ae566b0a8.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 2"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2025&PAGEN_1=3",
+    "file": "media/novosti/index--0ab48fb1119d.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 3"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2025&PAGEN_1=4",
+    "file": "media/novosti/index--9804e2202bc9.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 4"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2025&PAGEN_1=5",
+    "file": "media/novosti/index--0a11ed552a75.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 5"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2025&PAGEN_1=6",
+    "file": "media/novosti/index--6abe6b3e25fc.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 6"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2025&PAGEN_1=7",
+    "file": "media/novosti/index--d8f65757e817.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 7"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2025&PAGEN_1=8",
+    "file": "media/novosti/index--9b1d1c8129a3.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 8"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2025&PAGEN_1=9",
+    "file": "media/novosti/index--051f263b5464.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 9"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2026",
+    "file": "media/novosti/index--b3c5ec9780e1.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2026&PAGEN_1=10",
+    "file": "media/novosti/index--99f9edc591e7.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 10"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2026&PAGEN_1=11",
+    "file": "media/novosti/index--16a8ed196659.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 11"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2026&PAGEN_1=12",
+    "file": "media/novosti/index--411f4ea16a98.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 12"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2026&PAGEN_1=13",
+    "file": "media/novosti/index--8856f8d7f16e.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 13"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2026&PAGEN_1=14",
+    "file": "media/novosti/index--139b73067fb3.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 14"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2026&PAGEN_1=15",
+    "file": "media/novosti/index--d11a410a544c.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 15"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2026&PAGEN_1=16",
+    "file": "media/novosti/index--262afa345b5b.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 16"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2026&PAGEN_1=2",
+    "file": "media/novosti/index--38de7cb41d8e.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 2"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2026&PAGEN_1=3",
+    "file": "media/novosti/index--41b9f4382949.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 3"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2026&PAGEN_1=4",
+    "file": "media/novosti/index--7dd1f784f544.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 4"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2026&PAGEN_1=5",
+    "file": "media/novosti/index--d6e76920d6a2.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 5"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2026&PAGEN_1=6",
+    "file": "media/novosti/index--5f206fd08c0e.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 6"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2026&PAGEN_1=7",
+    "file": "media/novosti/index--86a1ed3bbfdb.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 7"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2026&PAGEN_1=8",
+    "file": "media/novosti/index--67212c356511.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 8"
+  },
+  {
+    "path": "/media/novosti/?FILTER_YEAR=2026&PAGEN_1=9",
+    "file": "media/novosti/index--f21beb2f08bc.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 9"
+  },
+  {
+    "path": "/media/novosti/?PAGEN_1=10",
+    "file": "media/novosti/index--3bfe60731f5e.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 10"
+  },
+  {
+    "path": "/media/novosti/?PAGEN_1=11",
+    "file": "media/novosti/index--214c694def35.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 11"
+  },
+  {
+    "path": "/media/novosti/?PAGEN_1=12",
+    "file": "media/novosti/index--16757b66e603.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 12"
+  },
+  {
+    "path": "/media/novosti/?PAGEN_1=13",
+    "file": "media/novosti/index--3fbae98e0bf7.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 13"
+  },
+  {
+    "path": "/media/novosti/?PAGEN_1=14",
+    "file": "media/novosti/index--f1ef3d0e4933.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 14"
+  },
+  {
+    "path": "/media/novosti/?PAGEN_1=15",
+    "file": "media/novosti/index--3e806abfb11b.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 15"
+  },
+  {
+    "path": "/media/novosti/?PAGEN_1=16",
+    "file": "media/novosti/index--f578c481fb1f.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 16"
+  },
+  {
+    "path": "/media/novosti/?PAGEN_1=2",
+    "file": "media/novosti/index--c60e2c35fb4d.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 2"
+  },
+  {
+    "path": "/media/novosti/?PAGEN_1=3",
+    "file": "media/novosti/index--92ad269fb517.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 3"
+  },
+  {
+    "path": "/media/novosti/?PAGEN_1=4",
+    "file": "media/novosti/index--e0f4d5af2f76.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 4"
+  },
+  {
+    "path": "/media/novosti/?PAGEN_1=5",
+    "file": "media/novosti/index--fabd479f420e.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 5"
+  },
+  {
+    "path": "/media/novosti/?PAGEN_1=6",
+    "file": "media/novosti/index--f63cb2db161e.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 6"
+  },
+  {
+    "path": "/media/novosti/?PAGEN_1=7",
+    "file": "media/novosti/index--a30a36476de5.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 7"
+  },
+  {
+    "path": "/media/novosti/?PAGEN_1=8",
+    "file": "media/novosti/index--c46246ec38a2.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 8"
+  },
+  {
+    "path": "/media/novosti/?PAGEN_1=9",
+    "file": "media/novosti/index--68c5a2f5cf8c.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новости - компания AltegroSky – страница 9"
+  },
+  {
+    "path": "/media/novosti/AltegroSky-kruglji-stol-Standrt/",
+    "file": "media/novosti/AltegroSky-kruglji-stol-Standrt/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "AltegroSky - участник круглого стола журнала \"Стандарт\""
+  },
+  {
+    "path": "/media/novosti/about-satellite-services-2020/",
+    "file": "media/novosti/about-satellite-services-2020/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Доступно о технологии спутниковой связи"
+  },
+  {
+    "path": "/media/novosti/altegrosky-krupneyshiy-vsat-operator/",
+    "file": "media/novosti/altegrosky-krupneyshiy-vsat-operator/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "ГК AltegroSky - «Крупнейший VSAT-оператор по годовой выручке»"
+  },
+  {
+    "path": "/media/novosti/altegrosky-lider-rosta-morskogo-vsat/",
+    "file": "media/novosti/altegrosky-lider-rosta-morskogo-vsat/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "AltegroSky – лидер роста на рынке морского VSAT"
+  },
+  {
+    "path": "/media/novosti/altegrosky-lider-vsat-2018/",
+    "file": "media/novosti/altegrosky-lider-vsat-2018/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "AltegroSky - \"Лидер по общему количеству VSAT станций\""
+  },
+  {
+    "path": "/media/novosti/altegrosky-na-rbk-sputnikovye-kommunikatsii/",
+    "file": "media/novosti/altegrosky-na-rbk-sputnikovye-kommunikatsii/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "ГК AltegroSky на РБК в программе Ракурс."
+  },
+  {
+    "path": "/media/novosti/altegrosky-na-vsat-global-2016-london/",
+    "file": "media/novosti/altegrosky-na-vsat-global-2016-london/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "AltegroSky на VSAT Global 2016, Лондон"
+  },
+  {
+    "path": "/media/novosti/altegrosky-na-vystavke-itcom-2016/",
+    "file": "media/novosti/altegrosky-na-vystavke-itcom-2016/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "AltegroSky на выставке \"itCOM-2016\""
+  },
+  {
+    "path": "/media/novosti/antennaya-sistema-kingsat-rmrs/",
+    "file": "media/novosti/antennaya-sistema-kingsat-rmrs/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "KingSat сертификация РМРС"
+  },
+  {
+    "path": "/media/novosti/avtomatizatsiya-bezopasnost-svyaz-2018/",
+    "file": "media/novosti/avtomatizatsiya-bezopasnost-svyaz-2018/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "«Автоматизация. Безопасность. Связь 2018»"
+  },
+  {
+    "path": "/media/novosti/broadband-russia-forum-2019/",
+    "file": "media/novosti/broadband-russia-forum-2019/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Broadband Russia Forum 2019"
+  },
+  {
+    "path": "/media/novosti/bysky/",
+    "file": "media/novosti/bysky/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Мобильное приложение BySky"
+  },
+  {
+    "path": "/media/novosti/championship-vsat-2019/",
+    "file": "media/novosti/championship-vsat-2019/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "XI Чемпионат VSAT'2019"
+  },
+  {
+    "path": "/media/novosti/chempionat-vsat-2016-novyy-format/",
+    "file": "media/novosti/chempionat-vsat-2016-novyy-format/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Чемпионат VSAT'2016 - новый формат!"
+  },
+  {
+    "path": "/media/novosti/chempionat-vsat-v-obzore-telesputnika/",
+    "file": "media/novosti/chempionat-vsat-v-obzore-telesputnika/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Чемпионат VSAT в обзоре Телеспутника"
+  },
+  {
+    "path": "/media/novosti/cstb-2016/",
+    "file": "media/novosti/cstb-2016/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Компания AltegroSky приглашает на CSTB’2016!"
+  },
+  {
+    "path": "/media/novosti/cstb-2018/",
+    "file": "media/novosti/cstb-2018/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Компания AltegroSky приглашает на CSTB’2018!"
+  },
+  {
+    "path": "/media/novosti/digital-oil-gas/",
+    "file": "media/novosti/digital-oil-gas/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "DIGITAL OIL&GAS"
+  },
+  {
+    "path": "/media/novosti/dni-kosmosa-v-kazakhstane/",
+    "file": "media/novosti/dni-kosmosa-v-kazakhstane/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Дни космоса в Казахстане"
+  },
+  {
+    "path": "/media/novosti/elektronnaya-registratsiya-res/",
+    "file": "media/novosti/elektronnaya-registratsiya-res/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Электронная Регистрация РЭС: проще, быстрее, удобнее"
+  },
+  {
+    "path": "/media/novosti/exspress-am6-failure/",
+    "file": "media/novosti/exspress-am6-failure/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Прекращение сервисов под \"Экспресс-АМ6\""
+  },
+  {
+    "path": "/media/novosti/gk-altegrosky-na-cstb-2017/",
+    "file": "media/novosti/gk-altegrosky-na-cstb-2017/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "ГК AltegroSky на CSTB’2017"
+  },
+  {
+    "path": "/media/novosti/gk-altegrosky-na-rbk2/",
+    "file": "media/novosti/gk-altegrosky-na-rbk2/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "ГК AltegroSky на РБК"
+  },
+  {
+    "path": "/media/novosti/ibc-2019/",
+    "file": "media/novosti/ibc-2019/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "IBC 2019"
+  },
+  {
+    "path": "/media/novosti/ii-konferentsiya-iridium/",
+    "file": "media/novosti/ii-konferentsiya-iridium/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "II Партнерская конференция Iridium"
+  },
+  {
+    "path": "/media/novosti/interview-telesputnik-2019/",
+    "file": "media/novosti/interview-telesputnik-2019/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Интервью для журнала \"Телеспутник\" о перспективах рынка VSAT в России"
+  },
+  {
+    "path": "/media/novosti/intervyu-json-tv/",
+    "file": "media/novosti/intervyu-json-tv/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Интервью для JSON.TV"
+  },
+  {
+    "path": "/media/novosti/iridium-teper-rossiyskiy/",
+    "file": "media/novosti/iridium-teper-rossiyskiy/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Iridium - теперь российский"
+  },
+  {
+    "path": "/media/novosti/it-forum-hmao-2023/",
+    "file": "media/novosti/it-forum-hmao-2023/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "XIV Международный IT-Форум - проекты цифровизации удаленных регионов AltegroSky"
+  },
+  {
+    "path": "/media/novosti/it-poligon-2021/",
+    "file": "media/novosti/it-poligon-2021/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "\"ИТ-Полигон 2021\" практическая конференция"
+  },
+  {
+    "path": "/media/novosti/it-sibir-sibtelekom-2016/",
+    "file": "media/novosti/it-sibir-sibtelekom-2016/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "«IT-Сибирь. СибТелеком – 2016»"
+  },
+  {
+    "path": "/media/novosti/itogi-cstb-2017/",
+    "file": "media/novosti/itogi-cstb-2017/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Итоги CSTB-2017"
+  },
+  {
+    "path": "/media/novosti/izmenenie-organizatsionno-pravovoy-formy/",
+    "file": "media/novosti/izmenenie-organizatsionno-pravovoy-formy/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Изменение организационно-правовой формы"
+  },
+  {
+    "path": "/media/novosti/kingsat-novye-gorizonty/",
+    "file": "media/novosti/kingsat-novye-gorizonty/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Kingsat: новые горизонты"
+  },
+  {
+    "path": "/media/novosti/konferentsiya-telekom-poligon/",
+    "file": "media/novosti/konferentsiya-telekom-poligon/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "AltegroSky - участник \"Телеком-полигон\""
+  },
+  {
+    "path": "/media/novosti/kruglyy-stol-connect/",
+    "file": "media/novosti/kruglyy-stol-connect/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Круглый стол журнала CONNECT"
+  },
+  {
+    "path": "/media/novosti/likvidatsii-pozharov-sputnikovaya-svyaz/",
+    "file": "media/novosti/likvidatsii-pozharov-sputnikovaya-svyaz/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Лесной пожар в Рязанской области - спутниковая связь AltegroSky для ликвидаторов"
+  },
+  {
+    "path": "/media/novosti/mnenie-ekspertov/",
+    "file": "media/novosti/mnenie-ekspertov/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Мнение экспертов ГК AltegroSky в журнале CONNECT."
+  },
+  {
+    "path": "/media/novosti/mobilnaya-versiya-lk/",
+    "file": "media/novosti/mobilnaya-versiya-lk/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Мобильная версия Личного кабинета"
+  },
+  {
+    "path": "/media/novosti/morskoy-vsat-zhurnal-standart/",
+    "file": "media/novosti/morskoy-vsat-zhurnal-standart/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Морской VSAT. Мнение AltegroSky для журнала Стандарт"
+  },
+  {
+    "path": "/media/novosti/neva-2019/",
+    "file": "media/novosti/neva-2019/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "AltegroSky на выставке \"Нева 2019\""
+  },
+  {
+    "path": "/media/novosti/newtec-dialog-v-seti-altegrosky/",
+    "file": "media/novosti/newtec-dialog-v-seti-altegrosky/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Newtec Dialog в сети AltegroSky"
+  },
+  {
+    "path": "/media/novosti/novye-vershiny-so-sputnikovym-trekerom-iridium-rockstar/",
+    "file": "media/novosti/novye-vershiny-so-sputnikovym-trekerom-iridium-rockstar/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новые вершины со спутниковым трекером Иридиум RockSTAR!"
+  },
+  {
+    "path": "/media/novosti/novyy-sputnik-v-seti-altegrosky/",
+    "file": "media/novosti/novyy-sputnik-v-seti-altegrosky/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новый спутник в сети AltegroSky"
+  },
+  {
+    "path": "/media/novosti/partnership-gazprom-spacesystems/",
+    "file": "media/novosti/partnership-gazprom-spacesystems/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Итоги партнерства ГК AltegroSky c АО «Газпром космические системы»"
+  },
+  {
+    "path": "/media/novosti/partnerskaya-vstrecha-gk-altegrosky-2017/",
+    "file": "media/novosti/partnerskaya-vstrecha-gk-altegrosky-2017/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Партнерская Встреча ГК AltegroSky 2017"
+  },
+  {
+    "path": "/media/novosti/pervaya-yakhta-s-kingsat/",
+    "file": "media/novosti/pervaya-yakhta-s-kingsat/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Первая российская яхта с KingSat"
+  },
+  {
+    "path": "/media/novosti/platforma-gilat-v-seti-altegrosky/",
+    "file": "media/novosti/platforma-gilat-v-seti-altegrosky/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Новая платформа в сети AltegroSky"
+  },
+  {
+    "path": "/media/novosti/pobeditel-premii-telesputnik-awards/",
+    "file": "media/novosti/pobeditel-premii-telesputnik-awards/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "ГК AltegroSky - победитель премии Telesputnik Awards"
+  },
+  {
+    "path": "/media/novosti/preryvanie-servisov-na-sputnike-ekspress-am5/",
+    "file": "media/novosti/preryvanie-servisov-na-sputnike-ekspress-am5/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Прерывание сервисов на ИСЗ «Экспресс-АМ5»"
+  },
+  {
+    "path": "/media/novosti/proekt-altegrosky-na-konferentsii-svyaz-na-russkom-severe/",
+    "file": "media/novosti/proekt-altegrosky-na-konferentsii-svyaz-na-russkom-severe/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Проект AltegroSky на конференции \"Связь на Русском Севере\""
+  },
+  {
+    "path": "/media/novosti/rasshiryaem-granitsy-morskogo-interneta/",
+    "file": "media/novosti/rasshiryaem-granitsy-morskogo-interneta/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Расширяем границы Морского интернета!"
+  },
+  {
+    "path": "/media/novosti/rasshiryaya-granitsy-ka-band/",
+    "file": "media/novosti/rasshiryaya-granitsy-ka-band/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Расширяя границы Ka-band"
+  },
+  {
+    "path": "/media/novosti/russian-maritime-vsat-in-europe/",
+    "file": "media/novosti/russian-maritime-vsat-in-europe/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Морской интернет в акваториях Европы и Северной Африки"
+  },
+  {
+    "path": "/media/novosti/s-nastupayushchim-2017-godom/",
+    "file": "media/novosti/s-nastupayushchim-2017-godom/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "С наступающим 2017 годом!"
+  },
+  {
+    "path": "/media/novosti/satcomrus-2019/",
+    "file": "media/novosti/satcomrus-2019/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "SATCOMRUS 2019"
+  },
+  {
+    "path": "/media/novosti/satcomrus-2020/",
+    "file": "media/novosti/satcomrus-2020/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "SАTCOMRUS 2020 - онлайн конференция операторов спутниковой связи"
+  },
+  {
+    "path": "/media/novosti/satcomrus-2021/",
+    "file": "media/novosti/satcomrus-2021/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "SATCOMRUS 2021 - XVI Международная конференция операторов и пользователей спутниковой связи"
+  },
+  {
+    "path": "/media/novosti/satcomrus-2022/",
+    "file": "media/novosti/satcomrus-2022/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "SATCOMRUS 2022: новые вызовы – новые решения"
+  },
+  {
+    "path": "/media/novosti/satcomrus-2023/",
+    "file": "media/novosti/satcomrus-2023/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "SATCOMRUS 2023"
+  },
+  {
+    "path": "/media/novosti/satellite-russia-2023/",
+    "file": "media/novosti/satellite-russia-2023/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Satellite Russia - год под санкциями | ComNews Conferences"
+  },
+  {
+    "path": "/media/novosti/satellite-russia-cis-2017/",
+    "file": "media/novosti/satellite-russia-cis-2017/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Satellite Russia & CIS 2017"
+  },
+  {
+    "path": "/media/novosti/satellite-russia-cis-2018/",
+    "file": "media/novosti/satellite-russia-cis-2018/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Международная конференция Satellite Russia & CIS 2018"
+  },
+  {
+    "path": "/media/novosti/satellite-russia-cis-2019/",
+    "file": "media/novosti/satellite-russia-cis-2019/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "ГК AltegroSky на конференции Satellite Russia & CIS"
+  },
+  {
+    "path": "/media/novosti/satellite-russia-cis-2020/",
+    "file": "media/novosti/satellite-russia-cis-2020/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Satellite Russia & CIS"
+  },
+  {
+    "path": "/media/novosti/satellite-vs-covid19/",
+    "file": "media/novosti/satellite-vs-covid19/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковая связь в период пандемии"
+  },
+  {
+    "path": "/media/novosti/seafood-expo-2019/",
+    "file": "media/novosti/seafood-expo-2019/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "SEAFOOD EXPO 2019"
+  },
+  {
+    "path": "/media/novosti/seminar-inmarsat-bgan/",
+    "file": "media/novosti/seminar-inmarsat-bgan/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Семинар Inmarsat BGAN: новые возможности"
+  },
+  {
+    "path": "/media/novosti/sertifikatsiya-rmrs/",
+    "file": "media/novosti/sertifikatsiya-rmrs/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Сертификация РМРС"
+  },
+  {
+    "path": "/media/novosti/sessiya-rbk-sputnikovaya-svyaz-osnovnye-trendy-tekhnologii/",
+    "file": "media/novosti/sessiya-rbk-sputnikovaya-svyaz-osnovnye-trendy-tekhnologii/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Сессия РБК «Спутниковая связь: основные тренды, технологии» на выставке \"Связь-2021\""
+  },
+  {
+    "path": "/media/novosti/shell-partnership-outside-vsat/",
+    "file": "media/novosti/shell-partnership-outside-vsat/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Модернизация телекоммуникационной инфраструктуры сети АЗС «Шелл»"
+  },
+  {
+    "path": "/media/novosti/signal-m-morskoy-kompleks-svyazi/",
+    "file": "media/novosti/signal-m-morskoy-kompleks-svyazi/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "«Сигнал-М» - морской комплекс связи"
+  },
+  {
+    "path": "/media/novosti/sistema-ucheta-topliva/",
+    "file": "media/novosti/sistema-ucheta-topliva/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Установка системы учета топлива и контроля бункеровки"
+  },
+  {
+    "path": "/media/novosti/soglashenie-c-com-2-mln-dollarov/",
+    "file": "media/novosti/soglashenie-c-com-2-mln-dollarov/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Соглашение о сотрудничестве объемом 2 млн долларов"
+  },
+  {
+    "path": "/media/novosti/spacecom-digital-russia-2020/",
+    "file": "media/novosti/spacecom-digital-russia-2020/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "#SpaceCom Digital Russia 2020"
+  },
+  {
+    "path": "/media/novosti/spacecom-digital-russia-2023/",
+    "file": "media/novosti/spacecom-digital-russia-2023/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "#SpaceCom Digital Russia 2023: ФЦП «Сфера» – есть вопросы."
+  },
+  {
+    "path": "/media/novosti/sputnikovyy-kanal-100-mbit-s-v-arktike-v-bukhte-sever/",
+    "file": "media/novosti/sputnikovyy-kanal-100-mbit-s-v-arktike-v-bukhte-sever/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Как обеспечить спутниковый канал 100 Мбит/с в Арктике: проект AltegroSky в Бухте Север."
+  },
+  {
+    "path": "/media/novosti/svno-ka-band/",
+    "file": "media/novosti/svno-ka-band/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "«Виртуальный оператор» - теперь и в Ka-диапазоне"
+  },
+  {
+    "path": "/media/novosti/tarif-iridium/",
+    "file": "media/novosti/tarif-iridium/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Обновление тарифных планов услуг связи Iridium"
+  },
+  {
+    "path": "/media/novosti/telecom-poligon-2019/",
+    "file": "media/novosti/telecom-poligon-2019/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "«Телеком-Полигон» 2019"
+  },
+  {
+    "path": "/media/novosti/telekommunikatsii-bezopasnost-2017/",
+    "file": "media/novosti/telekommunikatsii-bezopasnost-2017/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "«Информационные технологии. Телекоммуникации. Безопасность - 2017»"
+  },
+  {
+    "path": "/media/novosti/telesputnik-awards-2019/",
+    "file": "media/novosti/telesputnik-awards-2019/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "AltegroSky победитель премии Telesputnik Awards 2019"
+  },
+  {
+    "path": "/media/novosti/telesputnik-awards/",
+    "file": "media/novosti/telesputnik-awards/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "ГК AltegroSky в составе жюри отраслевой премии Telesputnik Awards"
+  },
+  {
+    "path": "/media/novosti/tender-sberbank-283-mln/",
+    "file": "media/novosti/tender-sberbank-283-mln/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "AltegroSky выиграл тендер Сбербанка на 283 млн рублей"
+  },
+  {
+    "path": "/media/novosti/tsifrovaya-ekonomika-i-sputnikovaya-svyaz/",
+    "file": "media/novosti/tsifrovaya-ekonomika-i-sputnikovaya-svyaz/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Развитие цифровой экономики и спутниковая связь"
+  },
+  {
+    "path": "/media/novosti/tyumenskiy-innovatsionnyy-neftegazovyy-forum/",
+    "file": "media/novosti/tyumenskiy-innovatsionnyy-neftegazovyy-forum/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Тюменский инновационный нефтегазовый форум"
+  },
+  {
+    "path": "/media/novosti/vozmozhen-li-kosmicheskiy-turizm/",
+    "file": "media/novosti/vozmozhen-li-kosmicheskiy-turizm/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Возможен ли космический туризм?"
+  },
+  {
+    "path": "/media/novosti/vsat-conference-2019/",
+    "file": "media/novosti/vsat-conference-2019/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "AltegroSky на Круглом столе VSAT 2019"
+  },
+  {
+    "path": "/media/novosti/vsat-conference-2020/",
+    "file": "media/novosti/vsat-conference-2020/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "AltegroSky на Круглом столе VSAT 2020"
+  },
+  {
+    "path": "/media/novosti/vstrechaemsya-na-neve-2017/",
+    "file": "media/novosti/vstrechaemsya-na-neve-2017/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Встречаемся на \"НЕВЕ 2017"
+  },
+  {
+    "path": "/media/novosti/xxii-mezhdunarodnaya-konferentsiya-satcomrus-2017/",
+    "file": "media/novosti/xxii-mezhdunarodnaya-konferentsiya-satcomrus-2017/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "XXII международная конференция SАTCOMRUS 2017"
+  },
+  {
+    "path": "/media/novosti/zamena-sim-kart-iridium/",
+    "file": "media/novosti/zamena-sim-kart-iridium/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Замена SIM-карт Iridium"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/",
+    "file": "media/satellite-industry-outlook/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2018",
+    "file": "media/satellite-industry-outlook/index--26ca1e1400c7.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2018&PAGEN_1=2",
+    "file": "media/satellite-industry-outlook/index--b87425cbcfe9.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 2"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2018&PAGEN_1=3",
+    "file": "media/satellite-industry-outlook/index--eaebdf302d28.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 3"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2018&PAGEN_1=4",
+    "file": "media/satellite-industry-outlook/index--65671e621c56.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 4"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2018&PAGEN_1=5",
+    "file": "media/satellite-industry-outlook/index--c4f54e48dfcf.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 5"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2018&PAGEN_1=6",
+    "file": "media/satellite-industry-outlook/index--a8474088cbda.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 6"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2019",
+    "file": "media/satellite-industry-outlook/index--62771c7188fe.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2019&PAGEN_1=2",
+    "file": "media/satellite-industry-outlook/index--2bcb6fc8c975.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 2"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2019&PAGEN_1=3",
+    "file": "media/satellite-industry-outlook/index--14599f6ab7bd.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 3"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2019&PAGEN_1=4",
+    "file": "media/satellite-industry-outlook/index--f5dbd49e557a.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 4"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2019&PAGEN_1=5",
+    "file": "media/satellite-industry-outlook/index--2fb868e90b5c.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 5"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2019&PAGEN_1=6",
+    "file": "media/satellite-industry-outlook/index--2d0f2b49c02a.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 6"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2020",
+    "file": "media/satellite-industry-outlook/index--9c49e22a2f00.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2020&PAGEN_1=2",
+    "file": "media/satellite-industry-outlook/index--f3b9d7541d1c.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 2"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2020&PAGEN_1=3",
+    "file": "media/satellite-industry-outlook/index--e43b185cac15.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 3"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2020&PAGEN_1=4",
+    "file": "media/satellite-industry-outlook/index--621028a98870.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 4"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2020&PAGEN_1=5",
+    "file": "media/satellite-industry-outlook/index--a7d8d1b77175.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 5"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2020&PAGEN_1=6",
+    "file": "media/satellite-industry-outlook/index--f88bd3bdd39d.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 6"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2024",
+    "file": "media/satellite-industry-outlook/index--6282a8884d27.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2024&PAGEN_1=2",
+    "file": "media/satellite-industry-outlook/index--c5b33e20c2bd.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 2"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2024&PAGEN_1=3",
+    "file": "media/satellite-industry-outlook/index--f420c249eced.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 3"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2024&PAGEN_1=4",
+    "file": "media/satellite-industry-outlook/index--906d719753b7.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 4"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2024&PAGEN_1=5",
+    "file": "media/satellite-industry-outlook/index--71163bc9e802.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 5"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2024&PAGEN_1=6",
+    "file": "media/satellite-industry-outlook/index--c311f7545741.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 6"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2025",
+    "file": "media/satellite-industry-outlook/index--521572e90fd0.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2025&PAGEN_1=2",
+    "file": "media/satellite-industry-outlook/index--2f4ae566b0a8.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 2"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2025&PAGEN_1=3",
+    "file": "media/satellite-industry-outlook/index--0ab48fb1119d.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 3"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2025&PAGEN_1=4",
+    "file": "media/satellite-industry-outlook/index--9804e2202bc9.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 4"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2025&PAGEN_1=5",
+    "file": "media/satellite-industry-outlook/index--0a11ed552a75.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 5"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2025&PAGEN_1=6",
+    "file": "media/satellite-industry-outlook/index--6abe6b3e25fc.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 6"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2026",
+    "file": "media/satellite-industry-outlook/index--b3c5ec9780e1.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2026&PAGEN_1=2",
+    "file": "media/satellite-industry-outlook/index--38de7cb41d8e.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 2"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2026&PAGEN_1=3",
+    "file": "media/satellite-industry-outlook/index--41b9f4382949.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 3"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2026&PAGEN_1=4",
+    "file": "media/satellite-industry-outlook/index--7dd1f784f544.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 4"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2026&PAGEN_1=5",
+    "file": "media/satellite-industry-outlook/index--d6e76920d6a2.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 5"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?FILTER_YEAR=2026&PAGEN_1=6",
+    "file": "media/satellite-industry-outlook/index--5f206fd08c0e.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 6"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?PAGEN_1=2",
+    "file": "media/satellite-industry-outlook/index--c60e2c35fb4d.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 2"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?PAGEN_1=3",
+    "file": "media/satellite-industry-outlook/index--92ad269fb517.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 3"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?PAGEN_1=4",
+    "file": "media/satellite-industry-outlook/index--e0f4d5af2f76.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 4"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?PAGEN_1=5",
+    "file": "media/satellite-industry-outlook/index--fabd479f420e.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 5"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/?PAGEN_1=6",
+    "file": "media/satellite-industry-outlook/index--f63cb2db161e.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективные направления развития спутниковой связи в России и мире – страница 6"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/bezlimit-v-more/",
+    "file": "media/satellite-industry-outlook/bezlimit-v-more/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "«Безлимит» в море: как не утонуть в расходах на трафик"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/chastnye-kompanii-v-kosmicheskoy-infrastrukture-rossii/",
+    "file": "media/satellite-industry-outlook/chastnye-kompanii-v-kosmicheskoy-infrastrukture-rossii/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Частные компании в космической инфраструктуре России"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/chto-takoe-internet-veshchey/",
+    "file": "media/satellite-industry-outlook/chto-takoe-internet-veshchey/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Интернет вещей через спутник (IoT) - что такое и как работает"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/communication-on-the-move/",
+    "file": "media/satellite-industry-outlook/communication-on-the-move/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковая связь в движении: определение, основные сегменты, варианты развития"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/diapazony-sputnikovoy-svyazi-dlya-biznesa/",
+    "file": "media/satellite-industry-outlook/diapazony-sputnikovoy-svyazi-dlya-biznesa/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Диапазоны спутниковой связи для бизнеса - как выбрать L, C, Ku или Ka"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/dvuhstoronnij-sputnikovyj-internet/",
+    "file": "media/satellite-industry-outlook/dvuhstoronnij-sputnikovyj-internet/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Как работает двухсторонний спутниковый интернет"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/evolyutsiya-i-razvitie-sputnikovoy-svyazi/",
+    "file": "media/satellite-industry-outlook/evolyutsiya-i-razvitie-sputnikovoy-svyazi/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Эволюция и развитие спутниковой связи - перспективы и применение"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/evolyutsiya-nizkoorbitalnykh-apparatov-dlya-sistem-shpd/",
+    "file": "media/satellite-industry-outlook/evolyutsiya-nizkoorbitalnykh-apparatov-dlya-sistem-shpd/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Эволюция низкоорбитальных аппаратов для систем ШПД"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/ground-station-as-a-service/",
+    "file": "media/satellite-industry-outlook/ground-station-as-a-service/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Облачная платформа StellarStation для аренды наземной инфраструктуры"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/ifec/",
+    "file": "media/satellite-industry-outlook/ifec/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "IFEC - обзор рынка, спутниковые технологии для Интернета на борту самолета."
+  },
+  {
+    "path": "/media/satellite-industry-outlook/internet-dlya-rybolovnogo-flota/",
+    "file": "media/satellite-industry-outlook/internet-dlya-rybolovnogo-flota/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Интернет для рыболовного флота - VSAT на рыболовном судне"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/internet-dlya-udalennykh-obektov/",
+    "file": "media/satellite-industry-outlook/internet-dlya-udalennykh-obektov/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Интернет для удаленных объектов - выбор решения для месторождения, вахты, стройки и склада"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/kak-provesti-sputnikovyj-internet/",
+    "file": "media/satellite-industry-outlook/kak-provesti-sputnikovyj-internet/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Как провести и подключить спутниковый интернет -  этапы и рекомендации"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/kak-vybrat-provaydera-sputnikovogo-interneta-dlya-biznesa/",
+    "file": "media/satellite-industry-outlook/kak-vybrat-provaydera-sputnikovogo-interneta-dlya-biznesa/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Как выбрать провайдера спутникового интернета для бизнеса - чек-лист из 10 пунктов"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/kakoy-sputnikovyy-internet-vybrat/",
+    "file": "media/satellite-industry-outlook/kakoy-sputnikovyy-internet-vybrat/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Какой спутниковый интернет выбрать в России - провайдеры и оборудование"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/kosmicheskie-tekhnologii-v-povsednevnoy-zhizni/",
+    "file": "media/satellite-industry-outlook/kosmicheskie-tekhnologii-v-povsednevnoy-zhizni/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Космические технологии в повседневной жизни - применение и возможности"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/ku-i-ka-diapazon/",
+    "file": "media/satellite-industry-outlook/ku-i-ka-diapazon/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Ku и Ka диапазоны спутниковой связи - различия, сравнение, выбор"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/leo-meo-constellations/",
+    "file": "media/satellite-industry-outlook/leo-meo-constellations/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковые системы на низких и средних орбитах"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/maritime-vsat-nsr-2020/",
+    "file": "media/satellite-industry-outlook/maritime-vsat-nsr-2020/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Обзор рынка Морского VSAT (NSR)"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/nizkoorbitalnye-sputniki-leo-protiv-geostatsionarnykh-geo/",
+    "file": "media/satellite-industry-outlook/nizkoorbitalnye-sputniki-leo-protiv-geostatsionarnykh-geo/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Низкоорбитальные спутники (LEO) против геостационарных (GEO) - сравнение, отличия и особенности"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/ot-izolyatsii-k-integratsii-sputnikovaya-svyaz-kak-reshenie/",
+    "file": "media/satellite-industry-outlook/ot-izolyatsii-k-integratsii-sputnikovaya-svyaz-kak-reshenie/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "От изоляции к интеграции: спутниковая связь как решение"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/perspektivy-sputnikovogo-interneta/",
+    "file": "media/satellite-industry-outlook/perspektivy-sputnikovogo-interneta/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Перспективы спутникового интернета, технологии и преимущества"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/phased-array-trends/",
+    "file": "media/satellite-industry-outlook/phased-array-trends/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "ФАР - новые перспективные проекты"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/podklyuchenie-smartfona-k-sputnikam/",
+    "file": "media/satellite-industry-outlook/podklyuchenie-smartfona-k-sputnikam/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Подключение смартфона к спутникам"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/rezervnyy-sputnikovyy-kanal-dlya-biznesa/",
+    "file": "media/satellite-industry-outlook/rezervnyy-sputnikovyy-kanal-dlya-biznesa/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Резервный спутниковый канал VSAT для бизнеса при отказе ВОЛС и LTE"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/satellite-iot/",
+    "file": "media/satellite-industry-outlook/satellite-iot/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковый интернет вещей (SIoT) - применение VSAT технологии в индустрии \"Интернета вещей\"(IoT)"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/sputnik-vs-5g/",
+    "file": "media/satellite-industry-outlook/sputnik-vs-5g/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутник vs 5G - различие, особенности, сравнение"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/sputnikovaya-antenna-kak-rabotaet/",
+    "file": "media/satellite-industry-outlook/sputnikovaya-antenna-kak-rabotaet/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковая антенна - как работает, виды, как выбрать"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/sputnikovaya-svyaz-na-morskikh-sudakh-i-v-aviatsii/",
+    "file": "media/satellite-industry-outlook/sputnikovaya-svyaz-na-morskikh-sudakh-i-v-aviatsii/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковая связь на морских судах и в авиации - что выбрать L-band, Ku/Ka VSAT или LEO"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/sputnikovoe-oborudovanie-vidy-kak-vybrat/",
+    "file": "media/satellite-industry-outlook/sputnikovoe-oborudovanie-vidy-kak-vybrat/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковое оборудование - основные виды, как выбрать, характеристики"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/sputnikovye-sistemy-svyazi/",
+    "file": "media/satellite-industry-outlook/sputnikovye-sistemy-svyazi/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковые системы связи"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/sputnikovyj-internet-ili-provodnoj/",
+    "file": "media/satellite-industry-outlook/sputnikovyj-internet-ili-provodnoj/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковый интернет или проводной: что лучше выбрать?"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/virtualizatsiya-setey-v-sputnikovoy-otrasli/",
+    "file": "media/satellite-industry-outlook/virtualizatsiya-setey-v-sputnikovoy-otrasli/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Виртуализация сетей в спутниковой отрасли"
+  },
+  {
+    "path": "/media/satellite-industry-outlook/za-kulisami-seti/",
+    "file": "media/satellite-industry-outlook/za-kulisami-seti/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "За кулисами сети: как спутники «общаются» между собой и с землей?"
+  },
+  {
+    "path": "/media/satellite-myths/",
+    "file": "media/satellite-myths/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Мифы о спутниковой связи: технологии, решения, представления"
+  },
+  {
+    "path": "/media/satellite-myths/?PAGEN_1=2",
+    "file": "media/satellite-myths/index--c60e2c35fb4d.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Мифы о спутниковой связи: технологии, решения, представления – страница 2"
+  },
+  {
+    "path": "/media/satellite-myths/mif-3-sputnikovaya-svyaz-vsat-eto-slozhno/",
+    "file": "media/satellite-myths/mif-3-sputnikovaya-svyaz-vsat-eto-slozhno/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Мифы о спутниковой связи, миф 3 - VSAT это сложно"
+  },
+  {
+    "path": "/media/satellite-myths/mif-4-sputnikovaya-svyaz-vsat-eto-nenadezhno/",
+    "file": "media/satellite-myths/mif-4-sputnikovaya-svyaz-vsat-eto-nenadezhno/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Мифы о спутниковой связи, миф 4 - VSAT это ненадежно"
+  },
+  {
+    "path": "/media/satellite-myths/mif-5-nezashchishchennost-informatsii-v-vsat-setyakh/",
+    "file": "media/satellite-myths/mif-5-nezashchishchennost-informatsii-v-vsat-setyakh/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Мифы о спутниковой связи, миф 5 - незащищенность информации в VSAT-сетях"
+  },
+  {
+    "path": "/media/satellite-myths/mif-6-nizkoe-kachestvo-golosovoy-svyazi-v-vsat-setyakh/",
+    "file": "media/satellite-myths/mif-6-nizkoe-kachestvo-golosovoy-svyazi-v-vsat-setyakh/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Мифы о спутниковой связи, миф 6 - низкое качество голосовой связи"
+  },
+  {
+    "path": "/media/satellite-myths/mif-7-izluchenie-ot-vsat-antenn-nebezopasno/",
+    "file": "media/satellite-myths/mif-7-izluchenie-ot-vsat-antenn-nebezopasno/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Мифы о спутниковой связи, миф 7 - опасное излучение антенн"
+  },
+  {
+    "path": "/media/satellite-myths/myth-dorogo/",
+    "file": "media/satellite-myths/myth-dorogo/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "МИФ #1: Спутниковая связь VSAT — это дорого"
+  },
+  {
+    "path": "/media/satellite-myths/myth-medlenno/",
+    "file": "media/satellite-myths/myth-medlenno/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "МИФ #2: Спутниковая связь VSAT — это медленно"
+  },
+  {
+    "path": "/media/satellite-myths/skorost-sputnikovogo-interneta/",
+    "file": "media/satellite-myths/skorost-sputnikovogo-interneta/index.html",
+    "group": "media",
+    "purpose": "Копия публичной страницы",
+    "title": "Скорость спутникового интернета - средняя, максимальная скорость передачи данных"
+  },
+  {
+    "path": "/ministerstva-i-vedomstva/",
+    "file": "ministerstva-i-vedomstva/index.html",
+    "group": "ministerstva-i-vedomstva",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковые технологии для министерств и ведомств"
+  },
+  {
+    "path": "/mobilnyi-vsat/",
+    "file": "mobilnyi-vsat/index.html",
+    "group": "mobilnyi-vsat",
+    "purpose": "Копия публичной страницы",
+    "title": "Купить мобильный VSAT - цена, станции, наличие на складе VSAT-провайдера AltegroSky."
+  },
+  {
+    "path": "/newtec-dialog/",
+    "file": "newtec-dialog/index.html",
+    "group": "newtec-dialog",
+    "purpose": "Копия публичной страницы",
+    "title": "VSAT платформа Newtec Dialog - ГК AltegroSky"
+  },
+  {
+    "path": "/normativnye-dokumenty/",
+    "file": "normativnye-dokumenty/index.html",
+    "group": "normativnye-dokumenty",
+    "purpose": "Копия публичной страницы",
+    "title": "Нормативные и регуляторные документы в области связи и VSAT-технологий"
+  },
+  {
+    "path": "/obrazovatelnye-uchrezhdeniya/",
+    "file": "obrazovatelnye-uchrezhdeniya/index.html",
+    "group": "obrazovatelnye-uchrezhdeniya",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковая связь для образовательных учреждений"
+  },
+  {
+    "path": "/operatoram-svyazi/",
+    "file": "operatoram-svyazi/index.html",
+    "group": "operatoram-svyazi",
+    "purpose": "Копия публичной страницы",
+    "title": "Услуги операторам связи: аренда ресурса телепорта, оборудования; каналы и сети связи"
+  },
+  {
+    "path": "/oplata/",
+    "file": "oplata/index.html",
+    "group": "oplata",
+    "purpose": "Копия публичной страницы",
+    "title": "Оплата спутникового интернета и услуг передачи данных AltegroSky"
+  },
+  {
+    "path": "/partner-anket/",
+    "file": "partner-anket/index.html",
+    "group": "partner-anket",
+    "purpose": "Копия публичной страницы",
+    "title": "Анкета партнера - оператор спутниковой связи, провайдер Altregrosky"
+  },
+  {
+    "path": "/partneram/",
+    "file": "partneram/index.html",
+    "group": "partneram",
+    "purpose": "Копия публичной страницы",
+    "title": "Партнерский раздел AltegroSky"
+  },
+  {
+    "path": "/partners/",
+    "file": "partners/index.html",
+    "group": "partners",
+    "purpose": "Копия публичной страницы",
+    "title": "Партнеры компании AltegroSky"
+  },
+  {
+    "path": "/partners/1070/",
+    "file": "partners/1070/index.html",
+    "group": "partners",
+    "purpose": "Копия публичной страницы",
+    "title": "ООО \"ИСТАР\"-партнеры компании Altegrosky"
+  },
+  {
+    "path": "/partners/1071/",
+    "file": "partners/1071/index.html",
+    "group": "partners",
+    "purpose": "Копия публичной страницы",
+    "title": "VT iDirect-партнеры компании Altegrosky"
+  },
+  {
+    "path": "/partners/1072/",
+    "file": "partners/1072/index.html",
+    "group": "partners",
+    "purpose": "Копия публичной страницы",
+    "title": "C-Com Satellite Systems Inc.-партнеры компании Altegrosky"
+  },
+  {
+    "path": "/partners/1224/",
+    "file": "partners/1224/index.html",
+    "group": "partners",
+    "purpose": "Копия публичной страницы",
+    "title": "ФГУП \"Космическая связь\"-партнеры компании Altegrosky"
+  },
+  {
+    "path": "/partners/1225/",
+    "file": "partners/1225/index.html",
+    "group": "partners",
+    "purpose": "Копия публичной страницы",
+    "title": "АО \"Газпром космические системы\"-партнеры компании Altegrosky"
+  },
+  {
+    "path": "/partners/1226/",
+    "file": "partners/1226/index.html",
+    "group": "partners",
+    "purpose": "Копия публичной страницы",
+    "title": "Eutelsat Communications-партнеры компании Altegrosky"
+  },
+  {
+    "path": "/partners/1343/",
+    "file": "partners/1343/index.html",
+    "group": "partners",
+    "purpose": "Копия публичной страницы",
+    "title": "Союз «СтройСвязьТелеком»-партнеры компании Altegrosky"
+  },
+  {
+    "path": "/partners/60/",
+    "file": "partners/60/index.html",
+    "group": "partners",
+    "purpose": "Копия публичной страницы",
+    "title": "Hughes Network Systems LLC-партнеры компании Altegrosky"
+  },
+  {
+    "path": "/personal-info/",
+    "file": "personal-info/index.html",
+    "group": "personal-info",
+    "purpose": "Копия публичной страницы",
+    "title": "Политика конфиденциальности и правила обработки персональных данных - AltegroSky"
+  },
+  {
+    "path": "/platforma-eastar/",
+    "file": "platforma-eastar/index.html",
+    "group": "platforma-eastar",
+    "purpose": "Копия публичной страницы",
+    "title": "VSAT платформа Eastar (Истар)"
+  },
+  {
+    "path": "/platforma-hn/",
+    "file": "platforma-hn/index.html",
+    "group": "platforma-hn",
+    "purpose": "Копия публичной страницы",
+    "title": "VSAT платформа HN (HughesNet), Hughes HN"
+  },
+  {
+    "path": "/platforma-idirect/",
+    "file": "platforma-idirect/index.html",
+    "group": "platforma-idirect",
+    "purpose": "Копия публичной страницы",
+    "title": "Платформа спутникового доступа iDirect"
+  },
+  {
+    "path": "/platforma-jupiter/",
+    "file": "platforma-jupiter/index.html",
+    "group": "platforma-jupiter",
+    "purpose": "Копия публичной страницы",
+    "title": "VSAT платформа JUPITER (Юпитер), Hughes Jupiter"
+  },
+  {
+    "path": "/platforms/",
+    "file": "platforms/index.html",
+    "group": "platforms",
+    "purpose": "Копия публичной страницы",
+    "title": "Платформы спутниковой связи в сети AltegroSky"
+  },
+  {
+    "path": "/respublika-sakha-yakutiya/",
+    "file": "respublika-sakha-yakutiya/index.html",
+    "group": "respublika-sakha-yakutiya",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковый интернет в республике Саха"
+  },
+  {
+    "path": "/service-support/",
+    "file": "service-support/index.html",
+    "group": "service-support",
+    "purpose": "Копия публичной страницы",
+    "title": "Техническая поддержка абонентов и партнеров ГК AltegroSky"
+  },
+  {
+    "path": "/services-eng/",
+    "file": "services-eng/index.html",
+    "group": "services-eng",
+    "purpose": "Копия публичной страницы",
+    "title": "Satellite services in Russia from the largest Russian satellite operator AltegroSky"
+  },
+  {
+    "path": "/services/",
+    "file": "services/index.html",
+    "group": "services",
+    "purpose": "Копия публичной страницы",
+    "title": "Услуги спутниковой связи от AltegroSky"
+  },
+  {
+    "path": "/services/arenda-satillite-kompleks/",
+    "file": "services/arenda-satillite-kompleks/index.html",
+    "group": "services",
+    "purpose": "Копия публичной страницы",
+    "title": "Мобильный VSAT от AltegroSky, мобильный спутниковый комплекс AltegroSky Mobile"
+  },
+  {
+    "path": "/services/audiokonferentssvyaz/",
+    "file": "services/audiokonferentssvyaz/index.html",
+    "group": "services",
+    "purpose": "Копия публичной страницы",
+    "title": "Аудиоконференцсвязь-услуги компании Altegrosky"
+  },
+  {
+    "path": "/services/bezopasnost/",
+    "file": "services/bezopasnost/index.html",
+    "group": "services",
+    "purpose": "Копия публичной страницы",
+    "title": "Безопасность и контроль-услуги компании Altegrosky"
+  },
+  {
+    "path": "/services/bunkering-control/",
+    "file": "services/bunkering-control/index.html",
+    "group": "services",
+    "purpose": "Копия публичной страницы",
+    "title": "Контроль бункеровки"
+  },
+  {
+    "path": "/services/data-transfer/",
+    "file": "services/data-transfer/index.html",
+    "group": "services",
+    "purpose": "Копия публичной страницы",
+    "title": "Передача данных-услуги компании Altegrosky"
+  },
+  {
+    "path": "/services/fuel-control-oil-drilling/",
+    "file": "services/fuel-control-oil-drilling/index.html",
+    "group": "services",
+    "purpose": "Копия публичной страницы",
+    "title": "Контроль топлива на буровых установках"
+  },
+  {
+    "path": "/services/fuel-control-systems/",
+    "file": "services/fuel-control-systems/index.html",
+    "group": "services",
+    "purpose": "Копия публичной страницы",
+    "title": "Системы контроля топлива и учета ГСМ для судоходства и добывающей отрасли"
+  },
+  {
+    "path": "/services/inmarsat-iridium-thuraya/",
+    "file": "services/inmarsat-iridium-thuraya/index.html",
+    "group": "services",
+    "purpose": "Копия публичной страницы",
+    "title": "Связь Inmarsat, Iridium, Thuraya-услуги компании Altegrosky"
+  },
+  {
+    "path": "/services/kanaly-scpc/",
+    "file": "services/kanaly-scpc/index.html",
+    "group": "services",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковый канал связи SCPC, аренда выделенного спутникового канала"
+  },
+  {
+    "path": "/services/kontrol-topliva-sudna/",
+    "file": "services/kontrol-topliva-sudna/index.html",
+    "group": "services",
+    "purpose": "Копия публичной страницы",
+    "title": "Система контроля топлива: учет расхода топлива на судне"
+  },
+  {
+    "path": "/services/korporativnye-sputnikovye-seti/",
+    "file": "services/korporativnye-sputnikovye-seti/index.html",
+    "group": "services",
+    "purpose": "Копия публичной страницы",
+    "title": "Корпоративная спутниковая сеть от AltegroSky"
+  },
+  {
+    "path": "/services/maritime-vsat/",
+    "file": "services/maritime-vsat/index.html",
+    "group": "services",
+    "purpose": "Копия публичной страницы",
+    "title": "Морской VSAT - AltegroSky | Связь на корабле и интернет в море 100 Мбит/с"
+  },
+  {
+    "path": "/services/monitoring-seti/",
+    "file": "services/monitoring-seti/index.html",
+    "group": "services",
+    "purpose": "Копия публичной страницы",
+    "title": "Мониторинг сети-услуги компании Altegrosky"
+  },
+  {
+    "path": "/services/morskoy-3g-4g/",
+    "file": "services/morskoy-3g-4g/index.html",
+    "group": "services",
+    "purpose": "Копия публичной страницы",
+    "title": "Морской 3G 4G - 150 Мбит/с"
+  },
+  {
+    "path": "/services/networks/",
+    "file": "services/networks/index.html",
+    "group": "services",
+    "purpose": "Копия публичной страницы",
+    "title": "Развитие сетей операторов связи - компания AltegroSky"
+  },
+  {
+    "path": "/services/poslednyaya-milya/",
+    "file": "services/poslednyaya-milya/index.html",
+    "group": "services",
+    "purpose": "Копия публичной страницы",
+    "title": "Последняя миля-услуги компании Altegrosky"
+  },
+  {
+    "path": "/services/satellite-tv/",
+    "file": "services/satellite-tv/index.html",
+    "group": "services",
+    "purpose": "Копия публичной страницы",
+    "title": "Дистрибуция ТВ контента-услуги компании Altegrosky"
+  },
+  {
+    "path": "/services/sputnikovyi-internet/",
+    "file": "services/sputnikovyi-internet/index.html",
+    "group": "services",
+    "purpose": "Копия публичной страницы",
+    "title": "Купить спутниковый интернет в Москве — Заказать подключение скоростного интернета через спутниковую тарелку"
+  },
+  {
+    "path": "/services/sputnikovyy-kanal-svyazi/",
+    "file": "services/sputnikovyy-kanal-svyazi/index.html",
+    "group": "services",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковые каналы связи VSAT, аренда спутникового канала AltegroSky"
+  },
+  {
+    "path": "/services/svno/",
+    "file": "services/svno/index.html",
+    "group": "services",
+    "purpose": "Копия публичной страницы",
+    "title": "Виртуальный оператор-услуги компании Altegrosky"
+  },
+  {
+    "path": "/services/svyaz/",
+    "file": "services/svyaz/index.html",
+    "group": "services",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковые услуги и сервисы на основе VSAT-технологий от компании AltegroSky"
+  },
+  {
+    "path": "/services/taksofon/",
+    "file": "services/taksofon/index.html",
+    "group": "services",
+    "purpose": "Копия публичной страницы",
+    "title": "Таксофон-услуги компании Altegrosky"
+  },
+  {
+    "path": "/services/treking-rockstar-iridium/",
+    "file": "services/treking-rockstar-iridium/index.html",
+    "group": "services",
+    "purpose": "Копия публичной страницы",
+    "title": "RockSTAR  - спутниковая связь в кармане"
+  },
+  {
+    "path": "/services/tv-sety/",
+    "file": "services/tv-sety/index.html",
+    "group": "services",
+    "purpose": "Копия публичной страницы",
+    "title": "Организация ТВ распределительных сетей-услуги компании Altegrosky"
+  },
+  {
+    "path": "/services/up-link/",
+    "file": "services/up-link/index.html",
+    "group": "services",
+    "purpose": "Копия публичной страницы",
+    "title": "Подъем сигнала с телепортов AltegroSky-услуги компании Altegrosky"
+  },
+  {
+    "path": "/services/videonablyudenie/",
+    "file": "services/videonablyudenie/index.html",
+    "group": "services",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковое видеонаблюдение: охрана, слежение, безопасность."
+  },
+  {
+    "path": "/services/videotranslyatsii/",
+    "file": "services/videotranslyatsii/index.html",
+    "group": "services",
+    "purpose": "Копия публичной страницы",
+    "title": "Видеотрансляции-услуги компании Altegrosky"
+  },
+  {
+    "path": "/services/voip-telefoniya/",
+    "file": "services/voip-telefoniya/index.html",
+    "group": "services",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковая телефония, телефония на базе VSAT"
+  },
+  {
+    "path": "/solutions/",
+    "file": "solutions/index.html",
+    "group": "solutions",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковые решения для различных отраслей"
+  },
+  {
+    "path": "/solutions/dlya-biznesa/",
+    "file": "solutions/dlya-biznesa/index.html",
+    "group": "solutions",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковая связь для бизнеса"
+  },
+  {
+    "path": "/solutions/gosudarstvennym-zakazchikam/",
+    "file": "solutions/gosudarstvennym-zakazchikam/index.html",
+    "group": "solutions",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковая связь для государственных заказчиков"
+  },
+  {
+    "path": "/sputnikovyi-internet-ustanovka/",
+    "file": "sputnikovyi-internet-ustanovka/index.html",
+    "group": "sputnikovyi-internet-ustanovka",
+    "purpose": "Копия публичной страницы",
+    "title": "Установка и подключение спутникового интернета — AltegroSky"
+  },
+  {
+    "path": "/sputnikovyy-internet-dlya-doma/",
+    "file": "sputnikovyy-internet-dlya-doma/index.html",
+    "group": "sputnikovyy-internet-dlya-doma",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковый интернет — безлимитный доступ для частного дома и бизнеса от AltegroSky"
+  },
+  {
+    "path": "/sputnikovyy-internet-s-wi-fi/",
+    "file": "sputnikovyy-internet-s-wi-fi/index.html",
+    "group": "sputnikovyy-internet-s-wi-fi",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковый интернет с Wi-Fi - подключить спутниковый интернет от AltegroSky"
+  },
+  {
+    "path": "/sputnikovyy-internet-v-ofis/",
+    "file": "sputnikovyy-internet-v-ofis/index.html",
+    "group": "sputnikovyy-internet-v-ofis",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковый интернет в офис - подключить безлимитный спутниковый интернет от AltegroSky"
+  },
+  {
+    "path": "/sredniy-i-malyy-biznes/",
+    "file": "sredniy-i-malyy-biznes/index.html",
+    "group": "sredniy-i-malyy-biznes",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковая связь для малого и среднего бизнеса"
+  },
+  {
+    "path": "/stroitelstvo/",
+    "file": "stroitelstvo/index.html",
+    "group": "stroitelstvo",
+    "purpose": "Копия публичной страницы",
+    "title": "Связь на объектах строительства"
+  },
+  {
+    "path": "/support-form/",
+    "file": "support-form/index.html",
+    "group": "support-form",
+    "purpose": "Копия публичной страницы",
+    "title": "Письмо в техническую поддержку - компания AltegroSky"
+  },
+  {
+    "path": "/svyaz-na-mestorozhdenii/",
+    "file": "svyaz-na-mestorozhdenii/index.html",
+    "group": "svyaz-na-mestorozhdenii",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковая связь на месторождении, в вахтовых поселках, на буровых - решения для нефтегазовой отрасли"
+  },
+  {
+    "path": "/svyaz-na-vakhte/",
+    "file": "svyaz-na-vakhte/index.html",
+    "group": "svyaz-na-vakhte",
+    "purpose": "Копия публичной страницы",
+    "title": "Связь на вахте и интернет в вахтовом поселке - AltegroSky"
+  },
+  {
+    "path": "/tariff-new/",
+    "file": "tariff-new/index.html",
+    "group": "tariff-new",
+    "purpose": "Копия публичной страницы",
+    "title": "Тарифы оператора ГК AltegroSky"
+  },
+  {
+    "path": "/tariff-new/tarify-na-sputnikovyy-internet/",
+    "file": "tariff-new/tarify-na-sputnikovyy-internet/index.html",
+    "group": "tariff-new",
+    "purpose": "Копия публичной страницы",
+    "title": "Безлимитный спутниковый интернет цена и тарифы в линейке AltegroSky"
+  },
+  {
+    "path": "/tariff-new/tarify-na-sputnikovyy-internet/bezlimit-1024-ku/",
+    "file": "tariff-new/tarify-na-sputnikovyy-internet/bezlimit-1024-ku/index.html",
+    "group": "tariff-new",
+    "purpose": "Копия публичной страницы",
+    "title": "Тариф БЕЗЛИМИТ.1024 Ku - цена, описание, тариф спутникового интернета от AltegroSky"
+  },
+  {
+    "path": "/tariff-new/tarify-na-sputnikovyy-internet/bezlimit-1024/",
+    "file": "tariff-new/tarify-na-sputnikovyy-internet/bezlimit-1024/index.html",
+    "group": "tariff-new",
+    "purpose": "Копия публичной страницы",
+    "title": "Тариф БЕЗЛИМИТ.1024 - цена, описание, тариф спутникового интернета от AltegroSky"
+  },
+  {
+    "path": "/tariff-new/tarify-na-sputnikovyy-internet/bezlimit-2048-ku/",
+    "file": "tariff-new/tarify-na-sputnikovyy-internet/bezlimit-2048-ku/index.html",
+    "group": "tariff-new",
+    "purpose": "Копия публичной страницы",
+    "title": "Тариф БЕЗЛИМИТ.2048 Ku - цена, описание, тариф спутникового интернета от AltegroSky"
+  },
+  {
+    "path": "/tariff-new/tarify-na-sputnikovyy-internet/bezlimit-2048/",
+    "file": "tariff-new/tarify-na-sputnikovyy-internet/bezlimit-2048/index.html",
+    "group": "tariff-new",
+    "purpose": "Копия публичной страницы",
+    "title": "Тариф БЕЗЛИМИТ.2048 - цена, описание, тариф спутникового интернета от AltegroSky"
+  },
+  {
+    "path": "/tariff-new/tarify-na-sputnikovyy-internet/bezlimit-4096-ku/",
+    "file": "tariff-new/tarify-na-sputnikovyy-internet/bezlimit-4096-ku/index.html",
+    "group": "tariff-new",
+    "purpose": "Копия публичной страницы",
+    "title": "Тариф БЕЗЛИМИТ.4096 Ku - цена, описание, тариф спутникового интернета от AltegroSky"
+  },
+  {
+    "path": "/tariff-new/tarify-na-sputnikovyy-internet/bezlimit-4096/",
+    "file": "tariff-new/tarify-na-sputnikovyy-internet/bezlimit-4096/index.html",
+    "group": "tariff-new",
+    "purpose": "Копия публичной страницы",
+    "title": "Тариф БЕЗЛИМИТ.4096 - цена, описание, тариф спутникового интернета от AltegroSky"
+  },
+  {
+    "path": "/tariff-new/tarify-na-sputnikovyy-internet/bezlimit-512-ku/",
+    "file": "tariff-new/tarify-na-sputnikovyy-internet/bezlimit-512-ku/index.html",
+    "group": "tariff-new",
+    "purpose": "Копия публичной страницы",
+    "title": "Тариф БЕЗЛИМИТ.512 Ku - цена, описание, тариф спутникового интернета от AltegroSky"
+  },
+  {
+    "path": "/tariff-new/tarify-na-sputnikovyy-internet/bezlimit-512/",
+    "file": "tariff-new/tarify-na-sputnikovyy-internet/bezlimit-512/index.html",
+    "group": "tariff-new",
+    "purpose": "Копия публичной страницы",
+    "title": "Тариф БЕЗЛИМИТ.512 - цена, описание, тариф спутникового интернета от AltegroSky"
+  },
+  {
+    "path": "/tariff-new/tarify-na-sputnikovyy-internet/biznes-10/",
+    "file": "tariff-new/tarify-na-sputnikovyy-internet/biznes-10/index.html",
+    "group": "tariff-new",
+    "purpose": "Копия публичной страницы",
+    "title": "Тариф БИЗНЕС.10 - цена, описание, тариф спутникового интернета от AltegroSky"
+  },
+  {
+    "path": "/tariff-new/tarify-na-sputnikovyy-internet/biznes-100/",
+    "file": "tariff-new/tarify-na-sputnikovyy-internet/biznes-100/index.html",
+    "group": "tariff-new",
+    "purpose": "Копия публичной страницы",
+    "title": "Тариф БИЗНЕС.100 - цена, описание, тариф спутникового интернета от AltegroSky"
+  },
+  {
+    "path": "/tariff-new/tarify-na-sputnikovyy-internet/biznes-20/",
+    "file": "tariff-new/tarify-na-sputnikovyy-internet/biznes-20/index.html",
+    "group": "tariff-new",
+    "purpose": "Копия публичной страницы",
+    "title": "Тариф БИЗНЕС.20 - цена, описание, тариф спутникового интернета от AltegroSky"
+  },
+  {
+    "path": "/tariff-new/tarify-na-sputnikovyy-internet/biznes-30/",
+    "file": "tariff-new/tarify-na-sputnikovyy-internet/biznes-30/index.html",
+    "group": "tariff-new",
+    "purpose": "Копия публичной страницы",
+    "title": "Тариф БИЗНЕС.30 - цена, описание, тариф спутникового интернета от AltegroSky"
+  },
+  {
+    "path": "/tariff-new/tarify-na-sputnikovyy-internet/biznes-5/",
+    "file": "tariff-new/tarify-na-sputnikovyy-internet/biznes-5/index.html",
+    "group": "tariff-new",
+    "purpose": "Копия публичной страницы",
+    "title": "Тариф БИЗНЕС.5 - цена, описание, тариф спутникового интернета от AltegroSky"
+  },
+  {
+    "path": "/tariff-new/tarify-na-sputnikovyy-internet/biznes-50/",
+    "file": "tariff-new/tarify-na-sputnikovyy-internet/biznes-50/index.html",
+    "group": "tariff-new",
+    "purpose": "Копия публичной страницы",
+    "title": "Тариф БИЗНЕС.50 - цена, описание, тариф спутникового интернета от AltegroSky"
+  },
+  {
+    "path": "/tariff-new/tarify-na-sputnikovyy-internet/fap-4000/",
+    "file": "tariff-new/tarify-na-sputnikovyy-internet/fap-4000/index.html",
+    "group": "tariff-new",
+    "purpose": "Копия публичной страницы",
+    "title": "Тариф FAP.4000 - цена, описание, тариф спутникового интернета от AltegroSky"
+  },
+  {
+    "path": "/tariff-new/tarify-na-sputnikovyy-internet/fap-500/",
+    "file": "tariff-new/tarify-na-sputnikovyy-internet/fap-500/index.html",
+    "group": "tariff-new",
+    "purpose": "Копия публичной страницы",
+    "title": "Тариф FAP.500 - цена, описание, тариф спутникового интернета от AltegroSky"
+  },
+  {
+    "path": "/tariff-new/tarify-na-sputnikovyy-internet/tarif_fap-1000_satellite-internet/",
+    "file": "tariff-new/tarify-na-sputnikovyy-internet/tarif_fap-1000_satellite-internet/index.html",
+    "group": "tariff-new",
+    "purpose": "Копия публичной страницы",
+    "title": "Тариф FAP.1000 - цена, описание, тариф спутникового интернета от AltegroSky"
+  },
+  {
+    "path": "/tariff-new/tarify-na-sputnikovyy-internet/tarif_fap-2000_satellite-internet/",
+    "file": "tariff-new/tarify-na-sputnikovyy-internet/tarif_fap-2000_satellite-internet/index.html",
+    "group": "tariff-new",
+    "purpose": "Копия публичной страницы",
+    "title": "Тариф FAP.2000 - цена, описание, тариф спутникового интернета от AltegroSky"
+  },
+  {
+    "path": "/tariff-new/tarify-na-sputnikovyy-internet/tarif_fap-3000_satellite-internet/",
+    "file": "tariff-new/tarify-na-sputnikovyy-internet/tarif_fap-3000_satellite-internet/index.html",
+    "group": "tariff-new",
+    "purpose": "Копия публичной страницы",
+    "title": "Тариф FAP.3000 - цена, описание, тариф спутникового интернета от AltegroSky"
+  },
+  {
+    "path": "/tariff-old/",
+    "file": "tariff-old/index.html",
+    "group": "tariff-old",
+    "purpose": "Копия публичной страницы",
+    "title": "Тарифы оператора ГК AltegroSky"
+  },
+  {
+    "path": "/technologies/",
+    "file": "technologies/index.html",
+    "group": "technologies",
+    "purpose": "Копия публичной страницы",
+    "title": "IT-технологии компании AltegroSky"
+  },
+  {
+    "path": "/technologies/1635/",
+    "file": "technologies/1635/index.html",
+    "group": "technologies",
+    "purpose": "Копия публичной страницы",
+    "title": "Передача данных с цифрового месторождения"
+  },
+  {
+    "path": "/technologies/1636/",
+    "file": "technologies/1636/index.html",
+    "group": "technologies",
+    "purpose": "Копия публичной страницы",
+    "title": "Учет ГСМ на буровой"
+  },
+  {
+    "path": "/technologies/1637/",
+    "file": "technologies/1637/index.html",
+    "group": "technologies",
+    "purpose": "Копия публичной страницы",
+    "title": "Видеонаблюдение с системой аналитики"
+  },
+  {
+    "path": "/technologies/1647/",
+    "file": "technologies/1647/index.html",
+    "group": "technologies",
+    "purpose": "Копия публичной страницы",
+    "title": "Мониторинг транспорта"
+  },
+  {
+    "path": "/technology/",
+    "file": "technology/index.html",
+    "group": "technology",
+    "purpose": "Копия публичной страницы",
+    "title": "Технологии спутниковой связи в сети ГК AltegroSky"
+  },
+  {
+    "path": "/tehnologiya-fap/",
+    "file": "tehnologiya-fap/index.html",
+    "group": "tehnologiya-fap",
+    "purpose": "Копия публичной страницы",
+    "title": "Технология FAP - политика справедливого доступа с ограниченным дневным лимитом трафика,"
+  },
+  {
+    "path": "/tekhnicheskaya-dokumentatsiya/",
+    "file": "tekhnicheskaya-dokumentatsiya/index.html",
+    "group": "tekhnicheskaya-dokumentatsiya",
+    "purpose": "Копия публичной страницы",
+    "title": "Руководства по эксплуатации и инструкции по установке спутникового оборудования"
+  },
+  {
+    "path": "/tekhnicheskaya-informatsiya/",
+    "file": "tekhnicheskaya-informatsiya/index.html",
+    "group": "tekhnicheskaya-informatsiya",
+    "purpose": "Копия публичной страницы",
+    "title": "Техническая информация -  ГК AltegroSky"
+  },
+  {
+    "path": "/tekhnicheskaya-podderzhka/",
+    "file": "tekhnicheskaya-podderzhka/index.html",
+    "group": "tekhnicheskaya-podderzhka",
+    "purpose": "Копия публичной страницы",
+    "title": "Служба технической поддержки ГК AltegroSky"
+  },
+  {
+    "path": "/torgovye-seti/",
+    "file": "torgovye-seti/index.html",
+    "group": "torgovye-seti",
+    "purpose": "Копия публичной страницы",
+    "title": "Торговые сети - решения для бизнеса от AltegroSky"
+  },
+  {
+    "path": "/tyumen/",
+    "file": "tyumen/index.html",
+    "group": "tyumen",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковый интернет в Тюмени"
+  },
+  {
+    "path": "/vsat/",
+    "file": "vsat/index.html",
+    "group": "vsat",
+    "purpose": "Копия публичной страницы",
+    "title": "Что такое VSAT: подробно о фиксированных спутниковых системах связи — AltegroSky"
+  },
+  {
+    "path": "/zdravookhranenie-i-mchs/",
+    "file": "zdravookhranenie-i-mchs/index.html",
+    "group": "zdravookhranenie-i-mchs",
+    "purpose": "Копия публичной страницы",
+    "title": "Спутниковые системы для Министерства здравоохранения и МЧС"
+  },
+  {
+    "path": "/zony-pokrytiya/",
+    "file": "zony-pokrytiya/index.html",
+    "group": "zony-pokrytiya",
+    "purpose": "Копия публичной страницы",
+    "title": "Зоны покрытия спутников сети широкополосной спутниковой связи AltegroSky"
+  }
+]

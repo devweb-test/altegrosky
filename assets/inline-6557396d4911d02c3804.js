@@ -1,0 +1,1 @@
+BX.setJSList(["\/bitrix\/components\/bitrix\/sale.personal.order.list\/templates\/.default\/script.js","\/bitrix\/components\/bitrix\/sale.order.payment.change\/templates\/.default\/script.js","\/local\/templates\/.default\/js\/custom_new.js"]);

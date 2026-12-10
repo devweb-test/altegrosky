@@ -1,1 +1,0 @@
-BX.setCSSList(["\/local\/templates\/altegro\/components\/bitrix\/form.result.new_re\/.default\/style.css","\/local\/templates\/.default\/css\/custom_new.css","\/local\/templates\/.default\/build\/build.css","\/local\/templates\/.default\/template_styles.css"]);

@@ -1,0 +1,1 @@
+BX.setJSList(["\/local\/templates\/.default\/js\/katalog.js","\/local\/templates\/altegro-static\/components\/bitrix\/catalog.element\/det_el\/script.js","\/local\/templates\/.default\/js\/custom_new.js"]);

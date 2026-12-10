@@ -1,0 +1,1 @@
+BX.Runtime.registerExtension({"name":"ui.fonts.opensans","namespace":"window","loaded":true});

@@ -1,0 +1,1 @@
+BX.Runtime.registerExtension({"name":"ui.design-tokens","namespace":"window","loaded":true});

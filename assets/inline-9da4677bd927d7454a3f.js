@@ -1,0 +1,1 @@
+BX.Runtime.registerExtension({"name":"currency","namespace":"window","loaded":true});

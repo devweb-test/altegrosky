@@ -23,7 +23,7 @@ def main():
     with sync_playwright() as p:
         browser = p.chromium.launch(executable_path=browser_executable(), headless=True, args=["--no-sandbox"])
         context = browser.new_context(offline=True)
-        for name in ["index.html", "pages/article-provider.html", "catalog.html"]:
+        for name in ["index.html", "media/satellite-industry-outlook/kak-vybrat-provaydera-sputnikovogo-interneta-dlya-biznesa/index.html", "catalog.html"]:
             page = context.new_page()
             failed = []
             page.on("requestfailed", lambda request: failed.append(request.url) if request.url.startswith("file:") else None)

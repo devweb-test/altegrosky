@@ -1,0 +1,1 @@
+BX.Runtime.registerExtension({"name":"ui.fonts.ruble","namespace":"window","loaded":true});

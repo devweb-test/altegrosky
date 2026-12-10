@@ -1,0 +1,1 @@
+BX.setJSList(["\/bitrix\/components\/bitrix\/sale.basket.basket\/templates\/.default\/js\/action-pool.js","\/bitrix\/components\/bitrix\/sale.basket.basket\/templates\/.default\/js\/filter.js","\/bitrix\/components\/bitrix\/sale.basket.basket\/templates\/.default\/js\/component.js","\/local\/templates\/.default\/js\/custom_new.js"]);

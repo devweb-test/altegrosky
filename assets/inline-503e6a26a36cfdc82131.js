@@ -1,0 +1,1 @@
+BX.setCSSList(["\/local\/templates\/.default\/css\/custom_new.css","\/local\/templates\/.default\/build\/build.css","\/local\/templates\/.default\/template_styles.css"]);

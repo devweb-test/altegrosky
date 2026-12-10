@@ -34,3 +34,5 @@
   cursor: pointer;
 }
 .offline-map-fallback a { color: #07558d; text-decoration: underline; }
+
+.offline-video-placeholder { display:block; width:100%; height:auto; object-fit:cover; aspect-ratio:16/9; background:#153d59; }

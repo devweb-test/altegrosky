@@ -1,0 +1,1 @@
+BX.Runtime.registerExtension({"name":"clipboard","namespace":"window","loaded":true});

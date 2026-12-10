@@ -1,0 +1,1 @@
+BX.setJSList(["\/local\/templates\/.default\/js\/custom_new.js","\/bitrix\/components\/bitrix\/map.yandex.view\/templates\/.default\/script.js"]);

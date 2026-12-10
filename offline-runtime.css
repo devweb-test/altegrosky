@@ -1,0 +1,38 @@
+.offline-form-notice {
+  clear: both;
+  margin: 12px 0;
+  padding: 10px 12px;
+  color: #17364b;
+  background: #eef4f7;
+  font: 14px/1.5 Arial, sans-serif;
+}
+.offline-map-wrapper { position: relative; }
+.offline-map-fallback {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  overflow: auto;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 12px;
+  background: #eef2f4;
+  color: #17364b;
+  font: 16px/1.5 Arial, sans-serif;
+}
+.offline-map-fallback[hidden] { display: none; }
+.offline-map-fallback button {
+  padding: 9px 16px;
+  border: 1px solid #09649b;
+  color: #09649b;
+  background: white;
+  cursor: pointer;
+}
+.offline-map-fallback a { color: #07558d; text-decoration: underline; }
+
+.offline-video-placeholder { display:block; width:100%; height:auto; object-fit:cover; aspect-ratio:16/9; background:#153d59; }

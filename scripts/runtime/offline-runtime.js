@@ -16,6 +16,20 @@
     return false;
   };
 
+  // Keep the source reveal animations working inside mobile scroll containers.
+  if ('IntersectionObserver' in window) {
+    var reveals = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('animated');
+          var effect = entry.target.getAttribute('data-fade-eddect');
+          if (effect) entry.target.classList.add(effect);
+          reveals.unobserve(entry.target);
+        }
+      });
+    });
+    document.querySelectorAll('[data-fade-eddect]').forEach(function (node) { reveals.observe(node); });
+  }
   // The FAQ's source answer content is already present in HTML.
   document.querySelectorAll('.faq-list__question').forEach(function (question) {
     question.setAttribute('role', 'button');
@@ -34,7 +48,7 @@
     });
   });
 
-  document.querySelectorAll('[data-map-container]').forEach(function (map) {
+  document.querySelectorAll('[data-map-container],#satellite-map,#yandex-installers-map').forEach(function (map) {
     var wrapper = document.createElement('div');
     wrapper.className = 'offline-map-wrapper';
     map.parentNode.insertBefore(wrapper, map);
@@ -60,6 +74,7 @@
     var attempted = Date.now();
     var hasMap = false;
     function rendered() {
+      if (map.querySelector('[class*=ymaps][class*=-map] canvas,[class*=ymaps][class*=-map] img')) return true;
       var canvas = map.querySelector('.gm-style');
       var failed = map.querySelector('.gm-err-container,.gm-err-message');
       return !!(canvas && !failed && (canvas.querySelector('canvas') || canvas.querySelector('img') || canvas.querySelector('[aria-label="Map"],[role="region"]')));
@@ -74,6 +89,10 @@
     function initialize() {
       attempted = Date.now();
       hasMap = true;
+      if (map.id === 'satellite-map' || map.id === 'yandex-installers-map') {
+        location.reload();
+        return;
+      }
       if (window.google && google.maps && typeof window.initMap === 'function') {
         try { window.initMap(); } catch (ignore) {}
       } else {

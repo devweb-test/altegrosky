@@ -1,0 +1,1 @@
+BX.Runtime.registerExtension({"name":"popup","namespace":"window","loaded":true});

@@ -1,0 +1,78 @@
+[
+  {
+    "path": "/",
+    "source": {
+      "height": 7980,
+      "width": 10050,
+      "h1": [
+        "Надежная связь в любых условиях!"
+      ],
+      "font": "Raleway, sans-serif"
+    },
+    "local": {
+      "height": 7980,
+      "width": 10050,
+      "h1": [
+        "Надежная связь в любых условиях!"
+      ],
+      "font": "Raleway, sans-serif"
+    }
+  },
+  {
+    "path": "/media/satellite-industry-outlook/",
+    "source": {
+      "height": 2909,
+      "width": 1440,
+      "h1": [
+        "Перспективы отрасли"
+      ],
+      "font": "Raleway, sans-serif"
+    },
+    "local": {
+      "height": 2909,
+      "width": 1440,
+      "h1": [
+        "Перспективы отрасли"
+      ],
+      "font": "Raleway, sans-serif"
+    }
+  },
+  {
+    "path": "/equipment/",
+    "source": {
+      "height": 7544,
+      "width": 1440,
+      "h1": [
+        "Оборудование"
+      ],
+      "font": "Raleway, sans-serif"
+    },
+    "local": {
+      "height": 7544,
+      "width": 1440,
+      "h1": [
+        "Оборудование"
+      ],
+      "font": "Raleway, sans-serif"
+    }
+  },
+  {
+    "path": "/services/sputnikovyi-internet/",
+    "source": {
+      "height": 9173,
+      "width": 1440,
+      "h1": [
+        "Спутниковый интернет"
+      ],
+      "font": "Raleway, sans-serif"
+    },
+    "local": {
+      "height": 9226,
+      "width": 1440,
+      "h1": [
+        "Спутниковый интернет"
+      ],
+      "font": "Raleway, sans-serif"
+    }
+  }
+]

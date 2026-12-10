@@ -1,0 +1,1 @@
+BX.setJSList(["\/local\/templates\/.default\/js\/katalog.js","\/local\/templates\/.default\/js\/custom_new.js"]);

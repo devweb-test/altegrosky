@@ -1,1 +1,0 @@
-BX.setJSList(["\/local\/templates\/.default\/js\/custom_new.js"]);

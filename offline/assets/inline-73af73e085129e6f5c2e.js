@@ -1,0 +1,1 @@
+BX.Runtime.registerExtension({"name":"currency.currency-core","namespace":"BX.Currency","loaded":true});

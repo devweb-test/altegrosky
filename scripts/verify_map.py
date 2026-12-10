@@ -30,7 +30,7 @@ def main():
         browser = p.chromium.launch(executable_path=browser_executable(), headless=True, args=["--no-sandbox"])
         context = browser.new_context(viewport={"width": 1440, "height": 1000})
         page = context.new_page()
-        page.goto((ROOT / "offline/pages/contacts.html").as_uri(), wait_until="domcontentloaded", timeout=45000)
+        page.goto((ROOT / "offline/contacts/index.html").as_uri(), wait_until="domcontentloaded", timeout=45000)
         page.locator('[data-map-container]').scroll_into_view_if_needed()
         wait_for_map(page)
         for _ in range(20):

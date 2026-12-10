@@ -1,0 +1,1 @@
+BX.Runtime.registerExtension({"name":"ui.mustache","namespace":"window","loaded":true});
